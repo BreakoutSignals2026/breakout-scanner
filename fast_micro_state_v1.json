@@ -1,12 +1,14 @@
 {
   "daily": {
-    "attempts": 0,
+    "attempts": 2,
     "closed": 0,
     "pnl_usd": 0.0
   },
   "date": "2026-11-30",
   "seen": [
-    "NCLH:2026-11-30T16:10:00+00:00:buy"
+    "NCLH:2026-11-30T16:10:00+00:00:buy",
+    "NCLH:2026-11-30T17:50:00+00:00:buy",
+    "PFE:2026-11-30T17:45:00+00:00:buy"
   ],
   "symbols": {
     "AG": {
@@ -31,10 +33,44 @@
       "phase": "watching"
     },
     "NCLH": {
-      "phase": "watching"
+      "phase": "pending",
+      "signal": {
+        "bar_key": "2026-11-30T17:50:00+00:00",
+        "breakout_level": 17.24,
+        "breakout_percent": 0.1740139211136957,
+        "entry_close": 17.27,
+        "prior_avg_bar_notional_usd": 91967.19,
+        "quote_spread": 0.00999999999999801,
+        "quote_spread_pct": 0.057853630315290776,
+        "rel_volume": 2.3587857632612352,
+        "side": "buy",
+        "signal_bar_notional_usd": 217843.78,
+        "signal_bar_shares": 12614,
+        "signal_bar_trades": 74,
+        "symbol": "NCLH"
+      }
     },
     "PFE": {
-      "phase": "watching"
+      "entry": 28.524252499999996,
+      "entry_bar": "2026-11-30T17:50:00+00:00",
+      "last_bar": "2026-11-30T17:50:00+00:00",
+      "phase": "open",
+      "qty": 5,
+      "signal": {
+        "bar_key": "2026-11-30T17:45:00+00:00",
+        "breakout_level": 28.425,
+        "breakout_percent": 0.2814423922603282,
+        "entry_close": 28.505,
+        "prior_avg_bar_notional_usd": 423950.99,
+        "quote_spread": 0.010000000000001563,
+        "quote_spread_pct": 0.035081564637788325,
+        "rel_volume": 1.8215425043286548,
+        "side": "buy",
+        "signal_bar_notional_usd": 777188.82,
+        "signal_bar_shares": 27265,
+        "signal_bar_trades": 85,
+        "symbol": "PFE"
+      }
     },
     "T": {
       "phase": "watching"
