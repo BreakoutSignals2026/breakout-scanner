@@ -16,7 +16,8 @@ persist_micro() {
   for file in fast_micro_state_v1.json fast_micro_signals_v1.jsonl \
       fast_micro_events_v1.jsonl fast_micro_results_v1.csv \
       fast_micro_paper_state_v1.json fast_micro_paper_results_v1.csv \
-      virtual_vwap_state_v1.json virtual_vwap_results_v1.csv; do
+      virtual_vwap_state_v1.json virtual_vwap_results_v1.csv \
+      virtual_swing_state_v1.json virtual_swing_results_v1.csv; do
     [[ ! -f "$file" ]] || files+=("$file")
   done
   if (("${#files[@]}" > 0)); then
@@ -88,6 +89,10 @@ while true; do
   # Independent forward-only experiment; no broker orders, isolated errors.
   if ! python -u virtual_vwap.py; then
     echo "::warning::VWAP virtual collector failed; inspect gaps in experiment state."
+  fi
+  # Swing positions persist across sessions; collector never sends orders.
+  if ! python -u virtual_swing.py; then
+    echo "::warning::SWING virtual collector failed; inspect experiment data coverage."
   fi
   # Persist EVERY completed cycle before sleeping or next job, even when scan
   # returned nonzero. The journal and dedupe state must survive restarts.
