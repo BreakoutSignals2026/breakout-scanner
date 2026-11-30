@@ -25,7 +25,7 @@
       "technical_signals": 8
     }
   },
-  "daily_diagnostics_notice": "2026-11-27",
+  "daily_diagnostics_notice": "2026-11-30",
   "daily_start_notice": "2026-11-30",
   "last_scan_diagnostics": {
     "counts": {
@@ -192,13 +192,15 @@
     "B252_AAPL_202611301510": {
       "client_id": "B252_AAPL_202611301510",
       "entry_id": "9d33812f-f4f1-4f68-a745-0481041e6d61",
+      "eod_client_id": "B252_EOD_AAPL_202611301510",
+      "eod_order_id": "1aa73f39-07ac-414e-a4ff-bc50eaa59d31",
       "planned_risk": 4.84,
       "qty": 5,
       "reference_entry": 355.99,
-      "result_logged": false,
+      "result_logged": true,
       "side": "BUY",
       "signal_candle": "2026-11-30T15:10:00-05:00",
-      "status": "open",
+      "status": "closed",
       "stop": 355.36,
       "submitted": "2026-11-30T20:17:21+00:00",
       "symbol": "AAPL",
@@ -1378,13 +1380,15 @@
     "B252_TSLA_202611301250": {
       "client_id": "B252_TSLA_202611301250",
       "entry_id": "70f920b2-c88f-4ba1-824a-f7c09e866946",
+      "eod_client_id": "B252_EOD_TSLA_202611301250",
+      "eod_order_id": "5890c047-1c49-401b-b18a-0e8b1ba2e749",
       "planned_risk": 4.788,
       "qty": 3,
       "reference_entry": 412.23,
       "result_logged": false,
       "side": "BUY",
       "signal_candle": "2026-11-30T12:50:00-05:00",
-      "status": "open",
+      "status": "eod_sent",
       "stop": 410.94,
       "submitted": "2026-11-30T17:59:56+00:00",
       "symbol": "TSLA",
