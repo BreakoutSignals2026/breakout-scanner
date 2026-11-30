@@ -293,11 +293,12 @@
       "exit_cid": "FAST31X_HIMS_11301815000000",
       "exit_order_id": "2b29e260-76c7-4e5e-82cb-f875a082138f",
       "filled_qty": 15,
+      "realized_pnl": -1.8,
       "reference_price": 15.34,
       "requested_qty": 15,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "closed",
       "submitted_at": "2026-11-30T18:20:26+00:00",
       "symbol": "HIMS"
     },
