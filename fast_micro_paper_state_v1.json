@@ -293,6 +293,21 @@
       "symbol": "HBAN",
       "tp": 14.99
     },
+    "MICRO1_HBAN_202611301520": {
+      "client_id": "MICRO1_HBAN_202611301520",
+      "entry_id": "bc2fa60f-a423-4dfb-80a4-fea52adc5439",
+      "planned_risk": 0.945,
+      "qty": 9,
+      "reference_entry": 15.02,
+      "result_logged": false,
+      "side": "BUY",
+      "signal_candle": "2026-11-30T20:20:00+00:00",
+      "status": "pending",
+      "stop": 14.94,
+      "submitted": "2026-11-30T20:25:47+00:00",
+      "symbol": "HBAN",
+      "tp": 15.22
+    },
     "MICRO1_HPQ_202611051350": {
       "client_id": "MICRO1_HPQ_202611051350",
       "entry_id": "35567a93-224c-4f9a-9f2b-97821e5d2ee5",
