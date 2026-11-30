@@ -1020,3 +1020,6 @@
 {"timestamp": "2026-11-30T20:46:12+00:00", "action": "eod_close_submitted", "symbol": "AAL", "qty": 9, "order_id": "d0c8386e-c2f5-4578-9931-4ac3729166cd"}
 {"timestamp": "2026-11-30T20:46:15+00:00", "action": "eod_close_submitted", "symbol": "NU", "qty": 18, "order_id": "2c84984b-22f8-4e5f-a5ed-6a8030a82d57"}
 {"timestamp": "2026-11-30T20:46:18+00:00", "action": "eod_close_submitted", "symbol": "SOFI", "qty": 14, "order_id": "455ed552-1f56-48cc-b1e5-63c33c81be92"}
+{"timestamp": "2026-11-30T20:46:53+00:00", "action": "closed", "symbol": "AAL", "entry": 12.79, "exit": 12.84, "qty": 9.0, "side": "sell", "pnl": -0.45, "pnl_pct": -0.391, "reason": "koniec seansy", "holding_seconds": 5681}
+{"timestamp": "2026-11-30T20:46:54+00:00", "action": "closed", "symbol": "NU", "entry": 13.01, "exit": 12.91, "qty": 18.0, "side": "buy", "pnl": -1.8, "pnl_pct": -0.769, "reason": "koniec seansy", "holding_seconds": 3177}
+{"timestamp": "2026-11-30T20:46:56+00:00", "action": "closed", "symbol": "SOFI", "entry": 13.38, "exit": 13.429999999999998, "qty": 14.0, "side": "sell", "pnl": -0.7, "pnl_pct": -0.374, "reason": "koniec seansy", "holding_seconds": 1786}
