@@ -1,6 +1,6 @@
 {
   "cooldown": {
-    "AAPL": "2026-11-30T11:35:00-05:00",
+    "AAPL": "2026-11-30T15:10:00-05:00",
     "AMD": "2026-11-27T11:50:00-05:00",
     "AMZN": "2026-11-25T12:05:00-05:00",
     "GOOGL": "2026-11-18T13:40:00-05:00",
@@ -13,42 +13,43 @@
   },
   "daily_diagnostics": {
     "date": "2026-11-30",
-    "scans": 59,
+    "scans": 60,
     "totals": {
-      "bez_potvrdeneho_breakoutu": 36,
-      "blocked_positions": 44,
+      "bez_potvrdeneho_breakoutu": 37,
+      "blocked_positions": 46,
       "exceptions": 4,
       "malo_5min_sviecok": 178,
-      "nizky_relativny_objem": 324,
-      "submitted": 4,
-      "symbols_checked": 546,
-      "technical_signals": 7
+      "nizky_relativny_objem": 330,
+      "submitted": 5,
+      "symbols_checked": 554,
+      "technical_signals": 8
     }
   },
   "daily_diagnostics_notice": "2026-11-27",
   "daily_start_notice": "2026-11-30",
   "last_scan_diagnostics": {
     "counts": {
-      "blocked_positions": 1,
+      "bez_potvrdeneho_breakoutu": 1,
+      "blocked_positions": 2,
       "exceptions": 0,
-      "nizky_relativny_objem": 8,
-      "scan_seconds": 74.4,
+      "nizky_relativny_objem": 6,
+      "scan_seconds": 67.6,
       "submitted": 1,
-      "symbols_checked": 9,
+      "symbols_checked": 8,
       "technical_signals": 1,
-      "time_ny": "2026-11-30T15:12:13-05:00"
+      "time_ny": "2026-11-30T15:17:55-05:00"
     },
     "date": "2026-11-30",
     "symbols": {
-      "AAPL": "nizky_relativny_objem",
+      "AAPL": "order_submitted",
       "AMD": "nizky_relativny_objem",
       "AMZN": "nizky_relativny_objem",
-      "GOOGL": "nizky_relativny_objem",
+      "GOOGL": "bez_potvrdeneho_breakoutu",
       "INTC": "nizky_relativny_objem",
       "META": "nizky_relativny_objem",
       "MRVL": "nizky_relativny_objem",
       "MSFT": "nizky_relativny_objem",
-      "NVDA": "order_submitted",
+      "NVDA": "position_or_order_blocked",
       "TSLA": "position_or_order_blocked"
     }
   },
@@ -187,6 +188,21 @@
       "submitted": "2026-11-30T16:43:59+00:00",
       "symbol": "AAPL",
       "tp": 350.28
+    },
+    "B252_AAPL_202611301510": {
+      "client_id": "B252_AAPL_202611301510",
+      "entry_id": "9d33812f-f4f1-4f68-a745-0481041e6d61",
+      "planned_risk": 4.84,
+      "qty": 5,
+      "reference_entry": 355.99,
+      "result_logged": false,
+      "side": "BUY",
+      "signal_candle": "2026-11-30T15:10:00-05:00",
+      "status": "pending",
+      "stop": 355.36,
+      "submitted": "2026-11-30T20:17:21+00:00",
+      "symbol": "AAPL",
+      "tp": 357.25
     },
     "B252_AMD_202611021405": {
       "client_id": "B252_AMD_202611021405",
@@ -1274,7 +1290,7 @@
       "result_logged": false,
       "side": "SELL",
       "signal_candle": "2026-11-30T15:05:00-05:00",
-      "status": "pending",
+      "status": "open",
       "stop": 150.61,
       "submitted": "2026-11-30T20:11:24+00:00",
       "symbol": "NVDA",
