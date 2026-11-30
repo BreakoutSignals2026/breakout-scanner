@@ -1006,3 +1006,4 @@
 {"timestamp": "2026-11-30T19:11:40+00:00", "action": "exit_accepted", "symbol": "AAL", "order_id": "b58281a2-1952-4a02-b86e-f480e097b4e0", "qty": 9}
 {"timestamp": "2026-11-30T19:25:32+00:00", "action": "closed", "symbol": "RIOT", "entry": 18.77, "exit": 18.723, "qty": 10.0, "side": "buy", "pnl": -0.47, "pnl_pct": -0.25, "reason": "trailing stop", "holding_seconds": 1423}
 {"timestamp": "2026-11-30T19:34:47+00:00", "action": "closed", "symbol": "PTON", "entry": 5.55, "exit": 5.57, "qty": 39.0, "side": "buy", "pnl": 0.78, "pnl_pct": 0.36, "reason": "trailing stop", "holding_seconds": 8510}
+{"timestamp": "2026-11-30T19:48:39+00:00", "action": "closed", "symbol": "RIVN", "entry": 12.35, "exit": 12.26, "qty": 17.0, "side": "buy", "pnl": -1.53, "pnl_pct": -0.729, "reason": "trailing stop", "holding_seconds": 8027}
