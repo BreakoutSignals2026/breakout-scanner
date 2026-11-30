@@ -9,20 +9,20 @@
     "MRVL": "2026-11-18T14:05:00-05:00",
     "MSFT": "2026-11-25T12:05:00-05:00",
     "NVDA": "2026-11-20T14:15:00-05:00",
-    "TSLA": "2026-11-09T14:35:00-05:00"
+    "TSLA": "2026-11-30T12:50:00-05:00"
   },
   "daily_diagnostics": {
     "date": "2026-11-30",
-    "scans": 35,
+    "scans": 36,
     "totals": {
       "bez_potvrdeneho_breakoutu": 10,
-      "blocked_positions": 10,
+      "blocked_positions": 11,
       "exceptions": 3,
       "malo_5min_sviecok": 178,
-      "nizky_relativny_objem": 147,
-      "submitted": 2,
-      "symbols_checked": 340,
-      "technical_signals": 5
+      "nizky_relativny_objem": 155,
+      "submitted": 3,
+      "symbols_checked": 349,
+      "technical_signals": 6
     }
   },
   "daily_diagnostics_notice": "2026-11-27",
@@ -30,13 +30,13 @@
   "last_scan_diagnostics": {
     "counts": {
       "blocked_positions": 1,
-      "exceptions": 1,
+      "exceptions": 0,
       "nizky_relativny_objem": 8,
-      "scan_seconds": 73.4,
-      "submitted": 0,
+      "scan_seconds": 75.1,
+      "submitted": 1,
       "symbols_checked": 9,
       "technical_signals": 1,
-      "time_ny": "2026-11-30T12:54:41-05:00"
+      "time_ny": "2026-11-30T13:00:30-05:00"
     },
     "date": "2026-11-30",
     "symbols": {
@@ -49,7 +49,7 @@
       "MRVL": "nizky_relativny_objem",
       "MSFT": "nizky_relativny_objem",
       "NVDA": "nizky_relativny_objem",
-      "TSLA": "TSLA: IEX spread 0.670% nad 0.3%"
+      "TSLA": "order_submitted"
     }
   },
   "trades": {
@@ -1343,6 +1343,21 @@
       "submitted": "2026-11-09T19:40:57+00:00",
       "symbol": "TSLA",
       "tp": 383.63
+    },
+    "B252_TSLA_202611301250": {
+      "client_id": "B252_TSLA_202611301250",
+      "entry_id": "70f920b2-c88f-4ba1-824a-f7c09e866946",
+      "planned_risk": 4.788,
+      "qty": 3,
+      "reference_entry": 412.23,
+      "result_logged": false,
+      "side": "BUY",
+      "signal_candle": "2026-11-30T12:50:00-05:00",
+      "status": "pending",
+      "stop": 410.94,
+      "submitted": "2026-11-30T17:59:56+00:00",
+      "symbol": "TSLA",
+      "tp": 414.81
     }
   },
   "version": "2.5.2"
