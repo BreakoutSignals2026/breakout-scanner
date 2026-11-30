@@ -15,7 +15,8 @@ persist_micro() {
   local files=()
   for file in fast_micro_state_v1.json fast_micro_signals_v1.jsonl \
       fast_micro_events_v1.jsonl fast_micro_results_v1.csv \
-      fast_micro_paper_state_v1.json fast_micro_paper_results_v1.csv; do
+      fast_micro_paper_state_v1.json fast_micro_paper_results_v1.csv \
+      virtual_vwap_state_v1.json virtual_vwap_results_v1.csv; do
     [[ ! -f "$file" ]] || files+=("$file")
   done
   if (("${#files[@]}" > 0)); then
@@ -83,6 +84,10 @@ while true; do
   echo "FAST MICRO PAPER + virtual cycle: NY $ny_time / $(date -u '+%H:%M:%S') UTC"
   if ! python -u scanner_fast_micro_v1.py; then
     echo "::warning::MICRO simulation/feed error; retry at next 5-minute boundary."
+  fi
+  # Independent forward-only experiment; no broker orders, isolated errors.
+  if ! python -u virtual_vwap.py; then
+    echo "::warning::VWAP virtual collector failed; inspect gaps in experiment state."
   fi
   # Persist EVERY completed cycle before sleeping or next job, even when scan
   # returned nonzero. The journal and dedupe state must survive restarts.
