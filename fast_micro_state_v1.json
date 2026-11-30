@@ -4,11 +4,8 @@
     "closed": 0,
     "pnl_usd": 0.0
   },
-  "date": "2026-11-27",
-  "seen": [
-    "HPQ:2026-11-27T15:40:00+00:00:buy",
-    "UPST:2026-11-27T16:50:00+00:00:sell"
-  ],
+  "date": "2026-11-30",
+  "seen": [],
   "symbols": {
     "AG": {
       "phase": "watching"
