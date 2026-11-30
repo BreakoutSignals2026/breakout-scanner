@@ -13,31 +13,30 @@
   },
   "daily_diagnostics": {
     "date": "2026-11-30",
-    "scans": 34,
+    "scans": 35,
     "totals": {
       "bez_potvrdeneho_breakoutu": 10,
-      "blocked_positions": 9,
-      "exceptions": 2,
+      "blocked_positions": 10,
+      "exceptions": 3,
       "malo_5min_sviecok": 178,
-      "nizky_relativny_objem": 139,
+      "nizky_relativny_objem": 147,
       "submitted": 2,
-      "symbols_checked": 331,
-      "technical_signals": 4
+      "symbols_checked": 340,
+      "technical_signals": 5
     }
   },
   "daily_diagnostics_notice": "2026-11-27",
   "daily_start_notice": "2026-11-30",
   "last_scan_diagnostics": {
     "counts": {
-      "bez_potvrdeneho_breakoutu": 1,
       "blocked_positions": 1,
-      "exceptions": 0,
+      "exceptions": 1,
       "nizky_relativny_objem": 8,
-      "scan_seconds": 73.1,
+      "scan_seconds": 73.4,
       "submitted": 0,
       "symbols_checked": 9,
-      "technical_signals": 0,
-      "time_ny": "2026-11-30T12:48:54-05:00"
+      "technical_signals": 1,
+      "time_ny": "2026-11-30T12:54:41-05:00"
     },
     "date": "2026-11-30",
     "symbols": {
@@ -47,10 +46,10 @@
       "GOOGL": "nizky_relativny_objem",
       "INTC": "position_or_order_blocked",
       "META": "nizky_relativny_objem",
-      "MRVL": "bez_potvrdeneho_breakoutu",
+      "MRVL": "nizky_relativny_objem",
       "MSFT": "nizky_relativny_objem",
       "NVDA": "nizky_relativny_objem",
-      "TSLA": "nizky_relativny_objem"
+      "TSLA": "TSLA: IEX spread 0.670% nad 0.3%"
     }
   },
   "trades": {
