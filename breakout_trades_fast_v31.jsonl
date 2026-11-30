@@ -1017,3 +1017,6 @@
 {"timestamp": "2026-11-30T20:45:34+00:00", "action": "eod_stop_cancel_requested", "symbol": "AAL", "id": "b58281a2-1952-4a02-b86e-f480e097b4e0"}
 {"timestamp": "2026-11-30T20:45:35+00:00", "action": "eod_stop_cancel_requested", "symbol": "NU", "id": "f2c8e137-d290-4689-ae90-60eca023aba0"}
 {"timestamp": "2026-11-30T20:45:37+00:00", "action": "eod_stop_cancel_requested", "symbol": "SOFI", "id": "692623d9-515b-4f3b-893c-edd3f28c68a3"}
+{"timestamp": "2026-11-30T20:46:12+00:00", "action": "eod_close_submitted", "symbol": "AAL", "qty": 9, "order_id": "d0c8386e-c2f5-4578-9931-4ac3729166cd"}
+{"timestamp": "2026-11-30T20:46:15+00:00", "action": "eod_close_submitted", "symbol": "NU", "qty": 18, "order_id": "2c84984b-22f8-4e5f-a5ed-6a8030a82d57"}
+{"timestamp": "2026-11-30T20:46:18+00:00", "action": "eod_close_submitted", "symbol": "SOFI", "qty": 14, "order_id": "455ed552-1f56-48cc-b1e5-63c33c81be92"}

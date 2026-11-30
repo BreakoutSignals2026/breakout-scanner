@@ -88,6 +88,7 @@
     "AAL": {
       "bar_key": "2026-11-30T19:05:00+00:00",
       "close_cid": "FAST31C_AAL_11301905000000",
+      "close_order_id": "d0c8386e-c2f5-4578-9931-4ac3729166cd",
       "entry_cid": "FAST31E_AAL_11301905000000",
       "entry_fill_price": 12.79,
       "entry_filled_at": "2026-11-30T19:11:35.630692528Z",
@@ -99,7 +100,7 @@
       "requested_qty": 18,
       "side": "sell",
       "spread_at_entry": 0.01,
-      "status": "eod_canceling_stop",
+      "status": "eod_closing",
       "submitted_at": "2026-11-30T19:11:34+00:00",
       "symbol": "AAL"
     },
@@ -380,6 +381,7 @@
     "NU": {
       "bar_key": "2026-11-30T19:45:00+00:00",
       "close_cid": "FAST31C_NU_11301945000000",
+      "close_order_id": "2c84984b-22f8-4e5f-a5ed-6a8030a82d57",
       "entry_cid": "FAST31E_NU_11301945000000",
       "entry_fill_price": 13.01,
       "entry_filled_at": "2026-11-30T19:53:22.909589835Z",
@@ -391,7 +393,7 @@
       "requested_qty": 18,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "eod_canceling_stop",
+      "status": "eod_closing",
       "submitted_at": "2026-11-30T19:53:22+00:00",
       "symbol": "NU"
     },
@@ -524,6 +526,7 @@
     "SOFI": {
       "bar_key": "2026-11-30T20:10:00+00:00",
       "close_cid": "FAST31C_SOFI_11302010000000",
+      "close_order_id": "455ed552-1f56-48cc-b1e5-63c33c81be92",
       "entry_cid": "FAST31E_SOFI_11302010000000",
       "entry_fill_price": 13.38,
       "entry_filled_at": "2026-11-30T20:16:34.045330942Z",
@@ -535,7 +538,7 @@
       "requested_qty": 17,
       "side": "sell",
       "spread_at_entry": 0.01,
-      "status": "eod_canceling_stop",
+      "status": "eod_closing",
       "submitted_at": "2026-11-30T20:16:30+00:00",
       "symbol": "SOFI"
     },
