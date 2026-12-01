@@ -729,6 +729,21 @@
       "symbol": "LYFT",
       "tp": 16.4
     },
+    "MICRO1_LYFT_202612011120": {
+      "client_id": "MICRO1_LYFT_202612011120",
+      "entry_id": "14364431-3f67-4b6a-bb10-021250d398ad",
+      "planned_risk": 0.94,
+      "qty": 8,
+      "reference_entry": 17.44,
+      "result_logged": false,
+      "side": "BUY",
+      "signal_candle": "2026-12-01T16:20:00+00:00",
+      "status": "pending",
+      "stop": 17.35,
+      "submitted": "2026-12-01T16:25:48+00:00",
+      "symbol": "LYFT",
+      "tp": 17.67
+    },
     "MICRO1_NCLH_202611041140": {
       "client_id": "MICRO1_NCLH_202611041140",
       "entry_id": "47133970-614c-4ec3-bc16-ae79e09f64ec",
