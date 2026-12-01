@@ -13,15 +13,15 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-01",
-    "scans": 44,
+    "scans": 45,
     "totals": {
       "bez_potvrdeneho_breakoutu": 42,
-      "blocked_positions": 23,
+      "blocked_positions": 24,
       "exceptions": 3,
       "malo_5min_sviecok": 172,
-      "nizky_relativny_objem": 199,
+      "nizky_relativny_objem": 208,
       "submitted": 1,
-      "symbols_checked": 417,
+      "symbols_checked": 426,
       "technical_signals": 4
     }
   },
@@ -29,15 +29,14 @@
   "daily_start_notice": "2026-12-01",
   "last_scan_diagnostics": {
     "counts": {
-      "bez_potvrdeneho_breakoutu": 1,
       "blocked_positions": 1,
-      "exceptions": 1,
-      "nizky_relativny_objem": 7,
-      "scan_seconds": 72.7,
+      "exceptions": 0,
+      "nizky_relativny_objem": 9,
+      "scan_seconds": 72.3,
       "submitted": 0,
       "symbols_checked": 9,
-      "technical_signals": 1,
-      "time_ny": "2026-12-01T13:46:34-05:00"
+      "technical_signals": 0,
+      "time_ny": "2026-12-01T13:52:19-05:00"
     },
     "date": "2026-12-01",
     "symbols": {
@@ -48,8 +47,8 @@
       "INTC": "nizky_relativny_objem",
       "META": "nizky_relativny_objem",
       "MRVL": "nizky_relativny_objem",
-      "MSFT": "bez_potvrdeneho_breakoutu",
-      "NVDA": "NVDA: IEX spread 0.857% nad 0.3%",
+      "MSFT": "nizky_relativny_objem",
+      "NVDA": "nizky_relativny_objem",
       "TSLA": "position_or_order_blocked"
     }
   },
