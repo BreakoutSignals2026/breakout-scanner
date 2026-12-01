@@ -177,7 +177,7 @@ def main(now=None):
             continue
         for sym in SYMBOLS:
             bs = data.get(sym, [])
-            if not bs or now - dt(bs[-1]['t']) > timedelta(minutes=8):
+            if not bs or now - (dt(bs[-1]['t']) + timedelta(minutes=5)) > timedelta(minutes=6):
                 continue
             key = sym + ':' + bs[-1]['t']
             if state['processed'].get(sym) == key:

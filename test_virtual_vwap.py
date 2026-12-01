@@ -94,5 +94,24 @@ class VirtualTests(unittest.TestCase):
         self.assertEqual(methods, ['GET'])
 
 
+    def test_normal_45_second_scan_accepts_latest_published_candle(self):
+        # At 16:00:45, the 15:55 bar is too young for the 60s publication
+        # delay. The latest eligible bar starts at 15:50, 10m45s earlier.
+        import json
+        now = self.t + timedelta(seconds=45)
+        bs = [self.bar(-10-5*i) for i in range(14,-1,-1)]
+        with tempfile.TemporaryDirectory() as folder, \
+             patch.object(v, 'STATE', Path(folder)/'state.json'), \
+             patch.object(v, 'RESULTS', Path(folder)/'results.csv'), \
+             patch.object(v, 'SYMBOLS', ['TEST']), \
+             patch.object(v, 'calendar', return_value=(self.t-timedelta(hours=2),self.t+timedelta(hours=2))), \
+             patch.object(v, 'fetch', return_value={'TEST':bs}), \
+             patch.object(v, 'signal', return_value=None) as analyze:
+            v.main(now)
+            analyze.assert_called_once()
+            state = json.loads(v.STATE.read_text())
+            self.assertIn('TEST', state['processed'])
+
+
 if __name__ == '__main__':
     unittest.main()
