@@ -1,17 +1,11 @@
 {
   "daily": {
-    "attempts": 3,
-    "closed": 3,
-    "pnl_usd": -1.01
+    "attempts": 0,
+    "closed": 0,
+    "pnl_usd": 0.0
   },
-  "date": "2026-11-30",
-  "seen": [
-    "HBAN:2026-11-30T20:20:00+00:00:buy",
-    "LYFT:2026-11-30T19:55:00+00:00:sell",
-    "NCLH:2026-11-30T16:10:00+00:00:buy",
-    "NCLH:2026-11-30T17:50:00+00:00:buy",
-    "PFE:2026-11-30T17:45:00+00:00:buy"
-  ],
+  "date": "2026-12-01",
+  "seen": [],
   "symbols": {
     "AG": {
       "phase": "watching"
@@ -20,7 +14,7 @@
       "phase": "watching"
     },
     "HBAN": {
-      "phase": "closed"
+      "phase": "watching"
     },
     "HPQ": {
       "phase": "watching"
@@ -35,10 +29,10 @@
       "phase": "watching"
     },
     "NCLH": {
-      "phase": "closed"
+      "phase": "watching"
     },
     "PFE": {
-      "phase": "closed"
+      "phase": "watching"
     },
     "T": {
       "phase": "watching"
