@@ -1027,3 +1027,4 @@
 {"timestamp": "2026-12-01T15:47:28+00:00", "action": "exit_accepted", "symbol": "MARA", "order_id": "d7a5ce2a-14d3-4485-a672-5efaaccf66a8", "qty": 34}
 {"timestamp": "2026-12-01T15:52:05+00:00", "action": "entry_submitted", "symbol": "SNAP", "order_id": "41a03b9d-8a87-4876-9634-09743ef8faf3", "requested_qty": 37, "reference": 5.86, "side": "buy", "estimated_risk": 2.97, "spread_percent": 0.171, "rel_volume": 2.600495482284198, "breakout_percent": 0.34305317324184514, "bar_notional_usd": 1344289.05, "quote_age_seconds": 0.416265, "chase_percent": 0.1709401709401825, "signal_age_seconds": 125}
 {"timestamp": "2026-12-01T15:52:09+00:00", "action": "exit_accepted", "symbol": "SNAP", "order_id": "c094fe71-d0fc-4297-a6d9-ef23dcadd54d", "qty": 37}
+{"timestamp": "2026-12-01T16:05:47+00:00", "action": "closed", "symbol": "MARA", "entry": 6.41, "exit": 6.39, "qty": 34.0, "side": "buy", "pnl": -0.68, "pnl_pct": -0.312, "reason": "trailing stop", "holding_seconds": 991}
