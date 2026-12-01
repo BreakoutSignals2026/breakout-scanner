@@ -1,11 +1,12 @@
 {
   "daily": {
-    "attempts": 2,
+    "attempts": 3,
     "closed": 1,
     "pnl_usd": -0.84
   },
   "date": "2026-12-01",
   "seen": [
+    "KGC:2026-12-01T16:30:00+00:00:buy",
     "LYFT:2026-12-01T16:20:00+00:00:buy",
     "XPEV:2026-12-01T15:40:00+00:00:sell"
   ],
@@ -26,12 +27,27 @@
       "phase": "watching"
     },
     "KGC": {
-      "phase": "watching"
+      "phase": "pending",
+      "signal": {
+        "bar_key": "2026-12-01T16:30:00+00:00",
+        "breakout_level": 19.23,
+        "breakout_percent": 0.1560062402496159,
+        "entry_close": 19.26,
+        "prior_avg_bar_notional_usd": 232293.91,
+        "quote_spread": 0.00999999999999801,
+        "quote_spread_pct": 0.05190760446404366,
+        "rel_volume": 2.9224727432510367,
+        "side": "buy",
+        "signal_bar_notional_usd": 683190.72,
+        "signal_bar_shares": 35472,
+        "signal_bar_trades": 80,
+        "symbol": "KGC"
+      }
     },
     "LYFT": {
       "entry": 17.433710000000005,
       "entry_bar": "2026-12-01T16:25:00+00:00",
-      "last_bar": "2026-12-01T16:25:00+00:00",
+      "last_bar": "2026-12-01T16:30:00+00:00",
       "phase": "open",
       "qty": 8,
       "signal": {
