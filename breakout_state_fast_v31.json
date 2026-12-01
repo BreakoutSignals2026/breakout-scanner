@@ -91,11 +91,12 @@
       "exit_cid": "FAST31X_AAL_12011915000000",
       "exit_order_id": "6ee5203f-253f-4a33-88cc-afa0a558bde9",
       "filled_qty": 19,
+      "realized_pnl": -2.47,
       "reference_price": 12.27,
       "requested_qty": 19,
       "side": "sell",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "closed",
       "submitted_at": "2026-12-01T19:22:01+00:00",
       "symbol": "AAL"
     },
