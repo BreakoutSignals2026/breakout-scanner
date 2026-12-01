@@ -13,3 +13,7 @@ Runs from scripts/fast_micro_session.sh at the existing 5-minute cadence. A coll
 Outputs: virtual_vwap_state_v1.json (checks, pending/open, results, cancellations), virtual_vwap_results_v1.csv (book, entries, exits, costs, P/L). Review after 20 trading sessions; report sample size, unresolved positions, cost sensitivity and baseline vs QQQ-filter. This rule was designed after examining November data, so forward results are the validation, not the prior retrospective comparison.
 
 Validation: python -m unittest -v test_virtual_vwap.py. Tests cover future entry, early close, gaps, ambiguous candles, costs, signal confirmation, missing bars and GET-only network surface.
+
+## Data quality correction — 2026-12-01
+
+The initial freshness check compared candle START age against 8 minutes. At the normal 45-second scan slot, the 60-second publication delay means the latest eligible 5-minute candle starts 10m45s earlier; this prevented signal evaluation. The check now measures age from candle CLOSE with a six-minute ceiling. A regression test reproduces the normal slot. Exclude 2026-11-30 and the pre-fix part of 2026-12-01 from strategy evaluation; their empty journals are not evidence of no qualifying signals. Resume forward collection with the next job checkout; do not backfill historical entries into the forward experiment.
