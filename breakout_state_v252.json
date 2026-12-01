@@ -13,15 +13,15 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-01",
-    "scans": 56,
+    "scans": 57,
     "totals": {
-      "bez_potvrdeneho_breakoutu": 56,
+      "bez_potvrdeneho_breakoutu": 57,
       "blocked_positions": 32,
-      "exceptions": 5,
+      "exceptions": 6,
       "malo_5min_sviecok": 172,
-      "nizky_relativny_objem": 293,
+      "nizky_relativny_objem": 301,
       "submitted": 2,
-      "symbols_checked": 528,
+      "symbols_checked": 538,
       "technical_signals": 7
     }
   },
@@ -29,14 +29,15 @@
   "daily_start_notice": "2026-12-01",
   "last_scan_diagnostics": {
     "counts": {
+      "bez_potvrdeneho_breakoutu": 1,
       "blocked_positions": 0,
-      "exceptions": 0,
-      "nizky_relativny_objem": 10,
-      "scan_seconds": 80.3,
+      "exceptions": 1,
+      "nizky_relativny_objem": 8,
+      "scan_seconds": 81.2,
       "submitted": 0,
       "symbols_checked": 10,
       "technical_signals": 0,
-      "time_ny": "2026-12-01T14:55:59-05:00"
+      "time_ny": "2026-12-01T15:01:53-05:00"
     },
     "date": "2026-12-01",
     "symbols": {
@@ -44,8 +45,8 @@
       "AMD": "nizky_relativny_objem",
       "AMZN": "nizky_relativny_objem",
       "GOOGL": "nizky_relativny_objem",
-      "INTC": "nizky_relativny_objem",
-      "META": "nizky_relativny_objem",
+      "INTC": "bez_potvrdeneho_breakoutu",
+      "META": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "MRVL": "nizky_relativny_objem",
       "MSFT": "nizky_relativny_objem",
       "NVDA": "nizky_relativny_objem",
