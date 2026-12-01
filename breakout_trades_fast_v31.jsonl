@@ -1063,3 +1063,11 @@
 {"timestamp": "2026-12-01T20:25:59+00:00", "action": "exit_accepted", "symbol": "CLF", "order_id": "763ef22c-e929-402e-bfee-d20866c71a89", "qty": 18}
 {"timestamp": "2026-12-01T20:30:32+00:00", "action": "closed", "symbol": "DKNG", "entry": 17.75, "exit": 17.54, "qty": 5.0, "side": "buy", "pnl": -1.05, "pnl_pct": -1.183, "reason": "trailing stop", "holding_seconds": 4849}
 {"timestamp": "2026-12-01T20:35:05+00:00", "action": "closed", "symbol": "IREN", "entry": 16.09, "exit": 16.27, "qty": 11.0, "side": "sell", "pnl": -1.98, "pnl_pct": -1.119, "reason": "trailing stop", "holding_seconds": 652}
+{"timestamp": "2026-12-01T20:45:31+00:00", "action": "eod_stop_cancel_requested", "symbol": "AA", "id": "435f8d79-5363-4ad3-87f7-17eebba01408"}
+{"timestamp": "2026-12-01T20:45:31+00:00", "action": "eod_stop_cancel_requested", "symbol": "BB", "id": "6c0f02c8-1916-4c1e-814b-3dde4b0c5e58"}
+{"timestamp": "2026-12-01T20:45:31+00:00", "action": "eod_stop_cancel_requested", "symbol": "CLF", "id": "763ef22c-e929-402e-bfee-d20866c71a89"}
+{"timestamp": "2026-12-01T20:45:31+00:00", "action": "eod_stop_cancel_requested", "symbol": "GME", "id": "54e39fdb-0be7-4677-862c-52fc12c61871"}
+{"timestamp": "2026-12-01T20:45:32+00:00", "action": "eod_stop_cancel_requested", "symbol": "PATH", "id": "145787d2-9199-4b73-a92c-b80c0897fb3f"}
+{"timestamp": "2026-12-01T20:45:32+00:00", "action": "eod_stop_cancel_requested", "symbol": "PTON", "id": "c67458e3-c115-432a-8432-16062c9eb376"}
+{"timestamp": "2026-12-01T20:45:32+00:00", "action": "eod_stop_cancel_requested", "symbol": "RGTI", "id": "58ebd1ae-fae6-4a27-bf5b-9763964714e6"}
+{"timestamp": "2026-12-01T20:45:32+00:00", "action": "eod_stop_cancel_requested", "symbol": "RIVN", "id": "2b849b9a-4ec0-4b49-8c02-186c82de731d"}
