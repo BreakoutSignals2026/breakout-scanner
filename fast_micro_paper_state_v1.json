@@ -633,7 +633,7 @@
       "result_logged": false,
       "side": "BUY",
       "signal_candle": "2026-12-01T16:30:00+00:00",
-      "status": "pending",
+      "status": "open",
       "stop": 19.18,
       "submitted": "2026-12-01T16:35:48+00:00",
       "symbol": "KGC",
