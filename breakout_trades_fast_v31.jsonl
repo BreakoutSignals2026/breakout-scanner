@@ -1071,3 +1071,19 @@
 {"timestamp": "2026-12-01T20:45:32+00:00", "action": "eod_stop_cancel_requested", "symbol": "PTON", "id": "c67458e3-c115-432a-8432-16062c9eb376"}
 {"timestamp": "2026-12-01T20:45:32+00:00", "action": "eod_stop_cancel_requested", "symbol": "RGTI", "id": "58ebd1ae-fae6-4a27-bf5b-9763964714e6"}
 {"timestamp": "2026-12-01T20:45:32+00:00", "action": "eod_stop_cancel_requested", "symbol": "RIVN", "id": "2b849b9a-4ec0-4b49-8c02-186c82de731d"}
+{"timestamp": "2026-12-01T20:46:05+00:00", "action": "eod_close_submitted", "symbol": "AA", "qty": 6, "order_id": "b9661c4b-eb64-4fca-bdf5-12e577f06560"}
+{"timestamp": "2026-12-01T20:46:06+00:00", "action": "eod_close_submitted", "symbol": "BB", "qty": 20, "order_id": "5aa3c519-3920-4f43-a3c7-77f2a787c17a"}
+{"timestamp": "2026-12-01T20:46:07+00:00", "action": "eod_close_submitted", "symbol": "CLF", "qty": 18, "order_id": "57463edb-17df-4838-ad02-41632cb0e81f"}
+{"timestamp": "2026-12-01T20:46:07+00:00", "action": "eod_close_submitted", "symbol": "GME", "qty": 5, "order_id": "98c33a89-728d-43c1-801f-d2f531f7d0e3"}
+{"timestamp": "2026-12-01T20:46:08+00:00", "action": "eod_close_submitted", "symbol": "PATH", "qty": 16, "order_id": "87376369-5ea9-4e77-a5f3-8d0b2d5a9315"}
+{"timestamp": "2026-12-01T20:46:09+00:00", "action": "eod_close_submitted", "symbol": "PTON", "qty": 12, "order_id": "db894497-6ce7-4af4-92f1-58f507521025"}
+{"timestamp": "2026-12-01T20:46:09+00:00", "action": "eod_close_submitted", "symbol": "RGTI", "qty": 23, "order_id": "e6f278f1-b94d-45b8-94b0-987353c25951"}
+{"timestamp": "2026-12-01T20:46:10+00:00", "action": "eod_close_submitted", "symbol": "RIVN", "qty": 18, "order_id": "ae89a36c-bcf6-449b-aba3-c418abb19e21"}
+{"timestamp": "2026-12-01T20:46:43+00:00", "action": "closed", "symbol": "AA", "entry": 37.48, "exit": 37.62, "qty": 6.0, "side": "buy", "pnl": 0.84, "pnl_pct": 0.374, "reason": "koniec seansy", "holding_seconds": 13797}
+{"timestamp": "2026-12-01T20:46:43+00:00", "action": "closed", "symbol": "BB", "entry": 9.77, "exit": 9.92, "qty": 20.0, "side": "buy", "pnl": 3.0, "pnl_pct": 1.535, "reason": "koniec seansy", "holding_seconds": 3950}
+{"timestamp": "2026-12-01T20:46:44+00:00", "action": "closed", "symbol": "CLF", "entry": 12.57, "exit": 12.55, "qty": 18.0, "side": "sell", "pnl": 0.36, "pnl_pct": 0.159, "reason": "koniec seansy", "holding_seconds": 1214}
+{"timestamp": "2026-12-01T20:46:44+00:00", "action": "closed", "symbol": "GME", "entry": 26.09, "exit": 25.74, "qty": 5.0, "side": "sell", "pnl": 1.75, "pnl_pct": 1.342, "reason": "koniec seansy", "holding_seconds": 7240}
+{"timestamp": "2026-12-01T20:46:45+00:00", "action": "closed", "symbol": "PATH", "entry": 12.2, "exit": 12.28, "qty": 16.0, "side": "buy", "pnl": 1.28, "pnl_pct": 0.656, "reason": "koniec seansy", "holding_seconds": 9152}
+{"timestamp": "2026-12-01T20:46:45+00:00", "action": "closed", "symbol": "PTON", "entry": 5.68, "exit": 5.66, "qty": 12.0, "side": "buy", "pnl": -0.24, "pnl_pct": -0.352, "reason": "koniec seansy", "holding_seconds": 2044}
+{"timestamp": "2026-12-01T20:46:45+00:00", "action": "closed", "symbol": "RGTI", "entry": 9.83, "exit": 9.92, "qty": 23.0, "side": "buy", "pnl": 2.07, "pnl_pct": 0.916, "reason": "koniec seansy", "holding_seconds": 9434}
+{"timestamp": "2026-12-01T20:46:46+00:00", "action": "closed", "symbol": "RIVN", "entry": 12.44, "exit": 12.47, "qty": 18.0, "side": "sell", "pnl": -0.54, "pnl_pct": -0.241, "reason": "koniec seansy", "holding_seconds": 5331}
