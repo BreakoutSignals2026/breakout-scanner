@@ -1056,3 +1056,4 @@
 {"timestamp": "2026-12-01T19:40:20+00:00", "action": "exit_accepted", "symbol": "BB", "order_id": "6c0f02c8-1916-4c1e-814b-3dde4b0c5e58", "qty": 20}
 {"timestamp": "2026-12-01T20:12:04+00:00", "action": "entry_submitted", "symbol": "PTON", "order_id": "8c74acca-52d1-4688-8af5-a1ecf32c3214", "requested_qty": 38, "reference": 5.68, "side": "buy", "estimated_risk": 2.97, "spread_percent": 0.176, "rel_volume": 2.1735353418975745, "breakout_percent": 0.2650176678445173, "bar_notional_usd": 89216.68, "quote_age_seconds": 0.073762, "chase_percent": 0.08810572687224483, "signal_age_seconds": 125}
 {"timestamp": "2026-12-01T20:12:10+00:00", "action": "exit_accepted", "symbol": "PTON", "order_id": "c67458e3-c115-432a-8432-16062c9eb376", "qty": 12}
+{"timestamp": "2026-12-01T20:16:42+00:00", "action": "closed", "symbol": "AAL", "entry": 12.29, "exit": 12.42, "qty": 19.0, "side": "sell", "pnl": -2.47, "pnl_pct": -1.058, "reason": "trailing stop", "holding_seconds": 3136}
