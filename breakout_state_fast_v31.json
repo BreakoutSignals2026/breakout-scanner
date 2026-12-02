@@ -189,11 +189,12 @@
       "exit_cid": "FAST31X_CLF_12021610000000",
       "exit_order_id": "2052bf64-b87e-4f97-ba46-1f99cbae722f",
       "filled_qty": 19,
+      "realized_pnl": -1.52,
       "reference_price": 11.78,
       "requested_qty": 19,
       "side": "sell",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "closed",
       "submitted_at": "2026-12-02T16:18:55+00:00",
       "symbol": "CLF"
     },
