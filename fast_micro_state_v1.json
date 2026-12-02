@@ -1,13 +1,15 @@
 {
   "daily": {
-    "attempts": 3,
-    "closed": 2,
-    "pnl_usd": -1.67
+    "attempts": 5,
+    "closed": 4,
+    "pnl_usd": -3.36
   },
   "date": "2026-12-02",
   "seen": [
     "AG:2026-12-02T16:20:00+00:00:sell",
     "CDE:2026-12-02T16:25:00+00:00:sell",
+    "HBAN:2026-12-02T18:15:00+00:00:buy",
+    "HPQ:2026-12-02T18:10:00+00:00:buy",
     "KGC:2026-12-02T17:35:00+00:00:buy",
     "XPEV:2026-12-02T16:20:00+00:00:sell"
   ],
@@ -19,35 +21,35 @@
       "phase": "watching"
     },
     "HBAN": {
-      "phase": "watching"
+      "entry": 14.772379999999998,
+      "entry_bar": "2026-12-02T18:20:00+00:00",
+      "last_bar": "2026-12-02T18:25:00+00:00",
+      "phase": "open",
+      "qty": 10,
+      "signal": {
+        "bar_key": "2026-12-02T18:15:00+00:00",
+        "breakout_level": 14.735,
+        "breakout_percent": 0.20359687818120895,
+        "entry_close": 14.765,
+        "prior_avg_bar_notional_usd": 114738.75,
+        "quote_spread": 0.009999999999999787,
+        "quote_spread_pct": 0.06772773450727929,
+        "rel_volume": 2.8937034384719804,
+        "side": "buy",
+        "signal_bar_notional_usd": 333113.17,
+        "signal_bar_shares": 22561,
+        "signal_bar_trades": 52,
+        "symbol": "HBAN"
+      }
     },
     "HPQ": {
-      "phase": "watching"
+      "phase": "closed"
     },
     "KEY": {
       "phase": "watching"
     },
     "KGC": {
-      "entry": 19.859922499999996,
-      "entry_bar": "2026-12-02T17:40:00+00:00",
-      "last_bar": "2026-12-02T18:00:00+00:00",
-      "phase": "open",
-      "qty": 7,
-      "signal": {
-        "bar_key": "2026-12-02T17:35:00+00:00",
-        "breakout_level": 19.79,
-        "breakout_percent": 0.25265285497726486,
-        "entry_close": 19.84,
-        "prior_avg_bar_notional_usd": 151212.81,
-        "quote_spread": 0.010000000000001563,
-        "quote_spread_pct": 0.05041593143434112,
-        "rel_volume": 2.235304351608203,
-        "side": "buy",
-        "signal_bar_notional_usd": 339879.04,
-        "signal_bar_shares": 17131,
-        "signal_bar_trades": 83,
-        "symbol": "KGC"
-      }
+      "phase": "closed"
     },
     "LYFT": {
       "phase": "watching"
