@@ -386,6 +386,7 @@
     "NU": {
       "bar_key": "2026-12-02T18:00:00+00:00",
       "close_cid": "FAST31C_NU_12021800000000",
+      "close_order_id": "4843a1d0-e906-4b4a-aa2d-deb1387ad8bf",
       "entry_cid": "FAST31E_NU_12021800000000",
       "entry_fill_price": 12.6,
       "entry_filled_at": "2026-12-02T18:08:28.507269746Z",
@@ -397,7 +398,7 @@
       "requested_qty": 18,
       "side": "sell",
       "spread_at_entry": 0.01,
-      "status": "eod_canceling_stop",
+      "status": "eod_closing",
       "submitted_at": "2026-12-02T18:08:26+00:00",
       "symbol": "NU"
     },
@@ -424,6 +425,7 @@
     "PTON": {
       "bar_key": "2026-12-02T18:35:00+00:00",
       "close_cid": "FAST31C_PTON_12021835000000",
+      "close_order_id": "b3586050-1496-4684-bfbb-5fa72b4597b5",
       "entry_cid": "FAST31E_PTON_12021835000000",
       "entry_fill_price": 5.86,
       "entry_filled_at": "2026-12-02T18:44:46.032049475Z",
@@ -435,7 +437,7 @@
       "requested_qty": 37,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "eod_canceling_stop",
+      "status": "eod_closing",
       "submitted_at": "2026-12-02T18:44:44+00:00",
       "symbol": "PTON"
     },
