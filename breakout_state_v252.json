@@ -13,15 +13,15 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-02",
-    "scans": 55,
+    "scans": 56,
     "totals": {
-      "bez_potvrdeneho_breakoutu": 52,
-      "blocked_positions": 55,
+      "bez_potvrdeneho_breakoutu": 56,
+      "blocked_positions": 57,
       "exceptions": 7,
       "malo_5min_sviecok": 175,
-      "nizky_relativny_objem": 254,
+      "nizky_relativny_objem": 258,
       "submitted": 7,
-      "symbols_checked": 495,
+      "symbols_checked": 503,
       "technical_signals": 12
     }
   },
@@ -30,25 +30,25 @@
   "last_scan_diagnostics": {
     "counts": {
       "bez_potvrdeneho_breakoutu": 4,
-      "blocked_positions": 3,
+      "blocked_positions": 2,
       "exceptions": 0,
-      "nizky_relativny_objem": 3,
-      "scan_seconds": 56.8,
+      "nizky_relativny_objem": 4,
+      "scan_seconds": 65.0,
       "submitted": 0,
-      "symbols_checked": 7,
+      "symbols_checked": 8,
       "technical_signals": 0,
-      "time_ny": "2026-12-02T14:48:01-05:00"
+      "time_ny": "2026-12-02T14:53:40-05:00"
     },
     "date": "2026-12-02",
     "symbols": {
       "AAPL": "nizky_relativny_objem",
       "AMD": "position_or_order_blocked",
       "AMZN": "bez_potvrdeneho_breakoutu",
-      "GOOGL": "bez_potvrdeneho_breakoutu",
+      "GOOGL": "nizky_relativny_objem",
       "INTC": "position_or_order_blocked",
-      "META": "nizky_relativny_objem",
-      "MRVL": "bez_potvrdeneho_breakoutu",
-      "MSFT": "position_or_order_blocked",
+      "META": "bez_potvrdeneho_breakoutu",
+      "MRVL": "nizky_relativny_objem",
+      "MSFT": "bez_potvrdeneho_breakoutu",
       "NVDA": "nizky_relativny_objem",
       "TSLA": "bez_potvrdeneho_breakoutu"
     }
@@ -1240,10 +1240,10 @@
       "planned_risk": 4.165,
       "qty": 3,
       "reference_entry": 476.6,
-      "result_logged": false,
+      "result_logged": true,
       "side": "BUY",
       "signal_candle": "2026-12-02T14:30:00-05:00",
-      "status": "open",
+      "status": "closed",
       "stop": 475.75,
       "submitted": "2026-12-02T19:36:50+00:00",
       "symbol": "MSFT",
