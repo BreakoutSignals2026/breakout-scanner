@@ -13,13 +13,13 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-02",
-    "scans": 16,
+    "scans": 17,
     "totals": {
       "blocked_positions": 0,
-      "exceptions": 0,
-      "malo_5min_sviecok": 160,
+      "exceptions": 1,
+      "malo_5min_sviecok": 169,
       "submitted": 0,
-      "symbols_checked": 160,
+      "symbols_checked": 170,
       "technical_signals": 0
     }
   },
@@ -28,17 +28,17 @@
   "last_scan_diagnostics": {
     "counts": {
       "blocked_positions": 0,
-      "exceptions": 0,
-      "malo_5min_sviecok": 10,
-      "scan_seconds": 80.7,
+      "exceptions": 1,
+      "malo_5min_sviecok": 9,
+      "scan_seconds": 80.8,
       "submitted": 0,
       "symbols_checked": 10,
       "technical_signals": 0,
-      "time_ny": "2026-12-02T11:03:43-05:00"
+      "time_ny": "2026-12-02T11:09:37-05:00"
     },
     "date": "2026-12-02",
     "symbols": {
-      "AAPL": "malo_5min_sviecok",
+      "AAPL": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "AMD": "malo_5min_sviecok",
       "AMZN": "malo_5min_sviecok",
       "GOOGL": "malo_5min_sviecok",
