@@ -1111,3 +1111,4 @@
 {"timestamp": "2026-12-02T18:44:48+00:00", "action": "exit_accepted", "symbol": "PTON", "order_id": "9d8247a9-a93e-4300-a5ed-f1782037f017", "qty": 37}
 {"timestamp": "2026-12-02T19:11:57+00:00", "action": "entry_submitted", "symbol": "CLSK", "order_id": "1dd0666e-2f7e-4d28-9350-bb7c8953af40", "requested_qty": 37, "reference": 5.81, "side": "buy", "estimated_risk": 2.95, "spread_percent": 0.172, "rel_volume": 3.0323892251536293, "breakout_percent": 0.43215211754536675, "bar_notional_usd": 190655.15, "quote_age_seconds": 0.897673, "chase_percent": 0.0, "signal_age_seconds": 118}
 {"timestamp": "2026-12-02T19:12:00+00:00", "action": "exit_accepted", "symbol": "CLSK", "order_id": "afe8d1d1-22d7-4e96-b81a-15b4a81e9c32", "qty": 37}
+{"timestamp": "2026-12-02T20:19:53+00:00", "action": "closed", "symbol": "CLSK", "entry": 5.81, "exit": 5.79, "qty": 37.0, "side": "buy", "pnl": -0.74, "pnl_pct": -0.344, "reason": "trailing stop", "holding_seconds": 3833}

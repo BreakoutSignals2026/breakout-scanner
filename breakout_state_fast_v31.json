@@ -207,11 +207,12 @@
       "exit_cid": "FAST31X_CLSK_12021905000000",
       "exit_order_id": "afe8d1d1-22d7-4e96-b81a-15b4a81e9c32",
       "filled_qty": 37,
+      "realized_pnl": -0.74,
       "reference_price": 5.81,
       "requested_qty": 37,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "closed",
       "submitted_at": "2026-12-02T19:11:57+00:00",
       "symbol": "CLSK"
     },
