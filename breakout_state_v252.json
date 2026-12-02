@@ -1,11 +1,11 @@
 {
   "cooldown": {
     "AAPL": "2026-11-30T15:10:00-05:00",
-    "AMD": "2026-11-27T11:50:00-05:00",
+    "AMD": "2026-12-02T12:40:00-05:00",
     "AMZN": "2026-11-25T12:05:00-05:00",
     "GOOGL": "2026-11-18T13:40:00-05:00",
     "INTC": "2026-12-02T12:25:00-05:00",
-    "META": "2026-12-01T14:20:00-05:00",
+    "META": "2026-12-02T12:40:00-05:00",
     "MRVL": "2026-12-02T12:35:00-05:00",
     "MSFT": "2026-11-25T12:05:00-05:00",
     "NVDA": "2026-11-30T15:05:00-05:00",
@@ -13,44 +13,43 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-02",
-    "scans": 33,
+    "scans": 34,
     "totals": {
       "bez_potvrdeneho_breakoutu": 13,
-      "blocked_positions": 2,
+      "blocked_positions": 4,
       "exceptions": 4,
       "malo_5min_sviecok": 175,
-      "nizky_relativny_objem": 134,
-      "submitted": 2,
-      "symbols_checked": 328,
-      "technical_signals": 4
+      "nizky_relativny_objem": 140,
+      "submitted": 4,
+      "symbols_checked": 336,
+      "technical_signals": 6
     }
   },
   "daily_diagnostics_notice": "2026-12-01",
   "daily_start_notice": "2026-12-02",
   "last_scan_diagnostics": {
     "counts": {
-      "bez_potvrdeneho_breakoutu": 2,
-      "blocked_positions": 1,
+      "blocked_positions": 2,
       "exceptions": 0,
       "nizky_relativny_objem": 6,
-      "scan_seconds": 74.2,
-      "submitted": 1,
-      "symbols_checked": 9,
-      "technical_signals": 1,
-      "time_ny": "2026-12-02T12:44:19-05:00"
+      "scan_seconds": 66.7,
+      "submitted": 2,
+      "symbols_checked": 8,
+      "technical_signals": 2,
+      "time_ny": "2026-12-02T12:50:00-05:00"
     },
     "date": "2026-12-02",
     "symbols": {
       "AAPL": "nizky_relativny_objem",
-      "AMD": "nizky_relativny_objem",
+      "AMD": "order_submitted",
       "AMZN": "nizky_relativny_objem",
       "GOOGL": "nizky_relativny_objem",
       "INTC": "position_or_order_blocked",
-      "META": "bez_potvrdeneho_breakoutu",
-      "MRVL": "order_submitted",
+      "META": "order_submitted",
+      "MRVL": "position_or_order_blocked",
       "MSFT": "nizky_relativny_objem",
       "NVDA": "nizky_relativny_objem",
-      "TSLA": "bez_potvrdeneho_breakoutu"
+      "TSLA": "nizky_relativny_objem"
     }
   },
   "trades": {
@@ -295,6 +294,21 @@
       "submitted": "2026-11-27T16:55:16+00:00",
       "symbol": "AMD",
       "tp": 427.11
+    },
+    "B252_AMD_202612021240": {
+      "client_id": "B252_AMD_202612021240",
+      "entry_id": "2d5db231-df79-4e96-b26b-1eaf0ec18555",
+      "planned_risk": 2.801,
+      "qty": 1,
+      "reference_entry": 462.57,
+      "result_logged": false,
+      "side": "BUY",
+      "signal_candle": "2026-12-02T12:40:00-05:00",
+      "status": "pending",
+      "stop": 460.26,
+      "submitted": "2026-12-02T17:49:02+00:00",
+      "symbol": "AMD",
+      "tp": 467.19
     },
     "B252_AMZN_202610221430": {
       "client_id": "B252_AMZN_202610221430",
@@ -988,6 +1002,21 @@
       "symbol": "META",
       "tp": 646.44
     },
+    "B252_META_202612021240": {
+      "client_id": "B252_META_202612021240",
+      "entry_id": "aefe57df-1ab6-442a-8d67-4596b67962e6",
+      "planned_risk": 4.907,
+      "qty": 2,
+      "reference_entry": 646.64,
+      "result_logged": false,
+      "side": "BUY",
+      "signal_candle": "2026-12-02T12:40:00-05:00",
+      "status": "pending",
+      "stop": 644.95,
+      "submitted": "2026-12-02T17:49:35+00:00",
+      "symbol": "META",
+      "tp": 650.02
+    },
     "B252_MRVL_202610291435": {
       "client_id": "B252_MRVL_202610291435",
       "entry_id": "692a4d14-2ca9-474f-9240-3c2dae519626",
@@ -1059,7 +1088,7 @@
       "result_logged": false,
       "side": "BUY",
       "signal_candle": "2026-12-02T12:35:00-05:00",
-      "status": "pending",
+      "status": "open",
       "stop": 153.35,
       "submitted": "2026-12-02T17:43:30+00:00",
       "symbol": "MRVL",
