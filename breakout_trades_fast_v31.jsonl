@@ -1091,3 +1091,4 @@
 {"timestamp": "2026-12-02T16:18:58+00:00", "action": "exit_accepted", "symbol": "CLF", "order_id": "2052bf64-b87e-4f97-ba46-1f99cbae722f", "qty": 19}
 {"timestamp": "2026-12-02T16:28:02+00:00", "action": "entry_submitted", "symbol": "LUNR", "order_id": "75006f03-983d-4462-a6f9-aa61bf091946", "requested_qty": 19, "reference": 11.18, "side": "sell", "estimated_risk": 2.93, "spread_percent": 0.179, "rel_volume": 1.5060989643268123, "breakout_percent": 0.1784121320249897, "bar_notional_usd": 73227.36, "quote_age_seconds": 0.010081, "chase_percent": 0.08936550491510087, "signal_age_seconds": 183}
 {"timestamp": "2026-12-02T16:28:05+00:00", "action": "exit_accepted", "symbol": "LUNR", "order_id": "d3ff9123-87a4-4606-be30-adf1d62bb1e2", "qty": 19}
+{"timestamp": "2026-12-02T16:50:43+00:00", "action": "closed", "symbol": "CLF", "entry": 11.78, "exit": 11.86, "qty": 19.0, "side": "sell", "pnl": -1.52, "pnl_pct": -0.679, "reason": "trailing stop", "holding_seconds": 1833}
