@@ -1,6 +1,6 @@
 {
   "daily": {
-    "attempts": 4,
+    "attempts": 5,
     "closed": 3,
     "pnl_usd": -2.47
   },
@@ -8,6 +8,7 @@
   "seen": [
     "AG:2026-12-02T16:20:00+00:00:sell",
     "CDE:2026-12-02T16:25:00+00:00:sell",
+    "HBAN:2026-12-02T18:15:00+00:00:buy",
     "HPQ:2026-12-02T18:10:00+00:00:buy",
     "KGC:2026-12-02T17:35:00+00:00:buy",
     "XPEV:2026-12-02T16:20:00+00:00:sell"
@@ -20,10 +21,29 @@
       "phase": "watching"
     },
     "HBAN": {
-      "phase": "watching"
+      "phase": "pending",
+      "signal": {
+        "bar_key": "2026-12-02T18:15:00+00:00",
+        "breakout_level": 14.735,
+        "breakout_percent": 0.20359687818120895,
+        "entry_close": 14.765,
+        "prior_avg_bar_notional_usd": 114738.75,
+        "quote_spread": 0.009999999999999787,
+        "quote_spread_pct": 0.06772773450727929,
+        "rel_volume": 2.8937034384719804,
+        "side": "buy",
+        "signal_bar_notional_usd": 333113.17,
+        "signal_bar_shares": 22561,
+        "signal_bar_trades": 52,
+        "symbol": "HBAN"
+      }
     },
     "HPQ": {
-      "phase": "pending",
+      "entry": 31.340659999999996,
+      "entry_bar": "2026-12-02T18:15:00+00:00",
+      "last_bar": "2026-12-02T18:15:00+00:00",
+      "phase": "open",
+      "qty": 5,
       "signal": {
         "bar_key": "2026-12-02T18:10:00+00:00",
         "breakout_level": 31.25,
