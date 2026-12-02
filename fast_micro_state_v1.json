@@ -28,7 +28,11 @@
       "phase": "watching"
     },
     "KGC": {
-      "phase": "pending",
+      "entry": 19.859922499999996,
+      "entry_bar": "2026-12-02T17:40:00+00:00",
+      "last_bar": "2026-12-02T17:50:00+00:00",
+      "phase": "open",
+      "qty": 7,
       "signal": {
         "bar_key": "2026-12-02T17:35:00+00:00",
         "breakout_level": 19.79,

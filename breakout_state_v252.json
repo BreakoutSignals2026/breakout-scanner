@@ -1,54 +1,53 @@
 {
   "cooldown": {
     "AAPL": "2026-11-30T15:10:00-05:00",
-    "AMD": "2026-11-27T11:50:00-05:00",
+    "AMD": "2026-12-02T12:40:00-05:00",
     "AMZN": "2026-11-25T12:05:00-05:00",
     "GOOGL": "2026-11-18T13:40:00-05:00",
     "INTC": "2026-12-02T12:25:00-05:00",
-    "META": "2026-12-01T14:20:00-05:00",
-    "MRVL": "2026-11-18T14:05:00-05:00",
+    "META": "2026-12-02T12:40:00-05:00",
+    "MRVL": "2026-12-02T12:35:00-05:00",
     "MSFT": "2026-11-25T12:05:00-05:00",
     "NVDA": "2026-11-30T15:05:00-05:00",
     "TSLA": "2026-12-01T11:25:00-05:00"
   },
   "daily_diagnostics": {
     "date": "2026-12-02",
-    "scans": 32,
+    "scans": 35,
     "totals": {
-      "bez_potvrdeneho_breakoutu": 11,
-      "blocked_positions": 1,
+      "bez_potvrdeneho_breakoutu": 13,
+      "blocked_positions": 8,
       "exceptions": 4,
       "malo_5min_sviecok": 175,
-      "nizky_relativny_objem": 128,
-      "submitted": 1,
-      "symbols_checked": 319,
-      "technical_signals": 3
+      "nizky_relativny_objem": 146,
+      "submitted": 4,
+      "symbols_checked": 342,
+      "technical_signals": 6
     }
   },
   "daily_diagnostics_notice": "2026-12-01",
   "daily_start_notice": "2026-12-02",
   "last_scan_diagnostics": {
     "counts": {
-      "bez_potvrdeneho_breakoutu": 3,
-      "blocked_positions": 1,
-      "exceptions": 1,
-      "nizky_relativny_objem": 5,
-      "scan_seconds": 73.1,
+      "blocked_positions": 4,
+      "exceptions": 0,
+      "nizky_relativny_objem": 6,
+      "scan_seconds": 48.6,
       "submitted": 0,
-      "symbols_checked": 9,
-      "technical_signals": 1,
-      "time_ny": "2026-12-02T12:38:31-05:00"
+      "symbols_checked": 6,
+      "technical_signals": 0,
+      "time_ny": "2026-12-02T12:55:23-05:00"
     },
     "date": "2026-12-02",
     "symbols": {
-      "AAPL": "bez_potvrdeneho_breakoutu",
-      "AMD": "nizky_relativny_objem",
+      "AAPL": "nizky_relativny_objem",
+      "AMD": "position_or_order_blocked",
       "AMZN": "nizky_relativny_objem",
       "GOOGL": "nizky_relativny_objem",
       "INTC": "position_or_order_blocked",
-      "META": "bez_potvrdeneho_breakoutu",
-      "MRVL": "MRVL: IEX spread 2.046% nad 0.3%",
-      "MSFT": "bez_potvrdeneho_breakoutu",
+      "META": "position_or_order_blocked",
+      "MRVL": "position_or_order_blocked",
+      "MSFT": "nizky_relativny_objem",
       "NVDA": "nizky_relativny_objem",
       "TSLA": "nizky_relativny_objem"
     }
@@ -295,6 +294,21 @@
       "submitted": "2026-11-27T16:55:16+00:00",
       "symbol": "AMD",
       "tp": 427.11
+    },
+    "B252_AMD_202612021240": {
+      "client_id": "B252_AMD_202612021240",
+      "entry_id": "2d5db231-df79-4e96-b26b-1eaf0ec18555",
+      "planned_risk": 2.801,
+      "qty": 1,
+      "reference_entry": 462.57,
+      "result_logged": false,
+      "side": "BUY",
+      "signal_candle": "2026-12-02T12:40:00-05:00",
+      "status": "open",
+      "stop": 460.26,
+      "submitted": "2026-12-02T17:49:02+00:00",
+      "symbol": "AMD",
+      "tp": 467.19
     },
     "B252_AMZN_202610221430": {
       "client_id": "B252_AMZN_202610221430",
@@ -988,6 +1002,21 @@
       "symbol": "META",
       "tp": 646.44
     },
+    "B252_META_202612021240": {
+      "client_id": "B252_META_202612021240",
+      "entry_id": "aefe57df-1ab6-442a-8d67-4596b67962e6",
+      "planned_risk": 4.907,
+      "qty": 2,
+      "reference_entry": 646.64,
+      "result_logged": false,
+      "side": "BUY",
+      "signal_candle": "2026-12-02T12:40:00-05:00",
+      "status": "open",
+      "stop": 644.95,
+      "submitted": "2026-12-02T17:49:35+00:00",
+      "symbol": "META",
+      "tp": 650.02
+    },
     "B252_MRVL_202610291435": {
       "client_id": "B252_MRVL_202610291435",
       "entry_id": "692a4d14-2ca9-474f-9240-3c2dae519626",
@@ -1049,6 +1078,21 @@
       "submitted": "2026-11-18T19:11:03+00:00",
       "symbol": "MRVL",
       "tp": 140.61
+    },
+    "B252_MRVL_202612021235": {
+      "client_id": "B252_MRVL_202612021235",
+      "entry_id": "6423479b-7524-45d2-8d4e-5a82764a8acb",
+      "planned_risk": 4.552,
+      "qty": 3,
+      "reference_entry": 154.45,
+      "result_logged": false,
+      "side": "BUY",
+      "signal_candle": "2026-12-02T12:35:00-05:00",
+      "status": "open",
+      "stop": 153.35,
+      "submitted": "2026-12-02T17:43:30+00:00",
+      "symbol": "MRVL",
+      "tp": 156.65
     },
     "B252_MSFT_202611031245": {
       "client_id": "B252_MSFT_202611031245",
