@@ -27,7 +27,8 @@
     "2026-11-25": "2026-11-25T20:45:00+00:00",
     "2026-11-27": "2026-11-27T17:45:32+00:00",
     "2026-11-30": "2026-11-30T20:45:33+00:00",
-    "2026-12-01": "2026-12-01T20:45:30+00:00"
+    "2026-12-01": "2026-12-01T20:45:30+00:00",
+    "2026-12-02": "2026-12-02T20:45:30+00:00"
   },
   "guard_notice": {
     "2026-10-26": "2026-10-26:dosiahnuté 2 súčasné pozície",
@@ -384,6 +385,7 @@
     },
     "NU": {
       "bar_key": "2026-12-02T18:00:00+00:00",
+      "close_cid": "FAST31C_NU_12021800000000",
       "entry_cid": "FAST31E_NU_12021800000000",
       "entry_fill_price": 12.6,
       "entry_filled_at": "2026-12-02T18:08:28.507269746Z",
@@ -395,7 +397,7 @@
       "requested_qty": 18,
       "side": "sell",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "eod_canceling_stop",
       "submitted_at": "2026-12-02T18:08:26+00:00",
       "symbol": "NU"
     },
@@ -421,6 +423,7 @@
     },
     "PTON": {
       "bar_key": "2026-12-02T18:35:00+00:00",
+      "close_cid": "FAST31C_PTON_12021835000000",
       "entry_cid": "FAST31E_PTON_12021835000000",
       "entry_fill_price": 5.86,
       "entry_filled_at": "2026-12-02T18:44:46.032049475Z",
@@ -432,7 +435,7 @@
       "requested_qty": 37,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "eod_canceling_stop",
       "submitted_at": "2026-12-02T18:44:44+00:00",
       "symbol": "PTON"
     },
