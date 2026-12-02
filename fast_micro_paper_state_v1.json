@@ -150,7 +150,7 @@
       "result_logged": false,
       "side": "BUY",
       "signal_candle": "2026-12-02T20:00:00+00:00",
-      "status": "pending",
+      "status": "open",
       "stop": 12.3,
       "submitted": "2026-12-02T20:05:46+00:00",
       "symbol": "AG",
