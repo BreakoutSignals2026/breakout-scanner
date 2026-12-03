@@ -1,12 +1,13 @@
 {
   "daily": {
-    "attempts": 1,
+    "attempts": 2,
     "closed": 0,
     "pnl_usd": 0.0
   },
   "date": "2026-12-03",
   "seen": [
-    "PFE:2026-12-03T15:55:00+00:00:sell"
+    "PFE:2026-12-03T15:55:00+00:00:sell",
+    "XPEV:2026-12-03T16:25:00+00:00:buy"
   ],
   "symbols": {
     "AG": {
@@ -36,7 +37,7 @@
     "PFE": {
       "entry": 28.12093,
       "entry_bar": "2026-12-03T16:00:00+00:00",
-      "last_bar": "2026-12-03T16:20:00+00:00",
+      "last_bar": "2026-12-03T16:25:00+00:00",
       "phase": "open",
       "qty": 5,
       "signal": {
@@ -62,7 +63,22 @@
       "phase": "watching"
     },
     "XPEV": {
-      "phase": "watching"
+      "phase": "pending",
+      "signal": {
+        "bar_key": "2026-12-03T16:25:00+00:00",
+        "breakout_level": 8.21,
+        "breakout_percent": 0.24360535931789978,
+        "entry_close": 8.23,
+        "prior_avg_bar_notional_usd": 61841.08,
+        "quote_spread": 0.009999999999999787,
+        "quote_spread_pct": 0.12158054711245939,
+        "rel_volume": 1.744283683566761,
+        "side": "buy",
+        "signal_bar_notional_usd": 108561.93,
+        "signal_bar_shares": 13191,
+        "signal_bar_trades": 33,
+        "symbol": "XPEV"
+      }
     }
   }
 }
