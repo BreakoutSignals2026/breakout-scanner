@@ -1005,7 +1005,7 @@
       "result_logged": false,
       "side": "SELL",
       "signal_candle": "2026-12-03T15:55:00+00:00",
-      "status": "pending",
+      "status": "open",
       "stop": 28.31,
       "submitted": "2026-12-03T16:00:48+00:00",
       "symbol": "PFE",
