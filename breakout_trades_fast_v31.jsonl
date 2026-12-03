@@ -1147,3 +1147,4 @@
 {"timestamp": "2026-12-03T19:33:24+00:00", "action": "exit_accepted", "symbol": "IREN", "order_id": "9b7a07a6-7a6b-4d0d-a6dd-42d4efb36c6f", "qty": 14}
 {"timestamp": "2026-12-03T19:42:38+00:00", "action": "entry_submitted", "symbol": "GME", "order_id": "bca41726-99eb-493b-80b9-9cb9c5282b0b", "requested_qty": 9, "reference": 25.33, "side": "buy", "estimated_risk": 2.92, "spread_percent": 0.079, "rel_volume": 10.620490279949262, "breakout_percent": 0.21764938662445477, "bar_notional_usd": 759800.65, "quote_age_seconds": 3.103528, "chase_percent": 0.019743336623885513, "signal_age_seconds": 158}
 {"timestamp": "2026-12-03T19:42:43+00:00", "action": "exit_accepted", "symbol": "GME", "order_id": "8a79359b-df67-4e6a-8eb7-61ab26bf8328", "qty": 9}
+{"timestamp": "2026-12-03T19:47:19+00:00", "action": "closed", "symbol": "MARA", "entry": 5.94, "exit": 5.79, "qty": 27.0, "side": "sell", "pnl": 4.05, "pnl_pct": 2.525, "reason": "trailing stop", "holding_seconds": 5601}
