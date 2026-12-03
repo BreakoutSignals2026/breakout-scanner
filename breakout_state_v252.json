@@ -13,44 +13,44 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-03",
-    "scans": 37,
+    "scans": 42,
     "totals": {
-      "bez_potvrdeneho_breakoutu": 15,
+      "bez_potvrdeneho_breakoutu": 26,
       "blocked_positions": 0,
-      "exceptions": 2,
+      "exceptions": 3,
       "malo_5min_sviecok": 176,
-      "nizky_relativny_objem": 177,
+      "nizky_relativny_objem": 215,
       "submitted": 0,
-      "symbols_checked": 370,
-      "technical_signals": 2
+      "symbols_checked": 420,
+      "technical_signals": 3
     }
   },
   "daily_diagnostics_notice": "2026-12-02",
   "daily_start_notice": "2026-12-03",
   "last_scan_diagnostics": {
     "counts": {
-      "bez_potvrdeneho_breakoutu": 1,
+      "bez_potvrdeneho_breakoutu": 4,
       "blocked_positions": 0,
       "exceptions": 0,
-      "nizky_relativny_objem": 9,
-      "scan_seconds": 82.0,
+      "nizky_relativny_objem": 6,
+      "scan_seconds": 80.4,
       "submitted": 0,
       "symbols_checked": 10,
       "technical_signals": 0,
-      "time_ny": "2026-12-03T13:07:32-05:00"
+      "time_ny": "2026-12-03T13:36:56-05:00"
     },
     "date": "2026-12-03",
     "symbols": {
-      "AAPL": "nizky_relativny_objem",
-      "AMD": "nizky_relativny_objem",
-      "AMZN": "nizky_relativny_objem",
+      "AAPL": "bez_potvrdeneho_breakoutu",
+      "AMD": "bez_potvrdeneho_breakoutu",
+      "AMZN": "bez_potvrdeneho_breakoutu",
       "GOOGL": "nizky_relativny_objem",
-      "INTC": "bez_potvrdeneho_breakoutu",
+      "INTC": "nizky_relativny_objem",
       "META": "nizky_relativny_objem",
       "MRVL": "nizky_relativny_objem",
       "MSFT": "nizky_relativny_objem",
       "NVDA": "nizky_relativny_objem",
-      "TSLA": "nizky_relativny_objem"
+      "TSLA": "bez_potvrdeneho_breakoutu"
     }
   },
   "trades": {
