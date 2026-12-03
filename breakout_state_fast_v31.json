@@ -387,11 +387,12 @@
       "exit_cid": "FAST31X_NU_12031640000000",
       "exit_order_id": "fbb2a867-993e-4147-970b-9a2dd013974a",
       "filled_qty": 18,
+      "realized_pnl": -2.7,
       "reference_price": 12.33,
       "requested_qty": 18,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "closed",
       "submitted_at": "2026-12-03T16:47:32+00:00",
       "symbol": "NU"
     },
