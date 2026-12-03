@@ -1153,3 +1153,5 @@
 {"timestamp": "2026-12-03T20:10:24+00:00", "action": "closed", "symbol": "CHWY", "entry": 20.25, "exit": 20.41, "qty": 10.0, "side": "sell", "pnl": -1.6, "pnl_pct": -0.79, "reason": "trailing stop", "holding_seconds": 3960}
 {"timestamp": "2026-12-03T20:15:01+00:00", "action": "closed", "symbol": "IREN", "entry": 16.31, "exit": 16.316429, "qty": 14.0, "side": "sell", "pnl": -0.09, "pnl_pct": -0.039, "reason": "trailing stop", "holding_seconds": 2233}
 {"timestamp": "2026-12-03T20:15:02+00:00", "action": "closed", "symbol": "PATH", "entry": 11.4, "exit": 11.49, "qty": 8.0, "side": "sell", "pnl": -0.72, "pnl_pct": -0.789, "reason": "trailing stop", "holding_seconds": 1249}
+{"timestamp": "2026-12-03T20:45:03+00:00", "action": "eod_stop_cancel_requested", "symbol": "GME", "id": "8a79359b-df67-4e6a-8eb7-61ab26bf8328"}
+{"timestamp": "2026-12-03T20:45:38+00:00", "action": "eod_close_submitted", "symbol": "GME", "qty": 9, "order_id": "dbddc970-9839-434d-914b-c557e4411e6c"}
