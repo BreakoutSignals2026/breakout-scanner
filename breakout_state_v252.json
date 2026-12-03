@@ -13,13 +13,13 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-03",
-    "scans": 9,
+    "scans": 10,
     "totals": {
       "blocked_positions": 0,
       "exceptions": 0,
-      "malo_5min_sviecok": 90,
+      "malo_5min_sviecok": 100,
       "submitted": 0,
-      "symbols_checked": 90,
+      "symbols_checked": 100,
       "technical_signals": 0
     }
   },
@@ -34,7 +34,7 @@
       "submitted": 0,
       "symbols_checked": 10,
       "technical_signals": 0,
-      "time_ny": "2026-12-03T10:22:31-05:00"
+      "time_ny": "2026-12-03T10:28:23-05:00"
     },
     "date": "2026-12-03",
     "symbols": {
