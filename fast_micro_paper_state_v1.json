@@ -996,6 +996,21 @@
       "symbol": "PFE",
       "tp": 28.89
     },
+    "MICRO1_PFE_202612031055": {
+      "client_id": "MICRO1_PFE_202612031055",
+      "entry_id": "f8fec638-0a19-44d9-ba46-f8ee217ae568",
+      "planned_risk": 0.941,
+      "qty": 5,
+      "reference_entry": 28.16,
+      "result_logged": false,
+      "side": "SELL",
+      "signal_candle": "2026-12-03T15:55:00+00:00",
+      "status": "pending",
+      "stop": 28.31,
+      "submitted": "2026-12-03T16:00:48+00:00",
+      "symbol": "PFE",
+      "tp": 27.78
+    },
     "MICRO1_T_202611041315": {
       "client_id": "MICRO1_T_202611041315",
       "entry_id": "249d3c52-8758-4d13-94f7-9ba8b0497920",
