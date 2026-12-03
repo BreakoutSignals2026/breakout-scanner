@@ -13,15 +13,15 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-03",
-    "scans": 50,
+    "scans": 51,
     "totals": {
       "bez_potvrdeneho_breakoutu": 36,
-      "blocked_positions": 14,
+      "blocked_positions": 15,
       "exceptions": 3,
       "malo_5min_sviecok": 176,
-      "nizky_relativny_objem": 269,
+      "nizky_relativny_objem": 278,
       "submitted": 2,
-      "symbols_checked": 486,
+      "symbols_checked": 495,
       "technical_signals": 5
     }
   },
@@ -29,19 +29,19 @@
   "daily_start_notice": "2026-12-03",
   "last_scan_diagnostics": {
     "counts": {
-      "blocked_positions": 2,
+      "blocked_positions": 1,
       "exceptions": 0,
-      "nizky_relativny_objem": 8,
-      "scan_seconds": 64.3,
+      "nizky_relativny_objem": 9,
+      "scan_seconds": 72.4,
       "submitted": 0,
-      "symbols_checked": 8,
+      "symbols_checked": 9,
       "technical_signals": 0,
-      "time_ny": "2026-12-03T14:22:08-05:00"
+      "time_ny": "2026-12-03T14:27:53-05:00"
     },
     "date": "2026-12-03",
     "symbols": {
       "AAPL": "nizky_relativny_objem",
-      "AMD": "position_or_order_blocked",
+      "AMD": "nizky_relativny_objem",
       "AMZN": "nizky_relativny_objem",
       "GOOGL": "nizky_relativny_objem",
       "INTC": "position_or_order_blocked",
@@ -318,10 +318,10 @@
       "planned_risk": 3.801,
       "qty": 1,
       "reference_entry": 482.07,
-      "result_logged": false,
+      "result_logged": true,
       "side": "SELL",
       "signal_candle": "2026-12-03T13:35:00-05:00",
-      "status": "open",
+      "status": "closed",
       "stop": 484.8,
       "submitted": "2026-12-03T18:41:45+00:00",
       "symbol": "AMD",
