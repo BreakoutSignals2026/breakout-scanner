@@ -1189,3 +1189,9 @@
 {"timestamp": "2026-12-04T20:25:56+00:00", "action": "entry_submitted", "symbol": "NU", "order_id": "88a7ccf0-ff6f-4d5a-be96-ce9561bbf356", "requested_qty": 19, "reference": 11.91, "side": "sell", "estimated_risk": 2.91, "spread_percent": 0.084, "rel_volume": 2.906617401739875, "breakout_percent": 0.16757436112275953, "bar_notional_usd": 579569.43, "quote_age_seconds": 0.158024, "chase_percent": 0.04196391103650026, "signal_age_seconds": 57}
 {"timestamp": "2026-12-04T20:26:01+00:00", "action": "exit_accepted", "symbol": "NU", "order_id": "8adf88ca-34fa-4566-bf1c-a2944b8ef541", "qty": 19}
 {"timestamp": "2026-12-04T20:39:45+00:00", "action": "closed", "symbol": "CELH", "entry": 33.48, "exit": 33.66, "qty": 6.0, "side": "sell", "pnl": -1.08, "pnl_pct": -0.538, "reason": "trailing stop", "holding_seconds": 13774}
+{"timestamp": "2026-12-04T20:45:03+00:00", "action": "eod_stop_cancel_requested", "symbol": "F", "id": "b456ab7e-73c1-4c7d-8bed-f304df673e4e"}
+{"timestamp": "2026-12-04T20:45:05+00:00", "action": "eod_stop_cancel_requested", "symbol": "MARA", "id": "3e70f941-7281-4da4-be1c-32e0b5ea22b9"}
+{"timestamp": "2026-12-04T20:45:07+00:00", "action": "eod_stop_cancel_requested", "symbol": "NOK", "id": "c111e7ee-ee2e-4f47-89b7-444341ccbb41"}
+{"timestamp": "2026-12-04T20:45:08+00:00", "action": "eod_stop_cancel_requested", "symbol": "NU", "id": "8adf88ca-34fa-4566-bf1c-a2944b8ef541"}
+{"timestamp": "2026-12-04T20:45:10+00:00", "action": "eod_stop_cancel_requested", "symbol": "SNAP", "id": "d640d637-184a-46bd-9de3-fdfe5809d7b8"}
+{"timestamp": "2026-12-04T20:45:11+00:00", "action": "eod_stop_cancel_requested", "symbol": "SOFI", "id": "380e574d-61cf-42bf-8cb0-bb3476c89df7"}
