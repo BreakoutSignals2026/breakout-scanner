@@ -1,11 +1,13 @@
 {
   "daily": {
-    "attempts": 0,
+    "attempts": 1,
     "closed": 0,
     "pnl_usd": 0.0
   },
   "date": "2026-12-04",
-  "seen": [],
+  "seen": [
+    "KGC:2026-12-04T16:05:00+00:00:buy"
+  ],
   "symbols": {
     "AG": {
       "phase": "watching"
@@ -23,7 +25,22 @@
       "phase": "watching"
     },
     "KGC": {
-      "phase": "watching"
+      "phase": "pending",
+      "signal": {
+        "bar_key": "2026-12-04T16:05:00+00:00",
+        "breakout_level": 20.145,
+        "breakout_percent": 0.1737403822288416,
+        "entry_close": 20.18,
+        "prior_avg_bar_notional_usd": 304264.4,
+        "quote_spread": 0.00999999999999801,
+        "quote_spread_pct": 0.049566294919444906,
+        "rel_volume": 3.2275073140264947,
+        "side": "buy",
+        "signal_bar_notional_usd": 990676.56,
+        "signal_bar_shares": 49092,
+        "signal_bar_trades": 125,
+        "symbol": "KGC"
+      }
     },
     "LYFT": {
       "phase": "watching"
