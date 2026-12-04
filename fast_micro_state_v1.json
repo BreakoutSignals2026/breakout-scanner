@@ -1,18 +1,11 @@
 {
   "daily": {
-    "attempts": 4,
-    "closed": 3,
-    "pnl_usd": -2.0
+    "attempts": 0,
+    "closed": 0,
+    "pnl_usd": 0.0
   },
-  "date": "2026-12-03",
-  "seen": [
-    "CDE:2026-12-03T20:05:00+00:00:buy",
-    "HPQ:2026-12-03T17:55:00+00:00:sell",
-    "KGC:2026-12-03T19:55:00+00:00:sell",
-    "PFE:2026-12-03T15:55:00+00:00:sell",
-    "UPST:2026-12-03T19:10:00+00:00:sell",
-    "XPEV:2026-12-03T16:25:00+00:00:buy"
-  ],
+  "date": "2026-12-04",
+  "seen": [],
   "symbols": {
     "AG": {
       "phase": "watching"
@@ -24,13 +17,13 @@
       "phase": "watching"
     },
     "HPQ": {
-      "phase": "closed"
+      "phase": "watching"
     },
     "KEY": {
       "phase": "watching"
     },
     "KGC": {
-      "phase": "closed"
+      "phase": "watching"
     },
     "LYFT": {
       "phase": "watching"
@@ -39,7 +32,7 @@
       "phase": "watching"
     },
     "PFE": {
-      "phase": "closed"
+      "phase": "watching"
     },
     "T": {
       "phase": "watching"
@@ -48,8 +41,7 @@
       "phase": "watching"
     },
     "XPEV": {
-      "phase": "expired",
-      "reason": "insufficient_whole_share_target"
+      "phase": "watching"
     }
   }
 }
