@@ -1,17 +1,12 @@
 {
   "daily": {
-    "attempts": 4,
-    "closed": 3,
-    "pnl_usd": -2.0
+    "attempts": 1,
+    "closed": 0,
+    "pnl_usd": 0.0
   },
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "seen": [
-    "CDE:2026-12-03T20:05:00+00:00:buy",
-    "HPQ:2026-12-03T17:55:00+00:00:sell",
-    "KGC:2026-12-03T19:55:00+00:00:sell",
-    "PFE:2026-12-03T15:55:00+00:00:sell",
-    "UPST:2026-12-03T19:10:00+00:00:sell",
-    "XPEV:2026-12-03T16:25:00+00:00:buy"
+    "KGC:2026-12-04T16:05:00+00:00:buy"
   ],
   "symbols": {
     "AG": {
@@ -24,13 +19,32 @@
       "phase": "watching"
     },
     "HPQ": {
-      "phase": "closed"
+      "phase": "watching"
     },
     "KEY": {
       "phase": "watching"
     },
     "KGC": {
-      "phase": "closed"
+      "entry": 20.185085,
+      "entry_bar": "2026-12-04T16:10:00+00:00",
+      "last_bar": "2026-12-04T16:35:00+00:00",
+      "phase": "open",
+      "qty": 7,
+      "signal": {
+        "bar_key": "2026-12-04T16:05:00+00:00",
+        "breakout_level": 20.145,
+        "breakout_percent": 0.1737403822288416,
+        "entry_close": 20.18,
+        "prior_avg_bar_notional_usd": 304264.4,
+        "quote_spread": 0.00999999999999801,
+        "quote_spread_pct": 0.049566294919444906,
+        "rel_volume": 3.2275073140264947,
+        "side": "buy",
+        "signal_bar_notional_usd": 990676.56,
+        "signal_bar_shares": 49092,
+        "signal_bar_trades": 125,
+        "symbol": "KGC"
+      }
     },
     "LYFT": {
       "phase": "watching"
@@ -39,7 +53,7 @@
       "phase": "watching"
     },
     "PFE": {
-      "phase": "closed"
+      "phase": "watching"
     },
     "T": {
       "phase": "watching"
@@ -48,8 +62,7 @@
       "phase": "watching"
     },
     "XPEV": {
-      "phase": "expired",
-      "reason": "insufficient_whole_share_target"
+      "phase": "watching"
     }
   }
 }
