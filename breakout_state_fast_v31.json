@@ -497,11 +497,12 @@
       "exit_cid": "FAST31X_RIVN_12041650000000",
       "exit_order_id": "46e6e3a8-9ef8-45c2-9982-ceb19f4fa7a5",
       "filled_qty": 18,
+      "realized_pnl": -2.34,
       "reference_price": 12.79,
       "requested_qty": 18,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "closed",
       "submitted_at": "2026-12-04T16:57:39+00:00",
       "symbol": "RIVN"
     },
