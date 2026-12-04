@@ -13,15 +13,15 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-04",
-    "scans": 59,
+    "scans": 60,
     "totals": {
-      "bez_potvrdeneho_breakoutu": 77,
+      "bez_potvrdeneho_breakoutu": 80,
       "blocked_positions": 11,
       "exceptions": 2,
       "malo_5min_sviecok": 172,
-      "nizky_relativny_objem": 325,
+      "nizky_relativny_objem": 332,
       "submitted": 3,
-      "symbols_checked": 579,
+      "symbols_checked": 589,
       "technical_signals": 3
     }
   },
@@ -30,25 +30,25 @@
   "last_scan_diagnostics": {
     "counts": {
       "bez_potvrdeneho_breakoutu": 3,
-      "blocked_positions": 1,
+      "blocked_positions": 0,
       "exceptions": 0,
-      "nizky_relativny_objem": 6,
-      "scan_seconds": 72.8,
+      "nizky_relativny_objem": 7,
+      "scan_seconds": 80.8,
       "submitted": 0,
-      "symbols_checked": 9,
+      "symbols_checked": 10,
       "technical_signals": 0,
-      "time_ny": "2026-12-04T15:16:49-05:00"
+      "time_ny": "2026-12-04T15:22:43-05:00"
     },
     "date": "2026-12-04",
     "symbols": {
-      "AAPL": "bez_potvrdeneho_breakoutu",
+      "AAPL": "nizky_relativny_objem",
       "AMD": "nizky_relativny_objem",
       "AMZN": "nizky_relativny_objem",
-      "GOOGL": "position_or_order_blocked",
+      "GOOGL": "nizky_relativny_objem",
       "INTC": "bez_potvrdeneho_breakoutu",
-      "META": "nizky_relativny_objem",
-      "MRVL": "nizky_relativny_objem",
-      "MSFT": "bez_potvrdeneho_breakoutu",
+      "META": "bez_potvrdeneho_breakoutu",
+      "MRVL": "bez_potvrdeneho_breakoutu",
+      "MSFT": "nizky_relativny_objem",
       "NVDA": "nizky_relativny_objem",
       "TSLA": "nizky_relativny_objem"
     }
@@ -640,10 +640,10 @@
       "planned_risk": 4.367,
       "qty": 4,
       "reference_entry": 283.73,
-      "result_logged": false,
+      "result_logged": true,
       "side": "SELL",
       "signal_candle": "2026-12-04T15:00:00-05:00",
-      "status": "open",
+      "status": "closed",
       "stop": 284.57,
       "submitted": "2026-12-04T20:05:17+00:00",
       "symbol": "GOOGL",
