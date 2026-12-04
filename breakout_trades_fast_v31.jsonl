@@ -1188,3 +1188,4 @@
 {"timestamp": "2026-12-04T20:21:14+00:00", "action": "exit_accepted", "symbol": "F", "order_id": "b456ab7e-73c1-4c7d-8bed-f304df673e4e", "qty": 19}
 {"timestamp": "2026-12-04T20:25:56+00:00", "action": "entry_submitted", "symbol": "NU", "order_id": "88a7ccf0-ff6f-4d5a-be96-ce9561bbf356", "requested_qty": 19, "reference": 11.91, "side": "sell", "estimated_risk": 2.91, "spread_percent": 0.084, "rel_volume": 2.906617401739875, "breakout_percent": 0.16757436112275953, "bar_notional_usd": 579569.43, "quote_age_seconds": 0.158024, "chase_percent": 0.04196391103650026, "signal_age_seconds": 57}
 {"timestamp": "2026-12-04T20:26:01+00:00", "action": "exit_accepted", "symbol": "NU", "order_id": "8adf88ca-34fa-4566-bf1c-a2944b8ef541", "qty": 19}
+{"timestamp": "2026-12-04T20:39:45+00:00", "action": "closed", "symbol": "CELH", "entry": 33.48, "exit": 33.66, "qty": 6.0, "side": "sell", "pnl": -1.08, "pnl_pct": -0.538, "reason": "trailing stop", "holding_seconds": 13774}
