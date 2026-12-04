@@ -862,7 +862,7 @@
       "result_logged": false,
       "side": "SELL",
       "signal_candle": "2026-12-04T18:10:00+00:00",
-      "status": "pending",
+      "status": "open",
       "stop": 17.06,
       "submitted": "2026-12-04T18:15:46+00:00",
       "symbol": "LYFT",
