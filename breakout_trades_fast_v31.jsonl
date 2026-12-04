@@ -1195,3 +1195,9 @@
 {"timestamp": "2026-12-04T20:45:08+00:00", "action": "eod_stop_cancel_requested", "symbol": "NU", "id": "8adf88ca-34fa-4566-bf1c-a2944b8ef541"}
 {"timestamp": "2026-12-04T20:45:10+00:00", "action": "eod_stop_cancel_requested", "symbol": "SNAP", "id": "d640d637-184a-46bd-9de3-fdfe5809d7b8"}
 {"timestamp": "2026-12-04T20:45:11+00:00", "action": "eod_stop_cancel_requested", "symbol": "SOFI", "id": "380e574d-61cf-42bf-8cb0-bb3476c89df7"}
+{"timestamp": "2026-12-04T20:45:47+00:00", "action": "eod_close_submitted", "symbol": "F", "qty": 19, "order_id": "8812cf6b-fa2b-4d09-ba71-1060b9f95f94"}
+{"timestamp": "2026-12-04T20:45:49+00:00", "action": "eod_close_submitted", "symbol": "MARA", "qty": 2, "order_id": "70a008f6-0c9d-4f52-a5b9-8693e48d3769"}
+{"timestamp": "2026-12-04T20:45:52+00:00", "action": "eod_close_submitted", "symbol": "NOK", "qty": 28, "order_id": "b496e1db-2164-42b7-8e65-529550c89580"}
+{"timestamp": "2026-12-04T20:45:54+00:00", "action": "eod_close_submitted", "symbol": "NU", "qty": 19, "order_id": "b477e975-473f-4002-b0f4-c2109790bae8"}
+{"timestamp": "2026-12-04T20:45:57+00:00", "action": "eod_close_submitted", "symbol": "SNAP", "qty": 30, "order_id": "3739dfc3-d04d-4812-bd18-49602875e2ea"}
+{"timestamp": "2026-12-04T20:45:59+00:00", "action": "eod_close_submitted", "symbol": "SOFI", "qty": 18, "order_id": "1362b7b5-eb18-49f6-bb75-1a30b217c67a"}
