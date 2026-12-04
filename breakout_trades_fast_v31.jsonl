@@ -1195,3 +1195,15 @@
 {"timestamp": "2026-12-04T20:45:08+00:00", "action": "eod_stop_cancel_requested", "symbol": "NU", "id": "8adf88ca-34fa-4566-bf1c-a2944b8ef541"}
 {"timestamp": "2026-12-04T20:45:10+00:00", "action": "eod_stop_cancel_requested", "symbol": "SNAP", "id": "d640d637-184a-46bd-9de3-fdfe5809d7b8"}
 {"timestamp": "2026-12-04T20:45:11+00:00", "action": "eod_stop_cancel_requested", "symbol": "SOFI", "id": "380e574d-61cf-42bf-8cb0-bb3476c89df7"}
+{"timestamp": "2026-12-04T20:45:47+00:00", "action": "eod_close_submitted", "symbol": "F", "qty": 19, "order_id": "8812cf6b-fa2b-4d09-ba71-1060b9f95f94"}
+{"timestamp": "2026-12-04T20:45:49+00:00", "action": "eod_close_submitted", "symbol": "MARA", "qty": 2, "order_id": "70a008f6-0c9d-4f52-a5b9-8693e48d3769"}
+{"timestamp": "2026-12-04T20:45:52+00:00", "action": "eod_close_submitted", "symbol": "NOK", "qty": 28, "order_id": "b496e1db-2164-42b7-8e65-529550c89580"}
+{"timestamp": "2026-12-04T20:45:54+00:00", "action": "eod_close_submitted", "symbol": "NU", "qty": 19, "order_id": "b477e975-473f-4002-b0f4-c2109790bae8"}
+{"timestamp": "2026-12-04T20:45:57+00:00", "action": "eod_close_submitted", "symbol": "SNAP", "qty": 30, "order_id": "3739dfc3-d04d-4812-bd18-49602875e2ea"}
+{"timestamp": "2026-12-04T20:45:59+00:00", "action": "eod_close_submitted", "symbol": "SOFI", "qty": 18, "order_id": "1362b7b5-eb18-49f6-bb75-1a30b217c67a"}
+{"timestamp": "2026-12-04T20:46:34+00:00", "action": "closed", "symbol": "F", "entry": 11.83, "exit": 11.91, "qty": 19.0, "side": "buy", "pnl": 1.52, "pnl_pct": 0.676, "reason": "koniec seansy", "holding_seconds": 1478}
+{"timestamp": "2026-12-04T20:46:36+00:00", "action": "closed", "symbol": "MARA", "entry": 5.31, "exit": 5.11, "qty": 2.0, "side": "sell", "pnl": 0.4, "pnl_pct": 3.766, "reason": "koniec seansy", "holding_seconds": 7579}
+{"timestamp": "2026-12-04T20:46:37+00:00", "action": "closed", "symbol": "NOK", "entry": 7.89, "exit": 7.9, "qty": 28.0, "side": "sell", "pnl": -0.28, "pnl_pct": -0.127, "reason": "koniec seansy", "holding_seconds": 2338}
+{"timestamp": "2026-12-04T20:46:39+00:00", "action": "closed", "symbol": "NU", "entry": 11.9, "exit": 11.95, "qty": 19.0, "side": "sell", "pnl": -0.95, "pnl_pct": -0.42, "reason": "koniec seansy", "holding_seconds": 1202}
+{"timestamp": "2026-12-04T20:46:40+00:00", "action": "closed", "symbol": "SNAP", "entry": 5.4, "exit": 5.34, "qty": 30.0, "side": "sell", "pnl": 1.8, "pnl_pct": 1.111, "reason": "koniec seansy", "holding_seconds": 8695}
+{"timestamp": "2026-12-04T20:46:42+00:00", "action": "closed", "symbol": "SOFI", "entry": 12.93, "exit": 12.95, "qty": 18.0, "side": "sell", "pnl": -0.36, "pnl_pct": -0.155, "reason": "koniec seansy", "holding_seconds": 2633}
