@@ -316,11 +316,12 @@
       "exit_cid": "FAST31X_IREN_12041645000000",
       "exit_order_id": "da2e9fe0-b63a-4983-8318-7dcb5d18fd2e",
       "filled_qty": 16,
+      "realized_pnl": -0.32,
       "reference_price": 14.75,
       "requested_qty": 16,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "closed",
       "submitted_at": "2026-12-04T16:52:44+00:00",
       "symbol": "IREN"
     },
