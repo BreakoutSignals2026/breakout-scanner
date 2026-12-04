@@ -1156,3 +1156,5 @@
 {"timestamp": "2026-12-03T20:45:03+00:00", "action": "eod_stop_cancel_requested", "symbol": "GME", "id": "8a79359b-df67-4e6a-8eb7-61ab26bf8328"}
 {"timestamp": "2026-12-03T20:45:38+00:00", "action": "eod_close_submitted", "symbol": "GME", "qty": 9, "order_id": "dbddc970-9839-434d-914b-c557e4411e6c"}
 {"timestamp": "2026-12-03T20:46:12+00:00", "action": "closed", "symbol": "GME", "entry": 25.33, "exit": 25.38, "qty": 9.0, "side": "buy", "pnl": 0.45, "pnl_pct": 0.197, "reason": "koniec seansy", "holding_seconds": 3783}
+{"timestamp": "2026-12-04T16:42:40+00:00", "action": "entry_submitted", "symbol": "QBTS", "order_id": "5f8f5087-f97e-4285-993b-aef2429e4cdd", "requested_qty": 21, "reference": 10.85, "side": "buy", "estimated_risk": 2.94, "spread_percent": 0.092, "rel_volume": 1.5279947637894016, "breakout_percent": 0.4170528266913967, "bar_notional_usd": 225541.36, "quote_age_seconds": 0.636234, "chase_percent": 0.13844023996307145, "signal_age_seconds": 161}
+{"timestamp": "2026-12-04T16:42:58+00:00", "action": "exit_accepted", "symbol": "QBTS", "order_id": "7a8c6764-873d-44d9-a27e-e0c7ba2028a4", "qty": 21}
