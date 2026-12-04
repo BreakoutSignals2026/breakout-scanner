@@ -4,53 +4,53 @@
     "AMD": "2026-12-04T14:35:00-05:00",
     "AMZN": "2026-12-04T14:05:00-05:00",
     "GOOGL": "2026-12-04T15:00:00-05:00",
-    "INTC": "2026-12-03T13:35:00-05:00",
+    "INTC": "2026-12-04T15:20:00-05:00",
     "META": "2026-12-02T12:40:00-05:00",
     "MRVL": "2026-12-02T12:35:00-05:00",
-    "MSFT": "2026-12-02T14:30:00-05:00",
-    "NVDA": "2026-11-30T15:05:00-05:00",
+    "MSFT": "2026-12-04T15:20:00-05:00",
+    "NVDA": "2026-12-04T15:20:00-05:00",
     "TSLA": "2026-12-01T11:25:00-05:00"
   },
   "daily_diagnostics": {
     "date": "2026-12-04",
-    "scans": 60,
+    "scans": 61,
     "totals": {
-      "bez_potvrdeneho_breakoutu": 80,
+      "bez_potvrdeneho_breakoutu": 84,
       "blocked_positions": 11,
-      "exceptions": 2,
+      "exceptions": 3,
       "malo_5min_sviecok": 172,
-      "nizky_relativny_objem": 332,
-      "submitted": 3,
-      "symbols_checked": 589,
-      "technical_signals": 3
+      "nizky_relativny_objem": 334,
+      "submitted": 6,
+      "symbols_checked": 599,
+      "technical_signals": 7
     }
   },
   "daily_diagnostics_notice": "2026-12-03",
   "daily_start_notice": "2026-12-04",
   "last_scan_diagnostics": {
     "counts": {
-      "bez_potvrdeneho_breakoutu": 3,
+      "bez_potvrdeneho_breakoutu": 4,
       "blocked_positions": 0,
-      "exceptions": 0,
-      "nizky_relativny_objem": 7,
-      "scan_seconds": 80.8,
-      "submitted": 0,
+      "exceptions": 1,
+      "nizky_relativny_objem": 2,
+      "scan_seconds": 82.7,
+      "submitted": 3,
       "symbols_checked": 10,
-      "technical_signals": 0,
-      "time_ny": "2026-12-04T15:22:43-05:00"
+      "technical_signals": 4,
+      "time_ny": "2026-12-04T15:28:39-05:00"
     },
     "date": "2026-12-04",
     "symbols": {
-      "AAPL": "nizky_relativny_objem",
-      "AMD": "nizky_relativny_objem",
+      "AAPL": "bez_potvrdeneho_breakoutu",
+      "AMD": "bez_potvrdeneho_breakoutu",
       "AMZN": "nizky_relativny_objem",
       "GOOGL": "nizky_relativny_objem",
-      "INTC": "bez_potvrdeneho_breakoutu",
+      "INTC": "order_submitted",
       "META": "bez_potvrdeneho_breakoutu",
-      "MRVL": "bez_potvrdeneho_breakoutu",
-      "MSFT": "nizky_relativny_objem",
-      "NVDA": "nizky_relativny_objem",
-      "TSLA": "nizky_relativny_objem"
+      "MRVL": "MRVL: IEX spread 3.204% nad 0.3%",
+      "MSFT": "order_submitted",
+      "NVDA": "order_submitted",
+      "TSLA": "bez_potvrdeneho_breakoutu"
     }
   },
   "trades": {
@@ -973,6 +973,21 @@
       "symbol": "INTC",
       "tp": 60.79
     },
+    "B252_INTC_202612041520": {
+      "client_id": "B252_INTC_202612041520",
+      "entry_id": "3ad1ee41-15e2-4258-bc6e-e3ede5f1ad84",
+      "planned_risk": 4.594,
+      "qty": 10,
+      "reference_entry": 58.87,
+      "result_logged": false,
+      "side": "SELL",
+      "signal_candle": "2026-12-04T15:20:00-05:00",
+      "status": "open",
+      "stop": 59.26,
+      "submitted": "2026-12-04T20:27:25+00:00",
+      "symbol": "INTC",
+      "tp": 58.09
+    },
     "B252_META_202610291230": {
       "client_id": "B252_META_202610291230",
       "entry_id": "9c57a021-0871-4507-8598-8af511a77e8e",
@@ -1326,6 +1341,21 @@
       "symbol": "MSFT",
       "tp": 478.3
     },
+    "B252_MSFT_202612041520": {
+      "client_id": "B252_MSFT_202612041520",
+      "entry_id": "32ee10b2-bb12-4444-ba9f-41d367cd4af6",
+      "planned_risk": 4.866,
+      "qty": 2,
+      "reference_entry": 446.0,
+      "result_logged": true,
+      "side": "SELL",
+      "signal_candle": "2026-12-04T15:20:00-05:00",
+      "status": "closed",
+      "stop": 447.23,
+      "submitted": "2026-12-04T20:28:31+00:00",
+      "symbol": "MSFT",
+      "tp": 443.54
+    },
     "B252_NVDA_202610221455": {
       "client_id": "B252_NVDA_202610221455",
       "entry_id": "4eed6722-d915-4eeb-ad80-dec2f4fe6e1b",
@@ -1509,6 +1539,21 @@
       "submitted": "2026-11-30T20:11:24+00:00",
       "symbol": "NVDA",
       "tp": 148.9
+    },
+    "B252_NVDA_202612041520": {
+      "client_id": "B252_NVDA_202612041520",
+      "entry_id": "10ff4d34-de95-4d63-8bf4-ed67af451320",
+      "planned_risk": 4.244,
+      "qty": 5,
+      "reference_entry": 137.6,
+      "result_logged": false,
+      "side": "SELL",
+      "signal_candle": "2026-12-04T15:20:00-05:00",
+      "status": "open",
+      "stop": 138.35,
+      "submitted": "2026-12-04T20:27:42+00:00",
+      "symbol": "NVDA",
+      "tp": 136.1
     },
     "B252_TSLA_202610261310": {
       "client_id": "B252_TSLA_202610261310",
