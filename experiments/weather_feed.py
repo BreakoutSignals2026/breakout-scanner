@@ -36,6 +36,8 @@ def record(c):
         return None
     if market.get("title") != c["verified_title"] or market.get("rules_primary") != c["verified_rules"]:
         raise ValueError("Contract terms changed or unverified")
+    if not c.get("verified_secondary") or market.get("rules_secondary") != c["verified_secondary"]:
+        raise ValueError("Secondary settlement rules changed or unverified")
     if not c.get("station_verified"):
         raise ValueError("Settlement station not verified")
     asks=[float(market[k]) for k in ("yes_ask_dollars","no_ask_dollars")]
