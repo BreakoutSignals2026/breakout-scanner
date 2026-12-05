@@ -1,0 +1,31 @@
+name: Experiment API check
+on:
+  push:
+    branches: [experiment/overnight-prediction]
+    paths: ['.github/workflows/experiment-api-check.yml']
+permissions:
+  contents: read
+jobs:
+  public-api:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          cd experiments
+          python - <<'PY'
+          from discover_weather import discover
+          from weather_feed import fetch, METEO
+          for series in ("KXHIGHNY","KXHIGHCHI","KXHIGHMIA","KXHIGHLA"):
+              markets=list(discover(series))
+              print(series, len(markets))
+              for m in markets[:2]:
+                  print({k:m.get(k) for k in ("ticker","title","rules_primary","rules_secondary","status","yes_ask_dollars","no_ask_dollars")})
+          data=fetch(METEO,{"latitude":40.78,"longitude":-73.97,"daily":"temperature_2m_max","temperature_unit":"fahrenheit","timezone":"America/New_York","models":"gfs_seamless","forecast_days":2})
+          members=[k for k in data["daily"] if k.startswith("temperature_2m_max_member")]
+          print("Ensemble members:",len(members))
+          assert len(members)>=20
+          PY
