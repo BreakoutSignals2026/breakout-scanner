@@ -1,0 +1,36 @@
+name: Experiment live paper
+on:
+  push:
+    branches: [experiment/overnight-prediction]
+    paths: ['.github/workflows/experiment-live-paper.yml']
+permissions:
+  contents: read
+jobs:
+  live-paper:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          PYTHONPATH=experiments python - <<'PY'
+          import json
+          from pathlib import Path
+          import discover_weather, weather_feed, prediction_runner
+          from paper_engine import Paper
+          discover_weather.tick()
+          contracts=json.loads(Path("experiments/weather_contracts.json").read_text())
+          assert contracts, "No approved live contracts"
+          weather_feed.tick()
+          records=json.loads(Path("experiments/forecasts.json").read_text())
+          active=[r for r in records if "probability" in r]
+          print("Approved contracts:",len(contracts),"Active forecasts:",len(active))
+          assert active, "No usable live forecasts"
+          p=Paper(":memory:")
+          prediction_runner.tick(p)
+          prediction_runner.tick(p)
+          print("Simulated positions:",p.positions("prediction"))
+          p.db.close()
+          PY
