@@ -23,7 +23,7 @@ class Paper:
             count = self.db.execute("SELECT COUNT(*) FROM trades WHERE strategy=? AND closed IS NULL",(strategy,)).fetchone()[0]
             if count >= (1 if strategy=="overnight" else 3):
                 return False
-            if self.db.execute("SELECT 1 FROM trades WHERE strategy=? AND symbol=? AND closed IS NULL",(strategy,symbol)).fetchone():
+            if self.db.execute("SELECT 1 FROM trades WHERE strategy=? AND symbol=? AND (closed IS NULL OR strategy='prediction')",(strategy,symbol)).fetchone():
                 return False
             self.db.execute("INSERT INTO trades(strategy,symbol,side,qty,entry,fee,stop,target,opened) VALUES(?,?,?,?,?,?,?,?,?)",
                 (strategy,symbol,side,qty,price,fee,stop,target,datetime.now(timezone.utc).isoformat()))
