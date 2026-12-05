@@ -38,6 +38,8 @@ def verify(m, template):
     if not template.get("rules_secondary") or m.get("rules_secondary") != template["rules_secondary"]: return None
     lower=int(fields["lower"]) if fields.get("lower") else None
     upper=int(fields["upper"]) if fields.get("upper") else None
+    if lower is not None: lower += template.get("bound_offset",0)
+    if upper is not None: upper += template.get("bound_offset",0)
     if lower is None and upper is None: return None
     if lower is not None and upper is not None and lower>upper: return None
     return dict(ticker=m["ticker"],verified_title=title,verified_rules=rules,
