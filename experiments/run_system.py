@@ -4,6 +4,7 @@ import time
 import os
 from pathlib import Path
 from paper_engine import Paper
+from telegram_report import report
 from overnight_runner import tick as overnight
 from prediction_runner import tick as prediction
 from weather_feed import tick as weather
@@ -30,6 +31,7 @@ def main():
             cycle(paper,[("discovery",discover),("weather",weather),("prediction",lambda:prediction(paper))])
             next_weather=start+900
         cycle(paper,[("overnight",lambda:overnight(paper))])
+        cycle(paper,[("telegram",lambda:report(paper))])
         if args.once: return
         time.sleep(max(1,300-(time.monotonic()-start)))
 
