@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "series": "KXHIGHCHI",
+    "station_verified": true,
+    "latitude": 41.78412,
+    "longitude": -87.75514,
+    "timezone": "America/Chicago",
+    "title_pattern": "Will the maximum temperature be >(?P<lower>-?\\d+)° on (?P<date>[A-Za-z]{3} \\d{1,2}, \\d{4})\\?",
+    "date_format": "%b %d, %Y",
+    "rules_template": "If the maximum temperature recorded at Chicago (CLIMDW) for {date}, is greater than {lower}° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+    "rules_secondary": "Not all weather data is the same. While checking a source like AccuWeather or Google Weather may help guide your decision, the official and final value used to determine this market is the maximum/minimum temperature as reported by the Weather Company.\n\nReading weather data\nPreliminary Weather Company data may be subject to rounding and conversion differences from the final reported value.\nUse caution when interpreting preliminary Weather Company readings.\n\nIf it is determined in the sole discretion of the Exchange that there is a material error in the initial non-preliminary publication, Expiration may be held until the publication of a non-materially-erroneous data revision or until the Expiration Date, whichever comes first. If no data is available at the end of this period, all markets will resolve to the last fair price determined by Kalshi. Please note, a status of \"Final\" on weather.com/kalshi is provided for convenience only, and does not guarantee data to be error-free and thus exempt from the above.",
+    "bound_offset": 1
+  },
+  {
+    "series": "KXHIGHCHI",
+    "station_verified": true,
+    "latitude": 41.78412,
+    "longitude": -87.75514,
+    "timezone": "America/Chicago",
+    "title_pattern": "Will the maximum temperature be <(?P<upper>-?\\d+)° on (?P<date>[A-Za-z]{3} \\d{1,2}, \\d{4})\\?",
+    "date_format": "%b %d, %Y",
+    "rules_template": "If the maximum temperature recorded at Chicago (CLIMDW) for {date}, is less than {upper}° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+    "rules_secondary": "Not all weather data is the same. While checking a source like AccuWeather or Google Weather may help guide your decision, the official and final value used to determine this market is the maximum/minimum temperature as reported by the Weather Company.\n\nReading weather data\nPreliminary Weather Company data may be subject to rounding and conversion differences from the final reported value.\nUse caution when interpreting preliminary Weather Company readings.\n\nIf it is determined in the sole discretion of the Exchange that there is a material error in the initial non-preliminary publication, Expiration may be held until the publication of a non-materially-erroneous data revision or until the Expiration Date, whichever comes first. If no data is available at the end of this period, all markets will resolve to the last fair price determined by Kalshi. Please note, a status of \"Final\" on weather.com/kalshi is provided for convenience only, and does not guarantee data to be error-free and thus exempt from the above.",
+    "bound_offset": -1
+  },
+  {
+    "series": "KXHIGHMIA",
+    "station_verified": true,
+    "latitude": 25.78805,
+    "longitude": -80.31694,
+    "timezone": "America/New_York",
+    "title_pattern": "Will the maximum temperature be >(?P<lower>-?\\d+)° on (?P<date>[A-Za-z]{3} \\d{1,2}, \\d{4})\\?",
+    "date_format": "%b %d, %Y",
+    "rules_template": "If the maximum temperature recorded at Miami (CLIMIA) for {date}, is greater than {lower}° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+    "rules_secondary": "Not all weather data is the same. While checking a source like AccuWeather or Google Weather may help guide your decision, the official and final value used to determine this market is the maximum/minimum temperature as reported by the Weather Company.\n\nReading weather data\nPreliminary Weather Company data may be subject to rounding and conversion differences from the final reported value.\nUse caution when interpreting preliminary Weather Company readings.\n\nIf it is determined in the sole discretion of the Exchange that there is a material error in the initial non-preliminary publication, Expiration may be held until the publication of a non-materially-erroneous data revision or until the Expiration Date, whichever comes first. If no data is available at the end of this period, all markets will resolve to the last fair price determined by Kalshi. Please note, a status of \"Final\" on weather.com/kalshi is provided for convenience only, and does not guarantee data to be error-free and thus exempt from the above.",
+    "bound_offset": 1
+  },
+  {
+    "series": "KXHIGHMIA",
+    "station_verified": true,
+    "latitude": 25.78805,
+    "longitude": -80.31694,
+    "timezone": "America/New_York",
+    "title_pattern": "Will the maximum temperature be <(?P<upper>-?\\d+)° on (?P<date>[A-Za-z]{3} \\d{1,2}, \\d{4})\\?",
+    "date_format": "%b %d, %Y",
+    "rules_template": "If the maximum temperature recorded at Miami (CLIMIA) for {date}, is less than {upper}° fahrenheit according to The Weather Company, then the market resolves to Yes.",
+    "rules_secondary": "Not all weather data is the same. While checking a source like AccuWeather or Google Weather may help guide your decision, the official and final value used to determine this market is the maximum/minimum temperature as reported by the Weather Company.\n\nReading weather data\nPreliminary Weather Company data may be subject to rounding and conversion differences from the final reported value.\nUse caution when interpreting preliminary Weather Company readings.\n\nIf it is determined in the sole discretion of the Exchange that there is a material error in the initial non-preliminary publication, Expiration may be held until the publication of a non-materially-erroneous data revision or until the Expiration Date, whichever comes first. If no data is available at the end of this period, all markets will resolve to the last fair price determined by Kalshi. Please note, a status of \"Final\" on weather.com/kalshi is provided for convenience only, and does not guarantee data to be error-free and thus exempt from the above.",
+    "bound_offset": -1
+  }
+]
