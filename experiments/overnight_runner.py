@@ -1,0 +1,45 @@
+import math
+import time
+import json
+import sqlite3
+from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
+from research import collect, breakout
+from paper_engine import Paper
+
+def tick(paper):
+    data = collect()
+    quotes = data.get("quotes", {})
+    now = datetime.now(timezone.utc)
+    paper.db.execute("CREATE TABLE IF NOT EXISTS samples(symbol TEXT, stamp TEXT, bid REAL, PRIMARY KEY(symbol,stamp))")
+    paper.db.commit()
+    positions = paper.positions("overnight")
+    local = now.astimezone(ZoneInfo("America/New_York"))
+    closing = local.hour == 3 and local.minute >= 45
+    for pos in positions:
+        q = quotes.get(pos["symbol"])
+        if q and (closing or q["bid"] <= pos["stop"] or q["bid"] >= pos["target"]):
+            paper.close(pos["id"], q["bid"])
+    for symbol,q in quotes.items():
+        bid,ask = q["bid"],q["ask"]
+        rows = paper.db.execute("SELECT bid,stamp FROM samples WHERE symbol=? AND stamp<? ORDER BY stamp DESC LIMIT 12",(symbol,q["timestamp"])).fetchall()
+        history = [r[0] for r in reversed(rows)]
+        fresh = len(rows)==12 and (now-datetime.fromisoformat(rows[-1][1].replace("Z","+00:00"))).total_seconds() <= 4200
+        if not closing and fresh and breakout(history,bid,ask):
+            stop = ask*0.99
+            qty = min(math.floor(10/(ask-stop)),math.floor(1000/ask))
+            if qty > 0:
+                paper.enter("overnight",symbol,"long",qty,ask,0,stop,ask*1.02)
+        with paper.db:
+            paper.db.execute("INSERT OR IGNORE INTO samples VALUES(?,?,?)",(symbol,q["timestamp"],bid))
+            paper.db.execute("DELETE FROM samples WHERE symbol=? AND stamp NOT IN (SELECT stamp FROM samples WHERE symbol=? ORDER BY stamp DESC LIMIT 24)",(symbol,symbol))
+    print(json.dumps({"time":now.isoformat(),"status":data.get("status"),"quotes":len(quotes),"positions":paper.positions("overnight"),"summary":paper.summary()}),flush=True)
+
+if __name__ == "__main__":
+    paper = Paper()
+    while True:
+        try:
+            tick(paper)
+        except Exception as exc:
+            print("Scan failed:",type(exc).__name__,flush=True)
+        time.sleep(300)
