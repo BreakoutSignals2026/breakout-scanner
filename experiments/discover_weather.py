@@ -35,12 +35,13 @@ def verify(m, template):
     today=datetime.now(ZoneInfo(template["timezone"])).date()
     if not 0 <= (date-today).days <= 5: return None
     if rules != template["rules_template"].format(**fields): return None
+    if not template.get("rules_secondary") or m.get("rules_secondary") != template["rules_secondary"]: return None
     lower=int(fields["lower"]) if fields.get("lower") else None
     upper=int(fields["upper"]) if fields.get("upper") else None
     if lower is None and upper is None: return None
     if lower is not None and upper is not None and lower>upper: return None
     return dict(ticker=m["ticker"],verified_title=title,verified_rules=rules,
-        station_verified=True,latitude=template["latitude"],longitude=template["longitude"],
+        verified_secondary=m["rules_secondary"],station_verified=True,latitude=template["latitude"],longitude=template["longitude"],
         timezone=template["timezone"],date=date.isoformat(),lower=lower,upper=upper)
 
 def atomic(path, data):
