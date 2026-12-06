@@ -1,0 +1,47 @@
+name: Experiment state check
+on:
+  push:
+    branches: [experiment/overnight-prediction]
+    paths: ['.github/workflows/experiment-state-check.yml']
+permissions:
+  contents: read
+jobs:
+  save:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          PYTHONPATH=experiments python3 - <<'PY'
+          from paper_engine import Paper
+          p=Paper("fixture.sqlite")
+          assert p.enter("overnight","TEST","long",2,100,0,99,102)
+          p.db.execute("PRAGMA wal_checkpoint(TRUNCATE)")
+          p.db.close()
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: synthetic-state
+          path: fixture.sqlite
+          retention-days: 1
+  restore:
+    needs: save
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: synthetic-state
+      - run: |
+          PYTHONPATH=experiments python3 - <<'PY'
+          from paper_engine import Paper
+          p=Paper("fixture.sqlite")
+          assert p.db.execute("PRAGMA integrity_check").fetchone()[0]=="ok"
+          positions=p.positions("overnight")
+          assert len(positions)==1 and positions[0]["symbol"]=="TEST"
+          p.close(positions[0]["id"],102)
+          assert p.summary()==[["overnight",1,4.0]]
+          p.db.close()
+          print("STATE RESTORE OK")
+          PY
