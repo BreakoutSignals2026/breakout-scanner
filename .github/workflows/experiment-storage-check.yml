@@ -1,0 +1,56 @@
+name: Experiment storage check
+on:
+  push:
+    branches: [experiment/overnight-prediction]
+    paths: ['.github/workflows/experiment-storage-check.yml']
+permissions:
+  contents: write
+concurrency:
+  group: experiment-state-writer
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      STATE_KEY: ${{ secrets.STATE_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: experiment/state
+          path: state-remote
+      - run: |
+          set -eu
+          PYTHONPATH=experiments python3 - <<'PY'
+          from paper_engine import Paper
+          from state_store import snapshot
+          p=Paper(":memory:")
+          assert p.enter("overnight","TEST","long",1,100,0,99,102)
+          snapshot(p.db,"state-remote/storage-test.enc")
+          p.db.close()
+          PY
+          cd state-remote
+          git config user.name "Experiment state bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add storage-test.enc
+          git commit -m "Save encrypted synthetic storage test"
+          git push origin HEAD:refs/heads/experiment/state
+      - uses: actions/checkout@v4
+        with:
+          ref: experiment/state
+          path: state-verify
+      - run: |
+          PYTHONPATH=experiments python3 - <<'PY'
+          import tempfile
+          from pathlib import Path
+          from paper_engine import Paper
+          from state_store import restore
+          with tempfile.TemporaryDirectory() as d:
+              target=Path(d)/"restored.sqlite"
+              restore("state-verify/storage-test.enc",target)
+              p=Paper(str(target))
+              assert p.positions("overnight")[0]["symbol"]=="TEST"
+              p.db.close()
+          print("DURABLE STORAGE OK")
+          PY
