@@ -1,0 +1,33 @@
+name: Experiment cross-run state
+on:
+  push:
+    branches: [experiment/overnight-prediction]
+    paths: ['.github/workflows/experiment-state-cross-run.yml']
+  workflow_run:
+    workflows: ["Experiment state check"]
+    types: [completed]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  restore:
+    if: github.event_name == 'push' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: synthetic-state
+          github-token: ${{ github.token }}
+          run-id: 47677146426
+      - run: |
+          PYTHONPATH=experiments python3 - <<'PY'
+          from paper_engine import Paper
+          p=Paper("fixture.sqlite")
+          assert p.db.execute("PRAGMA integrity_check").fetchone()[0]=="ok"
+          positions=p.positions("overnight")
+          assert len(positions)==1 and positions[0]["symbol"]=="TEST"
+          p.db.close()
+          print("CROSS RUN RESTORE OK")
+          PY
