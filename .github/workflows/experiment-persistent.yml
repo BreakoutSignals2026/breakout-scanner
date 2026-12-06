@@ -1,0 +1,62 @@
+name: Experiment persistent paper
+on:
+  push:
+    branches: [experiment/overnight-prediction]
+    paths: ['.github/workflows/experiment-persistent.yml']
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [check, overnight, prediction, both]
+        default: check
+permissions:
+  contents: write
+concurrency:
+  group: experiment-state-writer
+  cancel-in-progress: false
+jobs:
+  paper:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      STATE_KEY: ${{ secrets.STATE_KEY }}
+      APCA_API_KEY_ID: ${{ secrets.ALPACA_API_KEY }}
+      APCA_API_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      MODE: ${{ inputs.mode || 'check' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: experiment/state
+          path: state-remote
+      - name: Restore and save state
+        shell: bash
+        run: |
+          set -euo pipefail
+          state=state-remote/paper-state.enc
+          save() {
+            git -C state-remote add paper-state.enc
+            git -C state-remote -c user.name="Experiment state bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Save encrypted paper state"
+            git -C state-remote push origin HEAD:refs/heads/experiment/state
+          }
+          if [[ "$MODE" == check ]]; then
+            if [[ ! -f "$state" ]]; then
+              python3 experiments/persistent_tick.py init --state "$state"
+              save
+            fi
+            PYTHONPATH=experiments python3 - <<'PY'
+          import tempfile
+          from pathlib import Path
+          from state_store import restore
+          with tempfile.TemporaryDirectory() as d:
+              restore("state-remote/paper-state.enc",Path(d)/"verify.sqlite")
+          print("PERSISTENT STATE OK")
+          PY
+            exit 0
+          fi
+          python3 experiments/persistent_tick.py trade --mode "$MODE" --state "$state"
+          save
+          python3 experiments/persistent_tick.py notify --state "$state"
+          save
