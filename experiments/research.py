@@ -3,7 +3,7 @@ import argparse
 import json
 import os
 import math
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 from zoneinfo import ZoneInfo
 from urllib.request import Request, urlopen
 from urllib.parse import urlencode
@@ -41,6 +41,14 @@ def collect():
     now = datetime.now(timezone.utc)
     if not overnight_session(now):
         return {"status":"outside research window"}
+    local = now.astimezone(ZoneInfo("America/New_York"))
+    session_date = local.date() + timedelta(days=1 if local.hour >= 21 else 0)
+    day = session_date.isoformat()
+    calendar = get("https://paper-api.alpaca.markets/v2/calendar", {"start":day,"end":day})
+    if not isinstance(calendar,list):
+        raise RuntimeError("Unexpected calendar response")
+    if not any(row.get("date")==day for row in calendar):
+        return {"status":"exchange calendar closed"}
     data = get("https://data.alpaca.markets/v2/stocks/quotes/latest", {"symbols":SYMBOLS,"feed":"overnight"})
     quotes = {}
     for symbol,q in data.get("quotes",{}).items():
