@@ -41,7 +41,7 @@ def tick(paper):
         with paper.db:
             paper.db.execute("INSERT OR IGNORE INTO samples VALUES(?,?,?)",(symbol,q["timestamp"],bid))
             paper.db.execute("DELETE FROM samples WHERE symbol=? AND stamp NOT IN (SELECT stamp FROM samples WHERE symbol=? ORDER BY stamp DESC LIMIT 24)",(symbol,symbol))
-    print(json.dumps({"time":now.isoformat(),"status":data.get("status"),"quotes":len(quotes),"positions":paper.positions("overnight"),"summary":paper.summary()}),flush=True)
+    print(json.dumps({"time":now.isoformat(),"status":data.get("status"),"quotes":len(quotes)}),flush=True)
 
 if __name__ == "__main__":
     paper = Paper()
