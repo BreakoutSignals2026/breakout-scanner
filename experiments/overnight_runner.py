@@ -16,16 +16,21 @@ def tick(paper):
     positions = paper.positions("overnight")
     local = now.astimezone(ZoneInfo("America/New_York"))
     closing = local.hour == 3 and local.minute >= 45
+    exited=set()
     for pos in positions:
         q = quotes.get(pos["symbol"])
         if q and (closing or q["bid"] <= pos["stop"] or q["bid"] >= pos["target"]):
             paper.close(pos["id"], q["bid"])
+            exited.add(pos["symbol"])
     for symbol,q in quotes.items():
         bid,ask = q["bid"],q["ask"]
         rows = paper.db.execute("SELECT bid,stamp FROM samples WHERE symbol=? AND stamp<? ORDER BY stamp DESC LIMIT 12",(symbol,q["timestamp"])).fetchall()
         history = [r[0] for r in reversed(rows)]
         fresh = len(rows)==12 and (now-datetime.fromisoformat(rows[-1][1].replace("Z","+00:00"))).total_seconds() <= 4200
-        if not closing and fresh and breakout(history,bid,ask):
+        last=paper.db.execute("SELECT MAX(closed) FROM trades WHERE strategy=? AND symbol=?",("overnight",symbol)).fetchone()[0]
+        cooldown=not last or (now-datetime.fromisoformat(last)).total_seconds()>=1800
+        seen=paper.db.execute("SELECT 1 FROM samples WHERE symbol=? AND stamp=?",(symbol,q["timestamp"])).fetchone()
+        if not closing and symbol not in exited and cooldown and not seen and fresh and breakout(history,bid,ask):
             stop = ask*0.99
             qty = min(math.floor(10/(ask-stop)),math.floor(1000/ask))
             if qty > 0:
