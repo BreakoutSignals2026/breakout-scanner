@@ -56,6 +56,12 @@ jobs:
           PY
             exit 0
           fi
+          if [[ "$MODE" == overnight ]]; then
+            if ! PYTHONPATH=experiments python3 -c 'from research import overnight_session; from datetime import datetime, timezone; import sys; sys.exit(0 if overnight_session(datetime.now(timezone.utc)) else 1)'; then
+              echo "Outside configured overnight window; skipping"
+              exit 0
+            fi
+          fi
           python3 experiments/persistent_tick.py trade --mode "$MODE" --state "$state"
           save
           python3 experiments/persistent_tick.py notify --state "$state"
