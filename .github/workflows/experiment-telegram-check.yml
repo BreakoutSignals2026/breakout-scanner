@@ -1,0 +1,26 @@
+name: Experiment Telegram check
+on:
+  push:
+    branches: [experiment/overnight-prediction]
+    paths: ['.github/workflows/experiment-telegram-check.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          PYTHONPATH=experiments python3 - <<'PY'
+          from telegram_report import notify
+          try:
+              ok=notify("OVERNIGHT / PREDICTION: Telegram test OK. No trades placed.")
+          except Exception:
+              raise SystemExit("Telegram delivery failed") from None
+          assert ok, "Telegram credentials missing or delivery rejected"
+          print("TELEGRAM OK")
+          PY
