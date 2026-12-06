@@ -15,7 +15,10 @@ def tick(paper):
     paper.db.commit()
     positions = paper.positions("overnight")
     local = now.astimezone(ZoneInfo("America/New_York"))
-    closing = local.hour == 3 and local.minute >= 45
+    closing = local.hour == 3 and local.minute >= 30
+    missing_position_quote=any(p["symbol"] not in quotes for p in positions)
+    if missing_position_quote:
+        print("WARNING: open overnight position lacks fresh quote; no new entries",flush=True)
     exited=set()
     for pos in positions:
         q = quotes.get(pos["symbol"])
@@ -30,7 +33,7 @@ def tick(paper):
         last=paper.db.execute("SELECT MAX(closed) FROM trades WHERE strategy=? AND symbol=?",("overnight",symbol)).fetchone()[0]
         cooldown=not last or (now-datetime.fromisoformat(last)).total_seconds()>=1800
         seen=paper.db.execute("SELECT 1 FROM samples WHERE symbol=? AND stamp=?",(symbol,q["timestamp"])).fetchone()
-        if not closing and symbol not in exited and cooldown and not seen and fresh and breakout(history,bid,ask):
+        if not closing and not missing_position_quote and symbol not in exited and cooldown and not seen and fresh and breakout(history,bid,ask):
             stop = ask*0.99
             qty = min(math.floor(10/(ask-stop)),math.floor(1000/ask))
             if qty > 0:
