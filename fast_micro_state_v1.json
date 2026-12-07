@@ -35,7 +35,7 @@
     "KEY": {
       "entry": 19.015484999999998,
       "entry_bar": "2026-12-07T19:05:00+00:00",
-      "last_bar": "2026-12-07T20:15:00+00:00",
+      "last_bar": "2026-12-07T20:20:00+00:00",
       "phase": "open",
       "qty": 8,
       "signal": {
@@ -73,22 +73,8 @@
       "phase": "closed"
     },
     "XPEV": {
-      "phase": "pending",
-      "signal": {
-        "bar_key": "2026-12-07T20:15:00+00:00",
-        "breakout_level": 8.14,
-        "breakout_percent": 0.18427518427516942,
-        "entry_close": 8.155,
-        "prior_avg_bar_notional_usd": 53156.6,
-        "quote_spread": 0.009999999999999787,
-        "quote_spread_pct": 0.12262415695891828,
-        "rel_volume": 1.8848990387060678,
-        "side": "buy",
-        "signal_bar_notional_usd": 100738.71,
-        "signal_bar_shares": 12353,
-        "signal_bar_trades": 26,
-        "symbol": "XPEV"
-      }
+      "phase": "expired",
+      "reason": "insufficient_whole_share_target"
     }
   }
 }
