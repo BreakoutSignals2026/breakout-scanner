@@ -1239,3 +1239,4 @@
 {"timestamp": "2026-12-07T19:52:57+00:00", "action": "exit_accepted", "symbol": "SNAP", "order_id": "7ba353bd-a479-46d6-86c3-220f869c7814", "qty": 6}
 {"timestamp": "2026-12-07T20:15:50+00:00", "action": "closed", "symbol": "F", "entry": 12.15, "exit": 12.07, "qty": 19.0, "side": "buy", "pnl": -1.52, "pnl_pct": -0.658, "reason": "trailing stop", "holding_seconds": 10663}
 {"timestamp": "2026-12-07T20:15:51+00:00", "action": "closed", "symbol": "SNAP", "entry": 5.27, "exit": 5.33, "qty": 6.0, "side": "sell", "pnl": -0.36, "pnl_pct": -1.139, "reason": "trailing stop", "holding_seconds": 1314}
+{"timestamp": "2026-12-07T20:20:27+00:00", "action": "closed", "symbol": "RIVN", "entry": 11.93, "exit": 12.03, "qty": 7.0, "side": "sell", "pnl": -0.7, "pnl_pct": -0.838, "reason": "trailing stop", "holding_seconds": 9768}
