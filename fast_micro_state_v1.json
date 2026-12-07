@@ -1,12 +1,13 @@
 {
   "daily": {
-    "attempts": 1,
+    "attempts": 2,
     "closed": 0,
     "pnl_usd": 0.0
   },
   "date": "2026-12-07",
   "seen": [
-    "KGC:2026-12-07T15:45:00+00:00:sell"
+    "KGC:2026-12-07T15:45:00+00:00:sell",
+    "NCLH:2026-12-07T16:20:00+00:00:sell"
   ],
   "symbols": {
     "AG": {
@@ -25,7 +26,11 @@
       "phase": "watching"
     },
     "KGC": {
-      "phase": "pending",
+      "entry": 19.82508,
+      "entry_bar": "2026-12-07T15:50:00+00:00",
+      "last_bar": "2026-12-07T16:20:00+00:00",
+      "phase": "open",
+      "qty": 7,
       "signal": {
         "bar_key": "2026-12-07T15:45:00+00:00",
         "breakout_level": 19.855,
@@ -46,7 +51,22 @@
       "phase": "watching"
     },
     "NCLH": {
-      "phase": "watching"
+      "phase": "pending",
+      "signal": {
+        "bar_key": "2026-12-07T16:20:00+00:00",
+        "breakout_level": 18.145,
+        "breakout_percent": 0.275558004960048,
+        "entry_close": 18.095,
+        "prior_avg_bar_notional_usd": 139497.15,
+        "quote_spread": 0.00999999999999801,
+        "quote_spread_pct": 0.055233360950002815,
+        "rel_volume": 4.377150452698213,
+        "side": "sell",
+        "signal_bar_notional_usd": 605802.51,
+        "signal_bar_shares": 33479,
+        "signal_bar_trades": 100,
+        "symbol": "NCLH"
+      }
     },
     "PFE": {
       "phase": "watching"

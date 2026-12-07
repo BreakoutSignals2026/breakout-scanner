@@ -744,7 +744,7 @@
       "result_logged": false,
       "side": "SELL",
       "signal_candle": "2026-12-07T15:45:00+00:00",
-      "status": "pending",
+      "status": "open",
       "stop": 19.94,
       "submitted": "2026-12-07T15:50:48+00:00",
       "symbol": "KGC",
@@ -1006,6 +1006,21 @@
       "submitted": "2026-11-30T17:55:48+00:00",
       "symbol": "NCLH",
       "tp": 17.52
+    },
+    "MICRO1_NCLH_202612071120": {
+      "client_id": "MICRO1_NCLH_202612071120",
+      "entry_id": "a521a89c-19a2-4ac3-9014-3313c256acdb",
+      "planned_risk": 0.897,
+      "qty": 7,
+      "reference_entry": 18.1,
+      "result_logged": false,
+      "side": "SELL",
+      "signal_candle": "2026-12-07T16:20:00+00:00",
+      "status": "pending",
+      "stop": 18.2,
+      "submitted": "2026-12-07T16:25:49+00:00",
+      "symbol": "NCLH",
+      "tp": 17.85
     },
     "MICRO1_PFE_202611091130": {
       "client_id": "MICRO1_PFE_202611091130",
