@@ -1,8 +1,8 @@
 {
   "daily": {
     "attempts": 7,
-    "closed": 5,
-    "pnl_usd": -4.23
+    "closed": 6,
+    "pnl_usd": -5.09
   },
   "date": "2026-12-07",
   "seen": [
@@ -11,6 +11,7 @@
     "CDE:2026-12-07T17:05:00+00:00:buy",
     "HPQ:2026-12-07T17:50:00+00:00:buy",
     "KEY:2026-12-07T19:00:00+00:00:sell",
+    "KEY:2026-12-07T20:10:00+00:00:buy",
     "KGC:2026-12-07T15:45:00+00:00:sell",
     "LYFT:2026-12-07T19:15:00+00:00:sell",
     "LYFT:2026-12-07T19:20:00+00:00:sell",
@@ -33,7 +34,7 @@
     "KEY": {
       "entry": 19.015484999999998,
       "entry_bar": "2026-12-07T19:05:00+00:00",
-      "last_bar": "2026-12-07T19:45:00+00:00",
+      "last_bar": "2026-12-07T20:10:00+00:00",
       "phase": "open",
       "qty": 8,
       "signal": {
@@ -56,26 +57,7 @@
       "phase": "closed"
     },
     "LYFT": {
-      "entry": 16.4817525,
-      "entry_bar": "2026-12-07T19:20:00+00:00",
-      "last_bar": "2026-12-07T19:45:00+00:00",
-      "phase": "open",
-      "qty": 9,
-      "signal": {
-        "bar_key": "2026-12-07T19:15:00+00:00",
-        "breakout_level": 16.53,
-        "breakout_percent": 0.18148820326679452,
-        "entry_close": 16.5,
-        "prior_avg_bar_notional_usd": 76508.43,
-        "quote_spread": 0.010000000000001563,
-        "quote_spread_pct": 0.06069802731412178,
-        "rel_volume": 2.2943630682536527,
-        "side": "sell",
-        "signal_bar_notional_usd": 174669.0,
-        "signal_bar_shares": 10586,
-        "signal_bar_trades": 51,
-        "symbol": "LYFT"
-      }
+      "phase": "closed"
     },
     "NCLH": {
       "phase": "closed"
