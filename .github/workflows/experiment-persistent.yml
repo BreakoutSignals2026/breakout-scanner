@@ -7,7 +7,7 @@ on:
     inputs:
       mode:
         type: choice
-        options: [check, overnight, prediction, both]
+        options: [check, quotes, overnight, prediction, both]
         default: check
 permissions:
   contents: write
@@ -41,6 +41,10 @@ jobs:
             git -C state-remote -c user.name="Experiment state bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Save encrypted paper state"
             git -C state-remote push origin HEAD:refs/heads/experiment/state
           }
+          if [[ "$MODE" == quotes ]]; then
+            PYTHONPATH=experiments python3 -c 'from research import collect; d=collect(); n=len(d.get("quotes",{})); print("Fresh overnight quotes:",n); assert n>0, "No fresh overnight quotes"'
+            exit 0
+          fi
           if [[ "$MODE" == check ]]; then
             if [[ ! -f "$state" ]]; then
               python3 experiments/persistent_tick.py init --state "$state"
