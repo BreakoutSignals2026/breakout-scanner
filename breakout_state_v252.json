@@ -25,7 +25,7 @@
       "technical_signals": 7
     }
   },
-  "daily_diagnostics_notice": "2026-12-04",
+  "daily_diagnostics_notice": "2026-12-07",
   "daily_start_notice": "2026-12-07",
   "last_scan_diagnostics": {
     "counts": {
@@ -1583,13 +1583,15 @@
     "B252_NVDA_202612071230": {
       "client_id": "B252_NVDA_202612071230",
       "entry_id": "9203bb11-bb2f-4730-a6c8-1293639e3222",
+      "eod_client_id": "B252_EOD_NVDA_202612071230",
+      "eod_order_id": "ed8fefe7-39fc-453d-8447-a930303cdd77",
       "planned_risk": 4.1,
       "qty": 4,
       "reference_entry": 129.75,
       "result_logged": false,
       "side": "SELL",
       "signal_candle": "2026-12-07T12:30:00-05:00",
-      "status": "open",
+      "status": "eod_sent",
       "stop": 130.66,
       "submitted": "2026-12-07T17:37:50+00:00",
       "symbol": "NVDA",
