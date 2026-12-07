@@ -28,7 +28,7 @@
     "KGC": {
       "entry": 19.82508,
       "entry_bar": "2026-12-07T15:50:00+00:00",
-      "last_bar": "2026-12-07T16:20:00+00:00",
+      "last_bar": "2026-12-07T16:25:00+00:00",
       "phase": "open",
       "qty": 7,
       "signal": {
@@ -51,7 +51,11 @@
       "phase": "watching"
     },
     "NCLH": {
-      "phase": "pending",
+      "entry": 18.070957500000002,
+      "entry_bar": "2026-12-07T16:25:00+00:00",
+      "last_bar": "2026-12-07T16:25:00+00:00",
+      "phase": "open",
+      "qty": 8,
       "signal": {
         "bar_key": "2026-12-07T16:20:00+00:00",
         "breakout_level": 18.145,
