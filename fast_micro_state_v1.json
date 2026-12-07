@@ -17,7 +17,11 @@
       "phase": "watching"
     },
     "CDE": {
-      "phase": "pending",
+      "entry": 13.376682500000001,
+      "entry_bar": "2026-12-07T17:10:00+00:00",
+      "last_bar": "2026-12-07T17:10:00+00:00",
+      "phase": "open",
+      "qty": 11,
       "signal": {
         "bar_key": "2026-12-07T17:05:00+00:00",
         "breakout_level": 13.285,
@@ -59,7 +63,11 @@
       "phase": "watching"
     },
     "UPST": {
-      "phase": "pending",
+      "entry": 16.89844,
+      "entry_bar": "2026-12-07T17:10:00+00:00",
+      "last_bar": "2026-12-07T17:10:00+00:00",
+      "phase": "open",
+      "qty": 8,
       "signal": {
         "bar_key": "2026-12-07T17:05:00+00:00",
         "breakout_level": 16.82,
