@@ -155,11 +155,12 @@
       "exit_cid": "FAST31X_CELH_12072020000000",
       "exit_order_id": "ad4d9051-9d77-4032-88bb-140bd39bd9da",
       "filled_qty": 6,
+      "realized_pnl": 1.69,
       "reference_price": 35.22,
       "requested_qty": 6,
       "side": "buy",
       "spread_at_entry": 0.02,
-      "status": "eod_closing",
+      "status": "closed",
       "submitted_at": "2026-12-07T20:29:39+00:00",
       "symbol": "CELH"
     },
