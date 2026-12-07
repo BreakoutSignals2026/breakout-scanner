@@ -1,6 +1,6 @@
 {
   "daily": {
-    "attempts": 5,
+    "attempts": 6,
     "closed": 5,
     "pnl_usd": -4.23
   },
@@ -10,6 +10,7 @@
     "AG:2026-12-07T17:55:00+00:00:sell",
     "CDE:2026-12-07T17:05:00+00:00:buy",
     "HPQ:2026-12-07T17:50:00+00:00:buy",
+    "KEY:2026-12-07T19:00:00+00:00:sell",
     "KGC:2026-12-07T15:45:00+00:00:sell",
     "NCLH:2026-12-07T16:20:00+00:00:sell",
     "UPST:2026-12-07T17:05:00+00:00:buy"
@@ -28,7 +29,22 @@
       "phase": "closed"
     },
     "KEY": {
-      "phase": "watching"
+      "phase": "pending",
+      "signal": {
+        "bar_key": "2026-12-07T19:00:00+00:00",
+        "breakout_level": 19.075,
+        "breakout_percent": 0.23591087811270328,
+        "entry_close": 19.03,
+        "prior_avg_bar_notional_usd": 350782.88,
+        "quote_spread": 0.010000000000001563,
+        "quote_spread_pct": 0.0525624178712303,
+        "rel_volume": 3.2105117389863294,
+        "side": "sell",
+        "signal_bar_notional_usd": 1121361.78,
+        "signal_bar_shares": 58926,
+        "signal_bar_trades": 85,
+        "symbol": "KEY"
+      }
     },
     "KGC": {
       "phase": "closed"
