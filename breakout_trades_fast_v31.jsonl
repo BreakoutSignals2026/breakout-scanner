@@ -1242,3 +1242,4 @@
 {"timestamp": "2026-12-07T20:20:27+00:00", "action": "closed", "symbol": "RIVN", "entry": 11.93, "exit": 12.03, "qty": 7.0, "side": "sell", "pnl": -0.7, "pnl_pct": -0.838, "reason": "trailing stop", "holding_seconds": 9768}
 {"timestamp": "2026-12-07T20:29:40+00:00", "action": "entry_submitted", "symbol": "CELH", "order_id": "b02d0216-3281-46a8-8317-519b0ea286fe", "requested_qty": 6, "reference": 35.22, "side": "buy", "estimated_risk": 2.66, "spread_percent": 0.057, "rel_volume": 2.6103215018621264, "breakout_percent": 0.49850448654039103, "bar_notional_usd": 302914.08, "quote_age_seconds": 1.964454, "chase_percent": 0.1700680272108908, "signal_age_seconds": 280}
 {"timestamp": "2026-12-07T20:29:45+00:00", "action": "exit_accepted", "symbol": "CELH", "order_id": "ad4d9051-9d77-4032-88bb-140bd39bd9da", "qty": 6}
+{"timestamp": "2026-12-07T20:45:02+00:00", "action": "eod_stop_cancel_requested", "symbol": "CELH", "id": "ad4d9051-9d77-4032-88bb-140bd39bd9da"}
