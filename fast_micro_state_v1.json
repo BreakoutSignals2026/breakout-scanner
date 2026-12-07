@@ -1,8 +1,8 @@
 {
   "daily": {
     "attempts": 2,
-    "closed": 1,
-    "pnl_usd": -0.84
+    "closed": 2,
+    "pnl_usd": -1.64
   },
   "date": "2026-12-07",
   "seen": [
@@ -26,26 +26,7 @@
       "phase": "watching"
     },
     "KGC": {
-      "entry": 19.82508,
-      "entry_bar": "2026-12-07T15:50:00+00:00",
-      "last_bar": "2026-12-07T16:45:00+00:00",
-      "phase": "open",
-      "qty": 7,
-      "signal": {
-        "bar_key": "2026-12-07T15:45:00+00:00",
-        "breakout_level": 19.855,
-        "breakout_percent": 0.17627801561319636,
-        "entry_close": 19.82,
-        "prior_avg_bar_notional_usd": 115878.4,
-        "quote_spread": 0.010000000000001563,
-        "quote_spread_pct": 0.05039052658101065,
-        "rel_volume": 7.527140507315384,
-        "side": "sell",
-        "signal_bar_notional_usd": 861634.86,
-        "signal_bar_shares": 43473,
-        "signal_bar_trades": 144,
-        "symbol": "KGC"
-      }
+      "phase": "closed"
     },
     "LYFT": {
       "phase": "watching"
