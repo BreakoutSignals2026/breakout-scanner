@@ -2,7 +2,7 @@ import math
 import time
 import json
 import sqlite3
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 from zoneinfo import ZoneInfo
 from research import collect, breakout
 from paper_engine import Paper
@@ -19,10 +19,14 @@ def tick(paper):
     missing_position_quote=any(p["symbol"] not in quotes for p in positions)
     if missing_position_quote:
         print("WARNING: open overnight position lacks fresh quote; no new entries",flush=True)
+    session_date = local.date() + timedelta(days=1 if local.hour >= 21 else 0)
     exited=set()
     for pos in positions:
         q = quotes.get(pos["symbol"])
-        if q and (closing or q["bid"] <= pos["stop"] or q["bid"] >= pos["target"]):
+        opened = datetime.fromisoformat(pos["opened"]).astimezone(ZoneInfo("America/New_York"))
+        opened_session = opened.date() + timedelta(days=1 if opened.hour >= 21 else 0)
+        overdue = opened_session < session_date
+        if q and (overdue or closing or q["bid"] <= pos["stop"] or q["bid"] >= pos["target"]):
             paper.close(pos["id"], q["bid"])
             exited.add(pos["symbol"])
     for symbol,q in quotes.items():
