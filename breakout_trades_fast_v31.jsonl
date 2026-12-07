@@ -1244,3 +1244,4 @@
 {"timestamp": "2026-12-07T20:29:45+00:00", "action": "exit_accepted", "symbol": "CELH", "order_id": "ad4d9051-9d77-4032-88bb-140bd39bd9da", "qty": 6}
 {"timestamp": "2026-12-07T20:45:02+00:00", "action": "eod_stop_cancel_requested", "symbol": "CELH", "id": "ad4d9051-9d77-4032-88bb-140bd39bd9da"}
 {"timestamp": "2026-12-07T20:45:37+00:00", "action": "eod_close_submitted", "symbol": "CELH", "qty": 6, "order_id": "cd891424-c1d8-42b7-811a-82e0f1bbb741"}
+{"timestamp": "2026-12-07T20:46:12+00:00", "action": "closed", "symbol": "CELH", "entry": 35.23, "exit": 35.511667, "qty": 6.0, "side": "buy", "pnl": 1.69, "pnl_pct": 0.8, "reason": "koniec seansy", "holding_seconds": 962}
