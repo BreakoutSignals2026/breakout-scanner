@@ -276,11 +276,12 @@
       "exit_cid": "FAST31X_GME_12071825000000",
       "exit_order_id": "dbaf9b35-040d-49da-afdf-b3da867140c3",
       "filled_qty": 4,
+      "realized_pnl": -1.2,
       "reference_price": 25.47,
       "requested_qty": 9,
       "side": "sell",
       "spread_at_entry": 0.02,
-      "status": "protected",
+      "status": "closed",
       "submitted_at": "2026-12-07T18:34:32+00:00",
       "symbol": "GME"
     },

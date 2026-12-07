@@ -1233,3 +1233,4 @@
 {"timestamp": "2026-12-07T18:43:50+00:00", "action": "closed", "symbol": "AA", "entry": 36.32, "exit": 36.41, "qty": 6.0, "side": "sell", "pnl": -0.54, "pnl_pct": -0.248, "reason": "trailing stop", "holding_seconds": 10225}
 {"timestamp": "2026-12-07T18:57:41+00:00", "action": "closed", "symbol": "VALE", "entry": 10.28, "exit": 10.24, "qty": 22.0, "side": "buy", "pnl": -0.88, "pnl_pct": -0.389, "reason": "trailing stop", "holding_seconds": 6823}
 {"timestamp": "2026-12-07T19:25:13+00:00", "action": "closed", "symbol": "PTON", "entry": 5.88, "exit": 5.83, "qty": 37.0, "side": "sell", "pnl": 1.85, "pnl_pct": 0.85, "reason": "trailing stop", "holding_seconds": 7248}
+{"timestamp": "2026-12-07T19:34:25+00:00", "action": "closed", "symbol": "GME", "entry": 25.47, "exit": 25.77, "qty": 4.0, "side": "sell", "pnl": -1.2, "pnl_pct": -1.178, "reason": "trailing stop", "holding_seconds": 3367}
