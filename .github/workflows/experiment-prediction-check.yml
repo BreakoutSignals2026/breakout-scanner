@@ -1,0 +1,17 @@
+name: Experiment prediction check
+on:
+  push:
+    branches: [experiment/overnight-prediction]
+    paths: ['.github/workflows/experiment-prediction-check.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 experiments/discover_weather.py
+      - run: PYTHONPATH=experiments python3 -c 'from weather_feed import tick; tick()'
+      - run: python3 -c 'import json; from pathlib import Path; r=json.loads(Path("experiments/forecasts.json").read_text()); n=sum("probability" in x for x in r); print("Usable forecasts:",n); assert n>0, "No verified usable forecasts"'
