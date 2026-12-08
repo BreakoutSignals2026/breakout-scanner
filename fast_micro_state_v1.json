@@ -17,7 +17,11 @@
       "phase": "watching"
     },
     "HBAN": {
-      "phase": "pending",
+      "entry": 13.838075,
+      "entry_bar": "2026-12-08T15:45:00+00:00",
+      "last_bar": "2026-12-08T15:45:00+00:00",
+      "phase": "open",
+      "qty": 10,
       "signal": {
         "bar_key": "2026-12-08T15:40:00+00:00",
         "breakout_level": 13.915,
@@ -56,22 +60,8 @@
       "phase": "watching"
     },
     "UPST": {
-      "phase": "pending",
-      "signal": {
-        "bar_key": "2026-12-08T15:40:00+00:00",
-        "breakout_level": 16.92,
-        "breakout_percent": 0.23640661938535873,
-        "entry_close": 16.88,
-        "prior_avg_bar_notional_usd": 11057.39,
-        "quote_spread": 0.03999999999999915,
-        "quote_spread_pct": 0.2371072910491947,
-        "rel_volume": 2.6752279440092464,
-        "side": "sell",
-        "signal_bar_notional_usd": 29303.68,
-        "signal_bar_shares": 1736,
-        "signal_bar_trades": 32,
-        "symbol": "UPST"
-      }
+      "phase": "expired",
+      "reason": "insufficient_whole_share_target"
     },
     "XPEV": {
       "phase": "watching"
