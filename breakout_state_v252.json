@@ -13,15 +13,15 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-08",
-    "scans": 51,
+    "scans": 52,
     "totals": {
-      "bez_potvrdeneho_breakoutu": 41,
+      "bez_potvrdeneho_breakoutu": 44,
       "blocked_positions": 15,
       "exceptions": 5,
       "malo_5min_sviecok": 173,
-      "nizky_relativny_objem": 274,
+      "nizky_relativny_objem": 281,
       "submitted": 2,
-      "symbols_checked": 495,
+      "symbols_checked": 505,
       "technical_signals": 7
     }
   },
@@ -29,26 +29,26 @@
   "daily_start_notice": "2026-12-08",
   "last_scan_diagnostics": {
     "counts": {
-      "bez_potvrdeneho_breakoutu": 1,
-      "blocked_positions": 1,
+      "bez_potvrdeneho_breakoutu": 3,
+      "blocked_positions": 0,
       "exceptions": 0,
-      "nizky_relativny_objem": 8,
-      "scan_seconds": 72.3,
+      "nizky_relativny_objem": 7,
+      "scan_seconds": 80.9,
       "submitted": 0,
-      "symbols_checked": 9,
+      "symbols_checked": 10,
       "technical_signals": 0,
-      "time_ny": "2026-12-08T14:28:41-05:00"
+      "time_ny": "2026-12-08T14:34:34-05:00"
     },
     "date": "2026-12-08",
     "symbols": {
       "AAPL": "nizky_relativny_objem",
       "AMD": "nizky_relativny_objem",
-      "AMZN": "nizky_relativny_objem",
+      "AMZN": "bez_potvrdeneho_breakoutu",
       "GOOGL": "nizky_relativny_objem",
       "INTC": "nizky_relativny_objem",
       "META": "nizky_relativny_objem",
       "MRVL": "nizky_relativny_objem",
-      "MSFT": "position_or_order_blocked",
+      "MSFT": "bez_potvrdeneho_breakoutu",
       "NVDA": "nizky_relativny_objem",
       "TSLA": "bez_potvrdeneho_breakoutu"
     }
@@ -1409,10 +1409,10 @@
       "planned_risk": 3.476,
       "qty": 2,
       "reference_entry": 476.26,
-      "result_logged": false,
+      "result_logged": true,
       "side": "BUY",
       "signal_candle": "2026-12-08T14:15:00-05:00",
-      "status": "open",
+      "status": "closed",
       "stop": 475.22,
       "submitted": "2026-12-08T19:22:48+00:00",
       "symbol": "MSFT",
