@@ -22,13 +22,13 @@ def tick(paper, path="experiments/forecasts.json"):
         age=(now-datetime.fromisoformat(r["timestamp"].replace("Z","+00:00"))).total_seconds()
         if not 0 <= age <= 900:
             continue
-        if positions:
+        if positions or paper.db.execute("SELECT 1 FROM trades WHERE strategy=? AND symbol=?",("prediction",symbol)).fetchone():
             continue
         signal=prediction(r["probability"],r["yes_ask"],r["no_ask"])
         if signal:
             side=signal["side"]
             paper.enter("prediction",symbol,side,signal["qty"],r[side+"_ask"],FEE,0,1)
-    print(json.dumps({"positions":paper.positions("prediction"),"summary":paper.summary()}),flush=True)
+    print(json.dumps({"forecast_records":len(records),"status":"prediction scan complete"}),flush=True)
 
 if __name__=="__main__":
     paper=Paper()
