@@ -1,48 +1,59 @@
 {
   "daily": {
-    "attempts": 8,
-    "closed": 7,
-    "pnl_usd": -5.56
+    "attempts": 2,
+    "closed": 0,
+    "pnl_usd": 0.0
   },
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "seen": [
-    "AG:2026-12-07T17:05:00+00:00:buy",
-    "AG:2026-12-07T17:55:00+00:00:sell",
-    "CDE:2026-12-07T17:05:00+00:00:buy",
-    "HPQ:2026-12-07T17:50:00+00:00:buy",
-    "KEY:2026-12-07T19:00:00+00:00:sell",
-    "KEY:2026-12-07T20:10:00+00:00:buy",
-    "KGC:2026-12-07T15:45:00+00:00:sell",
-    "LYFT:2026-12-07T19:15:00+00:00:sell",
-    "LYFT:2026-12-07T19:20:00+00:00:sell",
-    "NCLH:2026-12-07T16:20:00+00:00:sell",
-    "UPST:2026-12-07T17:05:00+00:00:buy",
-    "XPEV:2026-12-07T20:15:00+00:00:buy"
+    "HBAN:2026-12-08T15:40:00+00:00:sell",
+    "HBAN:2026-12-08T15:55:00+00:00:sell",
+    "UPST:2026-12-08T15:40:00+00:00:sell",
+    "UPST:2026-12-08T15:55:00+00:00:sell"
   ],
   "symbols": {
     "AG": {
       "phase": "watching"
     },
     "CDE": {
-      "phase": "closed"
-    },
-    "HBAN": {
       "phase": "watching"
     },
+    "HBAN": {
+      "entry": 13.838075,
+      "entry_bar": "2026-12-08T15:45:00+00:00",
+      "last_bar": "2026-12-08T15:55:00+00:00",
+      "phase": "open",
+      "qty": 10,
+      "signal": {
+        "bar_key": "2026-12-08T15:40:00+00:00",
+        "breakout_level": 13.915,
+        "breakout_percent": 0.46712181099532524,
+        "entry_close": 13.85,
+        "prior_avg_bar_notional_usd": 340390.12,
+        "quote_spread": 0.009999999999999787,
+        "quote_spread_pct": 0.0721761097076852,
+        "rel_volume": 2.033375806650499,
+        "side": "sell",
+        "signal_bar_notional_usd": 685159.5,
+        "signal_bar_shares": 49470,
+        "signal_bar_trades": 134,
+        "symbol": "HBAN"
+      }
+    },
     "HPQ": {
-      "phase": "closed"
+      "phase": "watching"
     },
     "KEY": {
-      "phase": "closed"
+      "phase": "watching"
     },
     "KGC": {
-      "phase": "closed"
+      "phase": "watching"
     },
     "LYFT": {
-      "phase": "closed"
+      "phase": "watching"
     },
     "NCLH": {
-      "phase": "closed"
+      "phase": "watching"
     },
     "PFE": {
       "phase": "watching"
@@ -51,11 +62,11 @@
       "phase": "watching"
     },
     "UPST": {
-      "phase": "closed"
-    },
-    "XPEV": {
       "phase": "expired",
       "reason": "insufficient_whole_share_target"
+    },
+    "XPEV": {
+      "phase": "watching"
     }
   }
 }
