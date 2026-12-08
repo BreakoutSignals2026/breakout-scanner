@@ -1290,3 +1290,4 @@
 {"timestamp": "2026-12-08T20:13:40+00:00", "action": "exit_accepted", "symbol": "RIVN", "order_id": "40f8f0a2-fe5e-4b1c-8c00-6409e8f70ab0", "qty": 19}
 {"timestamp": "2026-12-08T20:18:14+00:00", "action": "entry_submitted", "symbol": "CELH", "order_id": "529b5fb7-b2be-4396-bfe3-4489bd4ebc5a", "requested_qty": 6, "reference": 34.65, "side": "buy", "estimated_risk": 2.61, "spread_percent": 0.058, "rel_volume": 1.5450599510077787, "breakout_percent": 0.3471217818918063, "bar_notional_usd": 207862.48, "quote_age_seconds": 0.401559, "chase_percent": 0.11530700490054527, "signal_age_seconds": 195}
 {"timestamp": "2026-12-08T20:18:19+00:00", "action": "exit_accepted", "symbol": "CELH", "order_id": "5c6d1565-550c-4223-9cb6-73c94a692abd", "qty": 4}
+{"timestamp": "2026-12-08T20:22:53+00:00", "action": "closed", "symbol": "CHWY", "entry": 20.8, "exit": 20.59, "qty": 11.0, "side": "buy", "pnl": -2.31, "pnl_pct": -1.01, "reason": "trailing stop", "holding_seconds": 1901}
