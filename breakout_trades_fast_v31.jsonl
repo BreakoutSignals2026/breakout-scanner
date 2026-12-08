@@ -1249,3 +1249,4 @@
 {"timestamp": "2026-12-08T16:01:36+00:00", "action": "exit_accepted", "symbol": "AAL", "order_id": "49b404b3-4977-4e8c-8073-051675de2710", "qty": 8}
 {"timestamp": "2026-12-08T16:06:15+00:00", "action": "entry_submitted", "symbol": "PATH", "order_id": "81783fe8-07e5-4bab-838f-e58732b12028", "requested_qty": 22, "reference": 10.28, "side": "sell", "estimated_risk": 2.93, "spread_percent": 0.097, "rel_volume": 2.7917087040264144, "breakout_percent": 0.43499275012083055, "bar_notional_usd": 261259.5, "quote_age_seconds": 0.592758, "chase_percent": 0.1941747572815665, "signal_age_seconds": 75}
 {"timestamp": "2026-12-08T16:06:21+00:00", "action": "exit_accepted", "symbol": "PATH", "order_id": "1d9dd77a-395d-4f49-a120-1d21d9964f29", "qty": 19}
+{"timestamp": "2026-12-08T16:20:02+00:00", "action": "closed", "symbol": "AAL", "entry": 11.25, "exit": 11.38, "qty": 8.0, "side": "sell", "pnl": -1.04, "pnl_pct": -1.156, "reason": "trailing stop", "holding_seconds": 1091}
