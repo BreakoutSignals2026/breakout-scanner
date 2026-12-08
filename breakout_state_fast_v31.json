@@ -424,11 +424,12 @@
       "exit_cid": "FAST31X_PTON_12081900000000",
       "exit_order_id": "242d5a84-3b4b-4411-b327-0fbbe70a9fd1",
       "filled_qty": 38,
+      "realized_pnl": -2.04,
       "reference_price": 5.59,
       "requested_qty": 38,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "closed",
       "submitted_at": "2026-12-08T19:05:17+00:00",
       "symbol": "PTON"
     },
