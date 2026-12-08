@@ -169,11 +169,12 @@
       "exit_cid": "FAST31X_CHWY_12081945000000",
       "exit_order_id": "c3578abc-1eaf-478e-ac06-c80d7d27772d",
       "filled_qty": 11,
+      "realized_pnl": -2.31,
       "reference_price": 20.8,
       "requested_qty": 11,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "closed",
       "submitted_at": "2026-12-08T19:50:50+00:00",
       "symbol": "CHWY"
     },
