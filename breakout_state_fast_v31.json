@@ -31,7 +31,8 @@
     "2026-12-02": "2026-12-02T20:45:30+00:00",
     "2026-12-03": "2026-12-03T20:45:01+00:00",
     "2026-12-04": "2026-12-04T20:45:01+00:00",
-    "2026-12-07": "2026-12-07T20:45:00+00:00"
+    "2026-12-07": "2026-12-07T20:45:00+00:00",
+    "2026-12-08": "2026-12-08T20:45:31+00:00"
   },
   "guard_notice": {
     "2026-10-26": "2026-10-26:dosiahnuté 2 súčasné pozície",
@@ -72,6 +73,7 @@
   "trades": {
     "AA": {
       "bar_key": "2026-12-08T18:10:00+00:00",
+      "close_cid": "FAST31C_AA_12081810000000",
       "entry_cid": "FAST31E_AA_12081810000000",
       "entry_fill_price": 35.52,
       "entry_filled_at": "2026-12-08T18:15:21.253890045Z",
@@ -83,7 +85,7 @@
       "requested_qty": 6,
       "side": "buy",
       "spread_at_entry": 0.02,
-      "status": "protected",
+      "status": "eod_canceling_stop",
       "submitted_at": "2026-12-08T18:15:19+00:00",
       "symbol": "AA"
     },
@@ -145,6 +147,7 @@
     },
     "CELH": {
       "bar_key": "2026-12-08T20:10:00+00:00",
+      "close_cid": "FAST31C_CELH_12082010000000",
       "entry_cid": "FAST31E_CELH_12082010000000",
       "entry_fill_price": 34.62,
       "entry_filled_at": "2026-12-08T20:18:16.289996685Z",
@@ -156,7 +159,7 @@
       "requested_qty": 6,
       "side": "buy",
       "spread_at_entry": 0.02,
-      "status": "protected",
+      "status": "eod_canceling_stop",
       "submitted_at": "2026-12-08T20:18:14+00:00",
       "symbol": "CELH"
     },
@@ -362,6 +365,7 @@
     },
     "NOK": {
       "bar_key": "2026-12-08T16:25:00+00:00",
+      "close_cid": "FAST31C_NOK_12081625000000",
       "entry_cid": "FAST31E_NOK_12081625000000",
       "entry_fill_price": 7.8,
       "entry_filled_at": "2026-12-08T16:34:00.050293604Z",
@@ -373,7 +377,7 @@
       "requested_qty": 28,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "eod_canceling_stop",
       "submitted_at": "2026-12-08T16:33:58+00:00",
       "symbol": "NOK"
     },
@@ -489,6 +493,7 @@
     },
     "RIVN": {
       "bar_key": "2026-12-08T20:05:00+00:00",
+      "close_cid": "FAST31C_RIVN_12082005000000",
       "entry_cid": "FAST31E_RIVN_12082005000000",
       "entry_fill_price": 11.89,
       "entry_filled_at": "2026-12-08T20:13:39.061875761Z",
@@ -500,7 +505,7 @@
       "requested_qty": 19,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "eod_canceling_stop",
       "submitted_at": "2026-12-08T20:13:36+00:00",
       "symbol": "RIVN"
     },

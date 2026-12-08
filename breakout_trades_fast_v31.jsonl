@@ -1292,3 +1292,7 @@
 {"timestamp": "2026-12-08T20:18:19+00:00", "action": "exit_accepted", "symbol": "CELH", "order_id": "5c6d1565-550c-4223-9cb6-73c94a692abd", "qty": 4}
 {"timestamp": "2026-12-08T20:22:53+00:00", "action": "closed", "symbol": "CHWY", "entry": 20.8, "exit": 20.59, "qty": 11.0, "side": "buy", "pnl": -2.31, "pnl_pct": -1.01, "reason": "trailing stop", "holding_seconds": 1901}
 {"timestamp": "2026-12-08T20:31:58+00:00", "action": "closed", "symbol": "PTON", "entry": 5.583684, "exit": 5.53, "qty": 38.0, "side": "buy", "pnl": -2.04, "pnl_pct": -0.961, "reason": "trailing stop", "holding_seconds": 4960}
+{"timestamp": "2026-12-08T20:45:31+00:00", "action": "eod_stop_cancel_requested", "symbol": "AA", "id": "fbece5d5-9e56-4645-b15c-ef30c0825b8e"}
+{"timestamp": "2026-12-08T20:45:32+00:00", "action": "eod_stop_cancel_requested", "symbol": "CELH", "id": "5c6d1565-550c-4223-9cb6-73c94a692abd"}
+{"timestamp": "2026-12-08T20:45:32+00:00", "action": "eod_stop_cancel_requested", "symbol": "NOK", "id": "9e77f2a1-2756-4cc3-b748-ee69be74c1b3"}
+{"timestamp": "2026-12-08T20:45:32+00:00", "action": "eod_stop_cancel_requested", "symbol": "RIVN", "id": "40f8f0a2-fe5e-4b1c-8c00-6409e8f70ab0"}
