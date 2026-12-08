@@ -1,6 +1,6 @@
 {
   "daily": {
-    "attempts": 2,
+    "attempts": 3,
     "closed": 0,
     "pnl_usd": 0.0
   },
@@ -8,6 +8,7 @@
   "seen": [
     "HBAN:2026-12-08T15:40:00+00:00:sell",
     "HBAN:2026-12-08T15:55:00+00:00:sell",
+    "LYFT:2026-12-08T16:30:00+00:00:sell",
     "UPST:2026-12-08T15:40:00+00:00:sell",
     "UPST:2026-12-08T15:55:00+00:00:sell"
   ],
@@ -21,7 +22,7 @@
     "HBAN": {
       "entry": 13.838075,
       "entry_bar": "2026-12-08T15:45:00+00:00",
-      "last_bar": "2026-12-08T16:25:00+00:00",
+      "last_bar": "2026-12-08T16:30:00+00:00",
       "phase": "open",
       "qty": 10,
       "signal": {
@@ -50,7 +51,22 @@
       "phase": "watching"
     },
     "LYFT": {
-      "phase": "watching"
+      "phase": "pending",
+      "signal": {
+        "bar_key": "2026-12-08T16:30:00+00:00",
+        "breakout_level": 15.42,
+        "breakout_percent": 0.9727626459143992,
+        "entry_close": 15.27,
+        "prior_avg_bar_notional_usd": 202870.28,
+        "quote_spread": 0.009999999999999787,
+        "quote_spread_pct": 0.06542361792606992,
+        "rel_volume": 1.5320452674109108,
+        "side": "sell",
+        "signal_bar_notional_usd": 305430.54,
+        "signal_bar_shares": 20002,
+        "signal_bar_trades": 171,
+        "symbol": "LYFT"
+      }
     },
     "NCLH": {
       "phase": "watching"
