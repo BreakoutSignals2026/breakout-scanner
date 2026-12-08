@@ -1266,3 +1266,4 @@
 {"timestamp": "2026-12-08T17:29:33+00:00", "action": "exit_accepted", "symbol": "SNAP", "order_id": "65017fc9-cf62-435c-a3ad-12f38678d885", "qty": 40}
 {"timestamp": "2026-12-08T17:38:39+00:00", "action": "entry_submitted", "symbol": "IREN", "order_id": "87d880d7-4fd5-4ee8-9d58-5e999e465184", "requested_qty": 17, "reference": 13.15, "side": "buy", "estimated_risk": 2.85, "spread_percent": 0.076, "rel_volume": 2.0459870976128958, "breakout_percent": 0.726855394032126, "bar_notional_usd": 414394.7, "quote_age_seconds": 0.056869, "chase_percent": 0.11393847322444961, "signal_age_seconds": 220}
 {"timestamp": "2026-12-08T17:38:45+00:00", "action": "exit_accepted", "symbol": "IREN", "order_id": "56529bb7-c299-4bd0-bd05-e479438ddebf", "qty": 10}
+{"timestamp": "2026-12-08T17:56:53+00:00", "action": "closed", "symbol": "GME", "entry": 25.69, "exit": 26.0, "qty": 3.0, "side": "sell", "pnl": -0.93, "pnl_pct": -1.207, "reason": "trailing stop", "holding_seconds": 4566}
