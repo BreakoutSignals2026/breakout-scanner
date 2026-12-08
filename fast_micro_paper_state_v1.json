@@ -956,7 +956,7 @@
       "result_logged": false,
       "side": "SELL",
       "signal_candle": "2026-12-08T16:30:00+00:00",
-      "status": "pending",
+      "status": "open",
       "stop": 15.36,
       "submitted": "2026-12-08T16:35:47+00:00",
       "symbol": "LYFT",
