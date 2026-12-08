@@ -1,14 +1,15 @@
 {
   "daily": {
-    "attempts": 4,
-    "closed": 2,
-    "pnl_usd": 0.79
+    "attempts": 5,
+    "closed": 3,
+    "pnl_usd": -0.09
   },
   "date": "2026-12-08",
   "seen": [
     "HBAN:2026-12-08T15:40:00+00:00:sell",
     "HBAN:2026-12-08T15:55:00+00:00:sell",
     "HPQ:2026-12-08T17:55:00+00:00:buy",
+    "HPQ:2026-12-08T20:00:00+00:00:sell",
     "LYFT:2026-12-08T16:30:00+00:00:sell",
     "LYFT:2026-12-08T17:05:00+00:00:sell",
     "T:2026-12-08T17:45:00+00:00:buy",
@@ -27,7 +28,7 @@
       "phase": "closed"
     },
     "HPQ": {
-      "phase": "watching"
+      "phase": "closed"
     },
     "KEY": {
       "phase": "watching"
@@ -47,7 +48,7 @@
     "T": {
       "entry": 22.721352499999995,
       "entry_bar": "2026-12-08T17:50:00+00:00",
-      "last_bar": "2026-12-08T19:45:00+00:00",
+      "last_bar": "2026-12-08T20:05:00+00:00",
       "phase": "open",
       "qty": 6,
       "signal": {
