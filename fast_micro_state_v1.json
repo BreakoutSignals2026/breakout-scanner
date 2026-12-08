@@ -1,6 +1,6 @@
 {
   "daily": {
-    "attempts": 3,
+    "attempts": 4,
     "closed": 1,
     "pnl_usd": 1.6
   },
@@ -10,6 +10,7 @@
     "HBAN:2026-12-08T15:55:00+00:00:sell",
     "LYFT:2026-12-08T16:30:00+00:00:sell",
     "LYFT:2026-12-08T17:05:00+00:00:sell",
+    "T:2026-12-08T17:45:00+00:00:buy",
     "UPST:2026-12-08T15:40:00+00:00:sell",
     "UPST:2026-12-08T15:55:00+00:00:sell"
   ],
@@ -23,7 +24,7 @@
     "HBAN": {
       "entry": 13.838075,
       "entry_bar": "2026-12-08T15:45:00+00:00",
-      "last_bar": "2026-12-08T17:40:00+00:00",
+      "last_bar": "2026-12-08T17:45:00+00:00",
       "phase": "open",
       "qty": 10,
       "signal": {
@@ -61,7 +62,22 @@
       "phase": "watching"
     },
     "T": {
-      "phase": "watching"
+      "phase": "pending",
+      "signal": {
+        "bar_key": "2026-12-08T17:45:00+00:00",
+        "breakout_level": 22.665,
+        "breakout_percent": 0.15442311934701144,
+        "entry_close": 22.7,
+        "prior_avg_bar_notional_usd": 631704.22,
+        "quote_spread": 0.010000000000001563,
+        "quote_spread_pct": 0.04404316229905996,
+        "rel_volume": 2.0678532328935386,
+        "side": "buy",
+        "signal_bar_notional_usd": 1318438.7,
+        "signal_bar_shares": 58081,
+        "signal_bar_trades": 129,
+        "symbol": "T"
+      }
     },
     "UPST": {
       "phase": "expired",
