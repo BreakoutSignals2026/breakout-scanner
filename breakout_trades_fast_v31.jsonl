@@ -1296,3 +1296,7 @@
 {"timestamp": "2026-12-08T20:45:32+00:00", "action": "eod_stop_cancel_requested", "symbol": "CELH", "id": "5c6d1565-550c-4223-9cb6-73c94a692abd"}
 {"timestamp": "2026-12-08T20:45:32+00:00", "action": "eod_stop_cancel_requested", "symbol": "NOK", "id": "9e77f2a1-2756-4cc3-b748-ee69be74c1b3"}
 {"timestamp": "2026-12-08T20:45:32+00:00", "action": "eod_stop_cancel_requested", "symbol": "RIVN", "id": "40f8f0a2-fe5e-4b1c-8c00-6409e8f70ab0"}
+{"timestamp": "2026-12-08T20:46:05+00:00", "action": "eod_close_submitted", "symbol": "AA", "qty": 6, "order_id": "c057e20e-c0c2-40e7-bad4-2bbdc8c19c88"}
+{"timestamp": "2026-12-08T20:46:06+00:00", "action": "eod_close_submitted", "symbol": "CELH", "qty": 4, "order_id": "53558c68-f5b7-4688-9eee-699292a5b7b7"}
+{"timestamp": "2026-12-08T20:46:06+00:00", "action": "eod_close_submitted", "symbol": "NOK", "qty": 28, "order_id": "1ab47c08-55f2-4323-ab6c-c1d494a944d8"}
+{"timestamp": "2026-12-08T20:46:07+00:00", "action": "eod_close_submitted", "symbol": "RIVN", "qty": 19, "order_id": "e004fdf7-c919-4dfe-8030-eaf491c0dde3"}
