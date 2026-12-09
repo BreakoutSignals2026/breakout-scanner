@@ -2,7 +2,7 @@
   "cooldown": {
     "AAPL": "2026-12-09T11:55:00-05:00",
     "AMD": "2026-12-07T14:50:00-05:00",
-    "AMZN": "2026-12-04T14:05:00-05:00",
+    "AMZN": "2026-12-09T14:00:00-05:00",
     "GOOGL": "2026-12-04T15:00:00-05:00",
     "INTC": "2026-12-09T13:50:00-05:00",
     "META": "2026-12-02T12:40:00-05:00",
@@ -13,44 +13,44 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-09",
-    "scans": 46,
+    "scans": 47,
     "totals": {
-      "bez_potvrdeneho_breakoutu": 47,
+      "bez_potvrdeneho_breakoutu": 54,
       "blocked_positions": 16,
       "exceptions": 1,
       "malo_5min_sviecok": 171,
-      "nizky_relativny_objem": 222,
-      "submitted": 3,
-      "symbols_checked": 444,
-      "technical_signals": 4
+      "nizky_relativny_objem": 224,
+      "submitted": 4,
+      "symbols_checked": 454,
+      "technical_signals": 5
     }
   },
   "daily_diagnostics_notice": "2026-12-08",
   "daily_start_notice": "2026-12-09",
   "last_scan_diagnostics": {
     "counts": {
-      "bez_potvrdeneho_breakoutu": 3,
+      "bez_potvrdeneho_breakoutu": 7,
       "blocked_positions": 0,
       "exceptions": 0,
-      "nizky_relativny_objem": 6,
-      "scan_seconds": 81.8,
+      "nizky_relativny_objem": 2,
+      "scan_seconds": 81.9,
       "submitted": 1,
       "symbols_checked": 10,
       "technical_signals": 1,
-      "time_ny": "2026-12-09T13:59:42-05:00"
+      "time_ny": "2026-12-09T14:05:37-05:00"
     },
     "date": "2026-12-09",
     "symbols": {
       "AAPL": "nizky_relativny_objem",
       "AMD": "bez_potvrdeneho_breakoutu",
-      "AMZN": "bez_potvrdeneho_breakoutu",
-      "GOOGL": "nizky_relativny_objem",
-      "INTC": "order_submitted",
-      "META": "nizky_relativny_objem",
-      "MRVL": "nizky_relativny_objem",
-      "MSFT": "nizky_relativny_objem",
+      "AMZN": "order_submitted",
+      "GOOGL": "bez_potvrdeneho_breakoutu",
+      "INTC": "nizky_relativny_objem",
+      "META": "bez_potvrdeneho_breakoutu",
+      "MRVL": "bez_potvrdeneho_breakoutu",
+      "MSFT": "bez_potvrdeneho_breakoutu",
       "NVDA": "bez_potvrdeneho_breakoutu",
-      "TSLA": "nizky_relativny_objem"
+      "TSLA": "bez_potvrdeneho_breakoutu"
     }
   },
   "trades": {
@@ -572,6 +572,21 @@
       "symbol": "AMZN",
       "tp": 256.35
     },
+    "B252_AMZN_202612091400": {
+      "client_id": "B252_AMZN_202612091400",
+      "entry_id": "71736a43-e745-4efb-9ea4-b611de4859ee",
+      "planned_risk": 4.873,
+      "qty": 4,
+      "reference_entry": 256.25,
+      "result_logged": false,
+      "side": "SELL",
+      "signal_candle": "2026-12-09T14:00:00-05:00",
+      "status": "pending",
+      "stop": 256.93,
+      "submitted": "2026-12-09T19:05:21+00:00",
+      "symbol": "AMZN",
+      "tp": 254.89
+    },
     "B252_GOOGL_202610301245": {
       "client_id": "B252_GOOGL_202610301245",
       "entry_id": "27141cdf-1638-4a8e-952c-c3440b31fe97",
@@ -1056,10 +1071,10 @@
       "planned_risk": 4.73,
       "qty": 17,
       "reference_entry": 56.46,
-      "result_logged": false,
+      "result_logged": true,
       "side": "BUY",
       "signal_candle": "2026-12-09T13:50:00-05:00",
-      "status": "pending",
+      "status": "closed",
       "stop": 56.23,
       "submitted": "2026-12-09T18:58:29+00:00",
       "symbol": "INTC",
