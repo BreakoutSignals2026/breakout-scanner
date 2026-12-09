@@ -1334,3 +1334,4 @@
 {"timestamp": "2026-12-09T19:11:24+00:00", "action": "exit_accepted", "symbol": "VALE", "order_id": "bac46c34-ecbc-4224-a240-c1350e68f948", "qty": 22}
 {"timestamp": "2026-12-09T19:16:03+00:00", "action": "entry_submitted", "symbol": "SOFI", "order_id": "fd82673b-f036-4215-bad2-6119ba4db663", "requested_qty": 18, "reference": 12.98, "side": "sell", "estimated_risk": 2.98, "spread_percent": 0.077, "rel_volume": 2.798502446674828, "breakout_percent": 0.3069838833461178, "bar_notional_usd": 932954.79, "quote_age_seconds": 0.079109, "chase_percent": 0.07698229407236172, "signal_age_seconds": 64}
 {"timestamp": "2026-12-09T19:16:09+00:00", "action": "exit_accepted", "symbol": "SOFI", "order_id": "ecb7d988-f318-4490-a6b4-f6180da7aad1", "qty": 18}
+{"timestamp": "2026-12-09T19:20:43+00:00", "action": "closed", "symbol": "CELH", "entry": 35.1, "exit": 34.74, "qty": 6.0, "side": "buy", "pnl": -2.16, "pnl_pct": -1.026, "reason": "trailing stop", "holding_seconds": 2328}
