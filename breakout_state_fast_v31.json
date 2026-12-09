@@ -277,6 +277,7 @@
     "GME": {
       "bar_key": "2026-12-09T19:45:00+00:00",
       "close_cid": "FAST31C_GME_12091945000000",
+      "close_order_id": "93cca463-18e1-4eb2-9f03-beb6744c5b0b",
       "entry_cid": "FAST31E_GME_12091945000000",
       "entry_fill_price": 25.2,
       "entry_filled_at": "2026-12-09T19:53:09.971816595Z",
@@ -288,7 +289,7 @@
       "requested_qty": 8,
       "side": "sell",
       "spread_at_entry": 0.04,
-      "status": "eod_canceling_stop",
+      "status": "eod_closing",
       "submitted_at": "2026-12-09T19:53:08+00:00",
       "symbol": "GME"
     },
