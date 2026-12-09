@@ -1,41 +1,24 @@
 {
   "daily": {
-    "attempts": 2,
-    "closed": 1,
-    "pnl_usd": 1.64
+    "attempts": 3,
+    "closed": 2,
+    "pnl_usd": 3.36
   },
   "date": "2026-12-09",
   "seen": [
     "AG:2026-12-09T15:45:00+00:00:sell",
+    "AG:2026-12-09T16:20:00+00:00:sell",
     "CDE:2026-12-09T15:55:00+00:00:sell",
     "CDE:2026-12-09T16:10:00+00:00:sell",
-    "HPQ:2026-12-09T16:05:00+00:00:sell"
+    "HPQ:2026-12-09T16:05:00+00:00:sell",
+    "XPEV:2026-12-09T16:25:00+00:00:sell"
   ],
   "symbols": {
     "AG": {
       "phase": "closed"
     },
     "CDE": {
-      "entry": 13.46826,
-      "entry_bar": "2026-12-09T16:00:00+00:00",
-      "last_bar": "2026-12-09T16:15:00+00:00",
-      "phase": "open",
-      "qty": 11,
-      "signal": {
-        "bar_key": "2026-12-09T15:55:00+00:00",
-        "breakout_level": 13.485,
-        "breakout_percent": 0.18539117538004138,
-        "entry_close": 13.46,
-        "prior_avg_bar_notional_usd": 212813.6,
-        "quote_spread": 0.009999999999999787,
-        "quote_spread_pct": 0.07426661715558698,
-        "rel_volume": 1.8038426524843083,
-        "side": "sell",
-        "signal_bar_notional_usd": 380056.56,
-        "signal_bar_shares": 28236,
-        "signal_bar_trades": 79,
-        "symbol": "CDE"
-      }
+      "phase": "closed"
     },
     "HBAN": {
       "phase": "watching"
@@ -65,7 +48,22 @@
       "phase": "watching"
     },
     "XPEV": {
-      "phase": "watching"
+      "phase": "pending",
+      "signal": {
+        "bar_key": "2026-12-09T16:25:00+00:00",
+        "breakout_level": 7.985,
+        "breakout_percent": 0.3130870381966231,
+        "entry_close": 7.96,
+        "prior_avg_bar_notional_usd": 28819.83,
+        "quote_spread": 0.009999999999999787,
+        "quote_spread_pct": 0.1257071024512858,
+        "rel_volume": 8.791785193922154,
+        "side": "sell",
+        "signal_bar_notional_usd": 252164.84,
+        "signal_bar_shares": 31679,
+        "signal_bar_trades": 55,
+        "symbol": "XPEV"
+      }
     }
   }
 }
