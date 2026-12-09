@@ -7,50 +7,50 @@
     "INTC": "2026-12-09T13:50:00-05:00",
     "META": "2026-12-02T12:40:00-05:00",
     "MRVL": "2026-12-02T12:35:00-05:00",
-    "MSFT": "2026-12-09T11:55:00-05:00",
+    "MSFT": "2026-12-09T14:10:00-05:00",
     "NVDA": "2026-12-07T12:30:00-05:00",
     "TSLA": "2026-12-01T11:25:00-05:00"
   },
   "daily_diagnostics": {
     "date": "2026-12-09",
-    "scans": 48,
+    "scans": 49,
     "totals": {
-      "bez_potvrdeneho_breakoutu": 58,
-      "blocked_positions": 17,
-      "exceptions": 4,
+      "bez_potvrdeneho_breakoutu": 60,
+      "blocked_positions": 19,
+      "exceptions": 5,
       "malo_5min_sviecok": 171,
-      "nizky_relativny_objem": 225,
-      "submitted": 5,
-      "symbols_checked": 463,
-      "technical_signals": 9
+      "nizky_relativny_objem": 229,
+      "submitted": 6,
+      "symbols_checked": 471,
+      "technical_signals": 11
     }
   },
   "daily_diagnostics_notice": "2026-12-08",
   "daily_start_notice": "2026-12-09",
   "last_scan_diagnostics": {
     "counts": {
-      "bez_potvrdeneho_breakoutu": 4,
-      "blocked_positions": 1,
-      "exceptions": 3,
-      "nizky_relativny_objem": 1,
-      "scan_seconds": 73.5,
+      "bez_potvrdeneho_breakoutu": 2,
+      "blocked_positions": 2,
+      "exceptions": 1,
+      "nizky_relativny_objem": 4,
+      "scan_seconds": 65.5,
       "submitted": 1,
-      "symbols_checked": 9,
-      "technical_signals": 4,
-      "time_ny": "2026-12-09T14:11:25-05:00"
+      "symbols_checked": 8,
+      "technical_signals": 2,
+      "time_ny": "2026-12-09T14:17:10-05:00"
     },
     "date": "2026-12-09",
     "symbols": {
-      "AAPL": "order_submitted",
-      "AMD": "bez_potvrdeneho_breakoutu",
+      "AAPL": "position_or_order_blocked",
+      "AMD": "nizky_relativny_objem",
       "AMZN": "position_or_order_blocked",
       "GOOGL": "nizky_relativny_objem",
-      "INTC": "bez_potvrdeneho_breakoutu",
-      "META": "META: IEX spread 4.626% nad 0.3%",
+      "INTC": "nizky_relativny_objem",
+      "META": "META: IEX spread 3.328% nad 0.3%",
       "MRVL": "bez_potvrdeneho_breakoutu",
-      "MSFT": "MSFT: IEX spread 0.349% nad 0.3%",
-      "NVDA": "bez_potvrdeneho_breakoutu",
-      "TSLA": "TSLA: IEX spread 1.357% nad 0.3%"
+      "MSFT": "order_submitted",
+      "NVDA": "nizky_relativny_objem",
+      "TSLA": "bez_potvrdeneho_breakoutu"
     }
   },
   "trades": {
@@ -230,7 +230,7 @@
       "result_logged": false,
       "side": "SELL",
       "signal_candle": "2026-12-09T14:05:00-05:00",
-      "status": "pending",
+      "status": "open",
       "stop": 349.78,
       "submitted": "2026-12-09T19:10:52+00:00",
       "symbol": "AAPL",
@@ -1492,6 +1492,21 @@
       "submitted": "2026-12-09T17:03:35+00:00",
       "symbol": "MSFT",
       "tp": 455.28
+    },
+    "B252_MSFT_202612091410": {
+      "client_id": "B252_MSFT_202612091410",
+      "entry_id": "e49d8791-d37c-4b3c-a1a8-43e87cfe8afb",
+      "planned_risk": 4.655,
+      "qty": 2,
+      "reference_entry": 454.54,
+      "result_logged": false,
+      "side": "SELL",
+      "signal_candle": "2026-12-09T14:10:00-05:00",
+      "status": "pending",
+      "stop": 455.85,
+      "submitted": "2026-12-09T19:17:02+00:00",
+      "symbol": "MSFT",
+      "tp": 451.92
     },
     "B252_NVDA_202610221455": {
       "client_id": "B252_NVDA_202610221455",
