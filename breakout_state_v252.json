@@ -13,15 +13,15 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-09",
-    "scans": 44,
+    "scans": 45,
     "totals": {
-      "bez_potvrdeneho_breakoutu": 41,
+      "bez_potvrdeneho_breakoutu": 44,
       "blocked_positions": 16,
       "exceptions": 1,
       "malo_5min_sviecok": 171,
-      "nizky_relativny_objem": 209,
+      "nizky_relativny_objem": 216,
       "submitted": 2,
-      "symbols_checked": 424,
+      "symbols_checked": 434,
       "technical_signals": 3
     }
   },
@@ -29,22 +29,22 @@
   "daily_start_notice": "2026-12-09",
   "last_scan_diagnostics": {
     "counts": {
-      "bez_potvrdeneho_breakoutu": 2,
+      "bez_potvrdeneho_breakoutu": 3,
       "blocked_positions": 0,
       "exceptions": 0,
-      "nizky_relativny_objem": 8,
-      "scan_seconds": 80.9,
+      "nizky_relativny_objem": 7,
+      "scan_seconds": 80.8,
       "submitted": 0,
       "symbols_checked": 10,
       "technical_signals": 0,
-      "time_ny": "2026-12-09T13:47:51-05:00"
+      "time_ny": "2026-12-09T13:53:47-05:00"
     },
     "date": "2026-12-09",
     "symbols": {
-      "AAPL": "bez_potvrdeneho_breakoutu",
-      "AMD": "nizky_relativny_objem",
+      "AAPL": "nizky_relativny_objem",
+      "AMD": "bez_potvrdeneho_breakoutu",
       "AMZN": "nizky_relativny_objem",
-      "GOOGL": "nizky_relativny_objem",
+      "GOOGL": "bez_potvrdeneho_breakoutu",
       "INTC": "nizky_relativny_objem",
       "META": "nizky_relativny_objem",
       "MRVL": "bez_potvrdeneho_breakoutu",
