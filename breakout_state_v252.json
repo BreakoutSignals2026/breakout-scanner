@@ -25,7 +25,7 @@
       "technical_signals": 15
     }
   },
-  "daily_diagnostics_notice": "2026-12-08",
+  "daily_diagnostics_notice": "2026-12-09",
   "daily_start_notice": "2026-12-09",
   "last_scan_diagnostics": {
     "counts": {
@@ -1096,10 +1096,10 @@
       "planned_risk": 4.78,
       "qty": 8,
       "reference_entry": 54.95,
-      "result_logged": false,
+      "result_logged": true,
       "side": "SELL",
       "signal_candle": "2026-12-09T15:20:00-05:00",
-      "status": "open",
+      "status": "closed",
       "stop": 55.5,
       "submitted": "2026-12-09T20:29:29+00:00",
       "symbol": "INTC",
