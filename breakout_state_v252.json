@@ -13,36 +13,37 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-09",
-    "scans": 58,
+    "scans": 59,
     "totals": {
-      "bez_potvrdeneho_breakoutu": 83,
+      "bez_potvrdeneho_breakoutu": 84,
       "blocked_positions": 23,
-      "exceptions": 5,
+      "exceptions": 6,
       "malo_5min_sviecok": 171,
-      "nizky_relativny_objem": 292,
+      "nizky_relativny_objem": 300,
       "submitted": 6,
-      "symbols_checked": 557,
-      "technical_signals": 11
+      "symbols_checked": 567,
+      "technical_signals": 12
     }
   },
   "daily_diagnostics_notice": "2026-12-08",
   "daily_start_notice": "2026-12-09",
   "last_scan_diagnostics": {
     "counts": {
+      "bez_potvrdeneho_breakoutu": 1,
       "blocked_positions": 0,
-      "exceptions": 0,
-      "nizky_relativny_objem": 10,
-      "scan_seconds": 80.8,
+      "exceptions": 1,
+      "nizky_relativny_objem": 8,
+      "scan_seconds": 80.9,
       "submitted": 0,
       "symbols_checked": 10,
-      "technical_signals": 0,
-      "time_ny": "2026-12-09T15:18:52-05:00"
+      "technical_signals": 1,
+      "time_ny": "2026-12-09T15:24:46-05:00"
     },
     "date": "2026-12-09",
     "symbols": {
       "AAPL": "nizky_relativny_objem",
-      "AMD": "nizky_relativny_objem",
-      "AMZN": "nizky_relativny_objem",
+      "AMD": "AMD: IEX spread 2.859% nad 0.3%",
+      "AMZN": "bez_potvrdeneho_breakoutu",
       "GOOGL": "nizky_relativny_objem",
       "INTC": "nizky_relativny_objem",
       "META": "nizky_relativny_objem",
