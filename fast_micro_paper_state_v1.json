@@ -338,6 +338,21 @@
       "symbol": "CDE",
       "tp": 13.55
     },
+    "MICRO1_CDE_202612091055": {
+      "client_id": "MICRO1_CDE_202612091055",
+      "entry_id": "49595fbb-b045-4faf-8704-ddccf199769b",
+      "planned_risk": 0.935,
+      "qty": 10,
+      "reference_entry": 13.47,
+      "result_logged": false,
+      "side": "SELL",
+      "signal_candle": "2026-12-09T15:55:00+00:00",
+      "status": "pending",
+      "stop": 13.54,
+      "submitted": "2026-12-09T16:00:46+00:00",
+      "symbol": "CDE",
+      "tp": 13.29
+    },
     "MICRO1_HBAN_202611061235": {
       "client_id": "MICRO1_HBAN_202611061235",
       "entry_id": "a443b117-5cda-4e57-bbbf-abf2f426728e",
