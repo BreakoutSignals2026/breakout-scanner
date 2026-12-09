@@ -1099,7 +1099,7 @@
       "result_logged": false,
       "side": "SELL",
       "signal_candle": "2026-12-09T15:20:00-05:00",
-      "status": "pending",
+      "status": "open",
       "stop": 55.5,
       "submitted": "2026-12-09T20:29:29+00:00",
       "symbol": "INTC",
