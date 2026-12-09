@@ -10,7 +10,11 @@
   ],
   "symbols": {
     "AG": {
-      "phase": "pending",
+      "entry": 12.8335775,
+      "entry_bar": "2026-12-09T15:50:00+00:00",
+      "last_bar": "2026-12-09T15:50:00+00:00",
+      "phase": "open",
+      "qty": 11,
       "signal": {
         "bar_key": "2026-12-09T15:45:00+00:00",
         "breakout_level": 12.85,
