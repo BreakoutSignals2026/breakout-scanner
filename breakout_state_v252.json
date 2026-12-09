@@ -1502,7 +1502,7 @@
       "result_logged": false,
       "side": "SELL",
       "signal_candle": "2026-12-09T14:10:00-05:00",
-      "status": "pending",
+      "status": "open",
       "stop": 455.85,
       "submitted": "2026-12-09T19:17:02+00:00",
       "symbol": "MSFT",
