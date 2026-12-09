@@ -173,6 +173,21 @@
       "symbol": "AG",
       "tp": 12.96
     },
+    "MICRO1_AG_202612091045": {
+      "client_id": "MICRO1_AG_202612091045",
+      "entry_id": "dfe12845-73ef-4895-aec4-614474e7bf22",
+      "planned_risk": 0.928,
+      "qty": 10,
+      "reference_entry": 12.83,
+      "result_logged": false,
+      "side": "SELL",
+      "signal_candle": "2026-12-09T15:45:00+00:00",
+      "status": "open",
+      "stop": 12.9,
+      "submitted": "2026-12-09T15:50:46+00:00",
+      "symbol": "AG",
+      "tp": 12.65
+    },
     "MICRO1_CDE_202611021405": {
       "client_id": "MICRO1_CDE_202611021405",
       "entry_id": "1be2ce1c-5a96-4f49-b0f2-737087fad179",
@@ -322,6 +337,21 @@
       "submitted": "2026-12-07T17:10:49+00:00",
       "symbol": "CDE",
       "tp": 13.55
+    },
+    "MICRO1_CDE_202612091055": {
+      "client_id": "MICRO1_CDE_202612091055",
+      "entry_id": "49595fbb-b045-4faf-8704-ddccf199769b",
+      "planned_risk": 0.935,
+      "qty": 10,
+      "reference_entry": 13.47,
+      "result_logged": false,
+      "side": "SELL",
+      "signal_candle": "2026-12-09T15:55:00+00:00",
+      "status": "open",
+      "stop": 13.54,
+      "submitted": "2026-12-09T16:00:46+00:00",
+      "symbol": "CDE",
+      "tp": 13.29
     },
     "MICRO1_HBAN_202611061235": {
       "client_id": "MICRO1_HBAN_202611061235",
