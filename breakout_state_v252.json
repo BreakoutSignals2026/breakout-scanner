@@ -1,6 +1,6 @@
 {
   "cooldown": {
-    "AAPL": "2026-12-09T11:55:00-05:00",
+    "AAPL": "2026-12-09T14:05:00-05:00",
     "AMD": "2026-12-07T14:50:00-05:00",
     "AMZN": "2026-12-09T14:00:00-05:00",
     "GOOGL": "2026-12-04T15:00:00-05:00",
@@ -13,44 +13,44 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-09",
-    "scans": 47,
+    "scans": 48,
     "totals": {
-      "bez_potvrdeneho_breakoutu": 54,
-      "blocked_positions": 16,
-      "exceptions": 1,
+      "bez_potvrdeneho_breakoutu": 58,
+      "blocked_positions": 17,
+      "exceptions": 4,
       "malo_5min_sviecok": 171,
-      "nizky_relativny_objem": 224,
-      "submitted": 4,
-      "symbols_checked": 454,
-      "technical_signals": 5
+      "nizky_relativny_objem": 225,
+      "submitted": 5,
+      "symbols_checked": 463,
+      "technical_signals": 9
     }
   },
   "daily_diagnostics_notice": "2026-12-08",
   "daily_start_notice": "2026-12-09",
   "last_scan_diagnostics": {
     "counts": {
-      "bez_potvrdeneho_breakoutu": 7,
-      "blocked_positions": 0,
-      "exceptions": 0,
-      "nizky_relativny_objem": 2,
-      "scan_seconds": 81.9,
+      "bez_potvrdeneho_breakoutu": 4,
+      "blocked_positions": 1,
+      "exceptions": 3,
+      "nizky_relativny_objem": 1,
+      "scan_seconds": 73.5,
       "submitted": 1,
-      "symbols_checked": 10,
-      "technical_signals": 1,
-      "time_ny": "2026-12-09T14:05:37-05:00"
+      "symbols_checked": 9,
+      "technical_signals": 4,
+      "time_ny": "2026-12-09T14:11:25-05:00"
     },
     "date": "2026-12-09",
     "symbols": {
-      "AAPL": "nizky_relativny_objem",
+      "AAPL": "order_submitted",
       "AMD": "bez_potvrdeneho_breakoutu",
-      "AMZN": "order_submitted",
-      "GOOGL": "bez_potvrdeneho_breakoutu",
-      "INTC": "nizky_relativny_objem",
-      "META": "bez_potvrdeneho_breakoutu",
+      "AMZN": "position_or_order_blocked",
+      "GOOGL": "nizky_relativny_objem",
+      "INTC": "bez_potvrdeneho_breakoutu",
+      "META": "META: IEX spread 4.626% nad 0.3%",
       "MRVL": "bez_potvrdeneho_breakoutu",
-      "MSFT": "bez_potvrdeneho_breakoutu",
+      "MSFT": "MSFT: IEX spread 0.349% nad 0.3%",
       "NVDA": "bez_potvrdeneho_breakoutu",
-      "TSLA": "bez_potvrdeneho_breakoutu"
+      "TSLA": "TSLA: IEX spread 1.357% nad 0.3%"
     }
   },
   "trades": {
@@ -220,6 +220,21 @@
       "submitted": "2026-12-09T17:03:02+00:00",
       "symbol": "AAPL",
       "tp": 349.57
+    },
+    "B252_AAPL_202612091405": {
+      "client_id": "B252_AAPL_202612091405",
+      "entry_id": "ee77eef3-83ab-4086-a5a0-971b5166db72",
+      "planned_risk": 4.418,
+      "qty": 4,
+      "reference_entry": 349.18,
+      "result_logged": false,
+      "side": "SELL",
+      "signal_candle": "2026-12-09T14:05:00-05:00",
+      "status": "pending",
+      "stop": 349.78,
+      "submitted": "2026-12-09T19:10:52+00:00",
+      "symbol": "AAPL",
+      "tp": 347.98
     },
     "B252_AMD_202611021405": {
       "client_id": "B252_AMD_202611021405",
@@ -581,7 +596,7 @@
       "result_logged": false,
       "side": "SELL",
       "signal_candle": "2026-12-09T14:00:00-05:00",
-      "status": "pending",
+      "status": "open",
       "stop": 256.93,
       "submitted": "2026-12-09T19:05:21+00:00",
       "symbol": "AMZN",
