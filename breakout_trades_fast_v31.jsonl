@@ -1347,3 +1347,4 @@
 {"timestamp": "2026-12-09T20:20:49+00:00", "action": "closed", "symbol": "RIOT", "entry": 17.91, "exit": 17.86, "qty": 13.0, "side": "buy", "pnl": -0.65, "pnl_pct": -0.279, "reason": "trailing stop", "holding_seconds": 944}
 {"timestamp": "2026-12-09T20:45:06+00:00", "action": "eod_stop_cancel_requested", "symbol": "GME", "id": "b620d58b-1b0d-474b-8946-a198ce8a40fd"}
 {"timestamp": "2026-12-09T20:45:42+00:00", "action": "eod_close_submitted", "symbol": "GME", "qty": 8, "order_id": "93cca463-18e1-4eb2-9f03-beb6744c5b0b"}
+{"timestamp": "2026-12-09T20:46:17+00:00", "action": "closed", "symbol": "GME", "entry": 25.2, "exit": 25.31, "qty": 8.0, "side": "sell", "pnl": -0.88, "pnl_pct": -0.437, "reason": "koniec seansy", "holding_seconds": 3155}
