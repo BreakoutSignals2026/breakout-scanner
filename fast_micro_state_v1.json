@@ -1,8 +1,8 @@
 {
   "daily": {
     "attempts": 6,
-    "closed": 4,
-    "pnl_usd": 1.74
+    "closed": 5,
+    "pnl_usd": 2.11
   },
   "date": "2026-12-10",
   "seen": [
@@ -50,26 +50,7 @@
       "phase": "closed"
     },
     "NCLH": {
-      "entry": 18.850567499999997,
-      "entry_bar": "2026-12-10T17:50:00+00:00",
-      "last_bar": "2026-12-10T20:35:00+00:00",
-      "phase": "open",
-      "qty": 8,
-      "signal": {
-        "bar_key": "2026-12-10T17:45:00+00:00",
-        "breakout_level": 18.895,
-        "breakout_percent": 0.1587721619476112,
-        "entry_close": 18.865,
-        "prior_avg_bar_notional_usd": 210610.95,
-        "quote_spread": 0.010000000000001563,
-        "quote_spread_pct": 0.053008216273530674,
-        "rel_volume": 4.892494746322425,
-        "side": "sell",
-        "signal_bar_notional_usd": 1024803.39,
-        "signal_bar_shares": 54323,
-        "signal_bar_trades": 140,
-        "symbol": "NCLH"
-      }
+      "phase": "closed"
     },
     "PFE": {
       "phase": "watching"
