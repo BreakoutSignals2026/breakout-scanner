@@ -1,8 +1,8 @@
 {
   "daily": {
-    "attempts": 4,
-    "closed": 2,
-    "pnl_usd": 0.98
+    "attempts": 5,
+    "closed": 3,
+    "pnl_usd": 0.15
   },
   "date": "2026-12-10",
   "seen": [
@@ -11,12 +11,14 @@
     "HPQ:2026-12-10T16:05:00+00:00:sell",
     "HPQ:2026-12-10T16:40:00+00:00:sell",
     "HPQ:2026-12-10T17:25:00+00:00:sell",
+    "HPQ:2026-12-10T18:45:00+00:00:sell",
     "NCLH:2026-12-10T17:45:00+00:00:sell",
     "PFE:2026-12-10T18:30:00+00:00:sell",
     "T:2026-12-10T15:40:00+00:00:buy",
     "T:2026-12-10T15:55:00+00:00:buy",
     "T:2026-12-10T18:00:00+00:00:buy",
     "UPST:2026-12-10T18:35:00+00:00:sell",
+    "UPST:2026-12-10T18:55:00+00:00:sell",
     "XPEV:2026-12-10T18:15:00+00:00:sell",
     "XPEV:2026-12-10T18:25:00+00:00:sell"
   ],
@@ -45,7 +47,7 @@
     "NCLH": {
       "entry": 18.850567499999997,
       "entry_bar": "2026-12-10T17:50:00+00:00",
-      "last_bar": "2026-12-10T18:35:00+00:00",
+      "last_bar": "2026-12-10T18:55:00+00:00",
       "phase": "open",
       "qty": 8,
       "signal": {
@@ -71,29 +73,25 @@
       "phase": "closed"
     },
     "UPST": {
-      "phase": "watching"
+      "phase": "pending",
+      "signal": {
+        "bar_key": "2026-12-10T18:55:00+00:00",
+        "breakout_level": 16.3,
+        "breakout_percent": 0.24539877300612972,
+        "entry_close": 16.26,
+        "prior_avg_bar_notional_usd": 23053.64,
+        "quote_spread": 0.019999999999999574,
+        "quote_spread_pct": 0.12315270935960326,
+        "rel_volume": 2.1163908168713292,
+        "side": "sell",
+        "signal_bar_notional_usd": 48340.98,
+        "signal_bar_shares": 2973,
+        "signal_bar_trades": 42,
+        "symbol": "UPST"
+      }
     },
     "XPEV": {
-      "entry": 8.480755000000002,
-      "entry_bar": "2026-12-10T18:30:00+00:00",
-      "last_bar": "2026-12-10T18:35:00+00:00",
-      "phase": "open",
-      "qty": 16,
-      "signal": {
-        "bar_key": "2026-12-10T18:25:00+00:00",
-        "breakout_level": 8.53,
-        "breakout_percent": 0.3516998827666983,
-        "entry_close": 8.5,
-        "prior_avg_bar_notional_usd": 45926.19,
-        "quote_spread": 0.009999999999999787,
-        "quote_spread_pct": 0.11757789535567065,
-        "rel_volume": 3.243273472938545,
-        "side": "sell",
-        "signal_bar_notional_usd": 147883.0,
-        "signal_bar_shares": 17398,
-        "signal_bar_trades": 30,
-        "symbol": "XPEV"
-      }
+      "phase": "closed"
     }
   }
 }
