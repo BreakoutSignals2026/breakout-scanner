@@ -408,11 +408,12 @@
       "exit_cid": "FAST31X_PATH_12102010000000",
       "exit_order_id": "4d930b82-50b0-441a-b081-380c148254bb",
       "filled_qty": 24,
+      "realized_pnl": -2.4,
       "reference_price": 9.47,
       "requested_qty": 24,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "closed",
       "submitted_at": "2026-12-10T20:19:44+00:00",
       "symbol": "PATH"
     },
