@@ -47,7 +47,7 @@
     "NCLH": {
       "entry": 18.850567499999997,
       "entry_bar": "2026-12-10T17:50:00+00:00",
-      "last_bar": "2026-12-10T18:55:00+00:00",
+      "last_bar": "2026-12-10T19:00:00+00:00",
       "phase": "open",
       "qty": 8,
       "signal": {
@@ -73,22 +73,8 @@
       "phase": "closed"
     },
     "UPST": {
-      "phase": "pending",
-      "signal": {
-        "bar_key": "2026-12-10T18:55:00+00:00",
-        "breakout_level": 16.3,
-        "breakout_percent": 0.24539877300612972,
-        "entry_close": 16.26,
-        "prior_avg_bar_notional_usd": 23053.64,
-        "quote_spread": 0.019999999999999574,
-        "quote_spread_pct": 0.12315270935960326,
-        "rel_volume": 2.1163908168713292,
-        "side": "sell",
-        "signal_bar_notional_usd": 48340.98,
-        "signal_bar_shares": 2973,
-        "signal_bar_trades": 42,
-        "symbol": "UPST"
-      }
+      "phase": "expired",
+      "reason": "insufficient_whole_share_target"
     },
     "XPEV": {
       "phase": "closed"
