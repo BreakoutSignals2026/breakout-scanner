@@ -112,6 +112,7 @@
     "BB": {
       "bar_key": "2026-12-10T20:15:00+00:00",
       "close_cid": "FAST31C_BB_12102015000000",
+      "close_order_id": "c62f28cd-08a7-43a2-bffe-ef84418e2317",
       "entry_cid": "FAST31E_BB_12102015000000",
       "entry_fill_price": 10.51,
       "entry_filled_at": "2026-12-10T20:24:31.797356097Z",
@@ -123,7 +124,7 @@
       "requested_qty": 22,
       "side": "sell",
       "spread_at_entry": 0.01,
-      "status": "eod_canceling_stop",
+      "status": "eod_closing",
       "submitted_at": "2026-12-10T20:24:30+00:00",
       "symbol": "BB"
     },
@@ -240,6 +241,7 @@
     "F": {
       "bar_key": "2026-12-10T18:10:00+00:00",
       "close_cid": "FAST31C_F_12101810000000",
+      "close_order_id": "df6aa804-93f9-4802-be94-dbdc29f951e2",
       "entry_cid": "FAST31E_F_12101810000000",
       "entry_fill_price": 11.39,
       "entry_filled_at": "2026-12-10T18:19:26.139924837Z",
@@ -251,7 +253,7 @@
       "requested_qty": 20,
       "side": "sell",
       "spread_at_entry": 0.01,
-      "status": "eod_canceling_stop",
+      "status": "eod_closing",
       "submitted_at": "2026-12-10T18:19:24+00:00",
       "symbol": "F"
     },
@@ -370,6 +372,7 @@
     "NOK": {
       "bar_key": "2026-12-10T17:40:00+00:00",
       "close_cid": "FAST31C_NOK_12101740000000",
+      "close_order_id": "5bd0f6be-2ee9-428c-84d8-b00c061fb25d",
       "entry_cid": "FAST31E_NOK_12101740000000",
       "entry_fill_price": 7.7,
       "entry_filled_at": "2026-12-10T17:46:31.464652102Z",
@@ -381,7 +384,7 @@
       "requested_qty": 29,
       "side": "sell",
       "spread_at_entry": 0.01,
-      "status": "eod_canceling_stop",
+      "status": "eod_closing",
       "submitted_at": "2026-12-10T17:46:29+00:00",
       "symbol": "NOK"
     },
