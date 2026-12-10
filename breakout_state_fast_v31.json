@@ -443,11 +443,12 @@
       "exit_cid": "FAST31X_QBTS_12101800000000",
       "exit_order_id": "493f5548-83b7-49cd-bdc8-b47c20c7bb4d",
       "filled_qty": 2,
+      "realized_pnl": 0.32,
       "reference_price": 9.47,
       "requested_qty": 24,
       "side": "sell",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "closed",
       "submitted_at": "2026-12-10T18:05:23+00:00",
       "symbol": "QBTS"
     },
