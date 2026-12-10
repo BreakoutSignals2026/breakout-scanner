@@ -501,7 +501,7 @@
       "result_logged": false,
       "side": "SELL",
       "signal_candle": "2026-12-10T15:55:00+00:00",
-      "status": "pending",
+      "status": "open",
       "stop": 30.12,
       "submitted": "2026-12-10T16:00:48+00:00",
       "symbol": "HPQ",
