@@ -1348,3 +1348,5 @@
 {"timestamp": "2026-12-09T20:45:06+00:00", "action": "eod_stop_cancel_requested", "symbol": "GME", "id": "b620d58b-1b0d-474b-8946-a198ce8a40fd"}
 {"timestamp": "2026-12-09T20:45:42+00:00", "action": "eod_close_submitted", "symbol": "GME", "qty": 8, "order_id": "93cca463-18e1-4eb2-9f03-beb6744c5b0b"}
 {"timestamp": "2026-12-09T20:46:17+00:00", "action": "closed", "symbol": "GME", "entry": 25.2, "exit": 25.31, "qty": 8.0, "side": "sell", "pnl": -0.88, "pnl_pct": -0.437, "reason": "koniec seansy", "holding_seconds": 3155}
+{"timestamp": "2026-12-10T16:00:50+00:00", "action": "entry_submitted", "symbol": "SOFI", "order_id": "14222f30-4ff8-4e1b-bcbc-e2c1b5881501", "requested_qty": 18, "reference": 12.84, "side": "sell", "estimated_risk": 2.95, "spread_percent": 0.078, "rel_volume": 2.3466869716558922, "breakout_percent": 0.31055900621118726, "bar_notional_usd": 646339.92, "quote_age_seconds": 0.03955, "chase_percent": 0.0, "signal_age_seconds": 51}
+{"timestamp": "2026-12-10T16:00:56+00:00", "action": "exit_accepted", "symbol": "SOFI", "order_id": "270d29af-af7f-4520-ab7d-1821539592cd", "qty": 14}
