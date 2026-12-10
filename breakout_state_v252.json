@@ -7,49 +7,50 @@
     "INTC": "2026-12-10T12:55:00-05:00",
     "META": "2026-12-10T13:00:00-05:00",
     "MRVL": "2026-12-02T12:35:00-05:00",
-    "MSFT": "2026-12-10T12:55:00-05:00",
+    "MSFT": "2026-12-10T13:35:00-05:00",
     "NVDA": "2026-12-10T13:00:00-05:00",
     "TSLA": "2026-12-01T11:25:00-05:00"
   },
   "daily_diagnostics": {
     "date": "2026-12-10",
-    "scans": 42,
+    "scans": 43,
     "totals": {
-      "bez_potvrdeneho_breakoutu": 30,
-      "blocked_positions": 17,
+      "bez_potvrdeneho_breakoutu": 32,
+      "blocked_positions": 20,
       "exceptions": 6,
       "malo_5min_sviecok": 176,
-      "nizky_relativny_objem": 186,
-      "submitted": 5,
-      "symbols_checked": 403,
-      "technical_signals": 11
+      "nizky_relativny_objem": 190,
+      "submitted": 6,
+      "symbols_checked": 410,
+      "technical_signals": 12
     }
   },
   "daily_diagnostics_notice": "2026-12-09",
   "daily_start_notice": "2026-12-10",
   "last_scan_diagnostics": {
     "counts": {
+      "bez_potvrdeneho_breakoutu": 2,
       "blocked_positions": 3,
-      "exceptions": 1,
-      "nizky_relativny_objem": 6,
-      "scan_seconds": 57.0,
-      "submitted": 0,
+      "exceptions": 0,
+      "nizky_relativny_objem": 4,
+      "scan_seconds": 58.2,
+      "submitted": 1,
       "symbols_checked": 7,
       "technical_signals": 1,
-      "time_ny": "2026-12-10T13:35:21-05:00"
+      "time_ny": "2026-12-10T13:40:54-05:00"
     },
     "date": "2026-12-10",
     "symbols": {
       "AAPL": "position_or_order_blocked",
       "AMD": "nizky_relativny_objem",
       "AMZN": "nizky_relativny_objem",
-      "GOOGL": "nizky_relativny_objem",
+      "GOOGL": "bez_potvrdeneho_breakoutu",
       "INTC": "position_or_order_blocked",
       "META": "position_or_order_blocked",
       "MRVL": "nizky_relativny_objem",
-      "MSFT": "nizky_relativny_objem",
+      "MSFT": "order_submitted",
       "NVDA": "nizky_relativny_objem",
-      "TSLA": "TSLA: IEX spread 0.308% nad 0.3%"
+      "TSLA": "bez_potvrdeneho_breakoutu"
     }
   },
   "trades": {
@@ -1581,6 +1582,21 @@
       "submitted": "2026-12-10T18:01:52+00:00",
       "symbol": "MSFT",
       "tp": 441.6
+    },
+    "B252_MSFT_202612101335": {
+      "client_id": "B252_MSFT_202612101335",
+      "entry_id": "f5eefec4-a3c0-412f-8b91-056bc5f90a37",
+      "planned_risk": 3.463,
+      "qty": 2,
+      "reference_entry": 443.1,
+      "result_logged": false,
+      "side": "SELL",
+      "signal_candle": "2026-12-10T13:35:00-05:00",
+      "status": "pending",
+      "stop": 444.48,
+      "submitted": "2026-12-10T18:40:45+00:00",
+      "symbol": "MSFT",
+      "tp": 440.34
     },
     "B252_NVDA_202610221455": {
       "client_id": "B252_NVDA_202610221455",
