@@ -1399,3 +1399,6 @@
 {"timestamp": "2026-12-10T20:46:13+00:00", "action": "eod_close_submitted", "symbol": "BB", "qty": 22, "order_id": "c62f28cd-08a7-43a2-bffe-ef84418e2317"}
 {"timestamp": "2026-12-10T20:46:15+00:00", "action": "eod_close_submitted", "symbol": "F", "qty": 20, "order_id": "df6aa804-93f9-4802-be94-dbdc29f951e2"}
 {"timestamp": "2026-12-10T20:46:17+00:00", "action": "eod_close_submitted", "symbol": "NOK", "qty": 29, "order_id": "5bd0f6be-2ee9-428c-84d8-b00c061fb25d"}
+{"timestamp": "2026-12-10T20:46:52+00:00", "action": "closed", "symbol": "BB", "entry": 10.51, "exit": 10.59, "qty": 22.0, "side": "sell", "pnl": -1.76, "pnl_pct": -0.761, "reason": "koniec seansy", "holding_seconds": 1309}
+{"timestamp": "2026-12-10T20:46:54+00:00", "action": "closed", "symbol": "F", "entry": 11.39, "exit": 11.43, "qty": 20.0, "side": "sell", "pnl": -0.8, "pnl_pct": -0.351, "reason": "koniec seansy", "holding_seconds": 8811}
+{"timestamp": "2026-12-10T20:46:55+00:00", "action": "closed", "symbol": "NOK", "entry": 7.7, "exit": 7.59, "qty": 29.0, "side": "sell", "pnl": 3.19, "pnl_pct": 1.429, "reason": "koniec seansy", "holding_seconds": 10793}
