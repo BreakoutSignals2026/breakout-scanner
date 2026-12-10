@@ -1,56 +1,43 @@
 {
   "daily": {
-    "attempts": 7,
-    "closed": 7,
-    "pnl_usd": 2.08
+    "attempts": 2,
+    "closed": 0,
+    "pnl_usd": 0.0
   },
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "seen": [
-    "AG:2026-12-09T15:45:00+00:00:sell",
-    "AG:2026-12-09T16:20:00+00:00:sell",
-    "AG:2026-12-09T18:40:00+00:00:sell",
-    "AG:2026-12-09T19:00:00+00:00:sell",
-    "AG:2026-12-09T19:05:00+00:00:sell",
-    "AG:2026-12-09T19:55:00+00:00:buy",
-    "AG:2026-12-09T20:00:00+00:00:buy",
-    "CDE:2026-12-09T15:55:00+00:00:sell",
-    "CDE:2026-12-09T16:10:00+00:00:sell",
-    "CDE:2026-12-09T19:05:00+00:00:sell",
-    "CDE:2026-12-09T19:55:00+00:00:buy",
-    "CDE:2026-12-09T20:00:00+00:00:buy",
-    "HBAN:2026-12-09T19:00:00+00:00:sell",
-    "HPQ:2026-12-09T16:05:00+00:00:sell",
-    "HPQ:2026-12-09T18:20:00+00:00:buy",
-    "HPQ:2026-12-09T18:45:00+00:00:buy",
-    "KEY:2026-12-09T17:00:00+00:00:sell",
-    "KEY:2026-12-09T18:40:00+00:00:buy",
-    "KEY:2026-12-09T19:00:00+00:00:sell",
-    "KGC:2026-12-09T19:00:00+00:00:sell",
-    "KGC:2026-12-09T19:05:00+00:00:sell",
-    "KGC:2026-12-09T19:55:00+00:00:buy",
-    "LYFT:2026-12-09T18:10:00+00:00:buy",
-    "LYFT:2026-12-09T18:30:00+00:00:buy",
-    "NCLH:2026-12-09T18:35:00+00:00:buy",
-    "NCLH:2026-12-09T19:00:00+00:00:sell",
-    "NCLH:2026-12-09T19:05:00+00:00:sell",
-    "PFE:2026-12-09T19:00:00+00:00:sell",
-    "PFE:2026-12-09T19:05:00+00:00:sell",
-    "UPST:2026-12-09T16:55:00+00:00:sell",
-    "UPST:2026-12-09T19:05:00+00:00:sell",
-    "XPEV:2026-12-09T16:25:00+00:00:sell"
+    "AG:2026-12-10T15:55:00+00:00:sell",
+    "HPQ:2026-12-10T15:55:00+00:00:sell",
+    "T:2026-12-10T15:40:00+00:00:buy",
+    "T:2026-12-10T15:55:00+00:00:buy"
   ],
   "symbols": {
     "AG": {
-      "phase": "closed"
+      "phase": "watching"
     },
     "CDE": {
-      "phase": "closed"
+      "phase": "watching"
     },
     "HBAN": {
       "phase": "watching"
     },
     "HPQ": {
-      "phase": "closed"
+      "phase": "pending",
+      "signal": {
+        "bar_key": "2026-12-10T15:55:00+00:00",
+        "breakout_level": 30.06,
+        "breakout_percent": 0.29940119760478995,
+        "entry_close": 29.97,
+        "prior_avg_bar_notional_usd": 102677.3,
+        "quote_spread": 0.019999999999999574,
+        "quote_spread_pct": 0.06671114076050559,
+        "rel_volume": 1.8325311855416955,
+        "side": "sell",
+        "signal_bar_notional_usd": 186383.43,
+        "signal_bar_shares": 6219,
+        "signal_bar_trades": 68,
+        "symbol": "HPQ"
+      }
     },
     "KEY": {
       "phase": "watching"
@@ -62,19 +49,38 @@
       "phase": "watching"
     },
     "NCLH": {
-      "phase": "closed"
-    },
-    "PFE": {
-      "phase": "closed"
-    },
-    "T": {
       "phase": "watching"
     },
+    "PFE": {
+      "phase": "watching"
+    },
+    "T": {
+      "entry": 22.426205000000003,
+      "entry_bar": "2026-12-10T15:45:00+00:00",
+      "last_bar": "2026-12-10T15:55:00+00:00",
+      "phase": "open",
+      "qty": 6,
+      "signal": {
+        "bar_key": "2026-12-10T15:40:00+00:00",
+        "breakout_level": 22.37,
+        "breakout_percent": 0.22351363433169738,
+        "entry_close": 22.42,
+        "prior_avg_bar_notional_usd": 898982.17,
+        "quote_spread": 0.010000000000001563,
+        "quote_spread_pct": 0.04461298237787893,
+        "rel_volume": 2.6829400037522135,
+        "side": "buy",
+        "signal_bar_notional_usd": 2431359.32,
+        "signal_bar_shares": 108446,
+        "signal_bar_trades": 150,
+        "symbol": "T"
+      }
+    },
     "UPST": {
-      "phase": "closed"
+      "phase": "watching"
     },
     "XPEV": {
-      "phase": "closed"
+      "phase": "watching"
     }
   }
 }

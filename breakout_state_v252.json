@@ -12,40 +12,42 @@
     "TSLA": "2026-12-01T11:25:00-05:00"
   },
   "daily_diagnostics": {
-    "date": "2026-12-09",
-    "scans": 60,
+    "date": "2026-12-10",
+    "scans": 15,
     "totals": {
-      "bez_potvrdeneho_breakoutu": 85,
-      "blocked_positions": 23,
-      "exceptions": 8,
-      "malo_5min_sviecok": 171,
-      "nizky_relativny_objem": 301,
-      "submitted": 7,
-      "symbols_checked": 572,
-      "technical_signals": 15
+      "blocked_positions": 0,
+      "exceptions": 0,
+      "malo_5min_sviecok": 150,
+      "submitted": 0,
+      "symbols_checked": 150,
+      "technical_signals": 0
     }
   },
   "daily_diagnostics_notice": "2026-12-09",
-  "daily_start_notice": "2026-12-09",
+  "daily_start_notice": "2026-12-10",
   "last_scan_diagnostics": {
     "counts": {
-      "bez_potvrdeneho_breakoutu": 1,
       "blocked_positions": 0,
-      "exceptions": 2,
-      "nizky_relativny_objem": 1,
-      "scan_seconds": 41.7,
-      "submitted": 1,
-      "symbols_checked": 5,
-      "technical_signals": 3,
-      "time_ny": "2026-12-09T15:30:01-05:00"
+      "exceptions": 0,
+      "malo_5min_sviecok": 10,
+      "scan_seconds": 80.4,
+      "submitted": 0,
+      "symbols_checked": 10,
+      "technical_signals": 0,
+      "time_ny": "2026-12-10T10:57:46-05:00"
     },
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "symbols": {
-      "AAPL": "nizky_relativny_objem",
-      "AMD": "Rozpočet $5 je príliš malý (qty=0)",
-      "INTC": "order_submitted",
-      "MRVL": "MRVL: IEX spread 3.685% nad 0.3%",
-      "NVDA": "bez_potvrdeneho_breakoutu"
+      "AAPL": "malo_5min_sviecok",
+      "AMD": "malo_5min_sviecok",
+      "AMZN": "malo_5min_sviecok",
+      "GOOGL": "malo_5min_sviecok",
+      "INTC": "malo_5min_sviecok",
+      "META": "malo_5min_sviecok",
+      "MRVL": "malo_5min_sviecok",
+      "MSFT": "malo_5min_sviecok",
+      "NVDA": "malo_5min_sviecok",
+      "TSLA": "malo_5min_sviecok"
     }
   },
   "trades": {
