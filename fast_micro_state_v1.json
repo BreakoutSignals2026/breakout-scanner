@@ -1,8 +1,8 @@
 {
   "daily": {
-    "attempts": 4,
-    "closed": 3,
-    "pnl_usd": -2.4
+    "attempts": 5,
+    "closed": 4,
+    "pnl_usd": -0.74
   },
   "date": "2026-12-11",
   "seen": [
@@ -10,10 +10,13 @@
     "AG:2026-12-11T18:00:00+00:00:buy",
     "HBAN:2026-12-11T19:15:00+00:00:sell",
     "HBAN:2026-12-11T19:20:00+00:00:sell",
+    "HBAN:2026-12-11T19:25:00+00:00:sell",
     "HPQ:2026-12-11T18:35:00+00:00:sell",
+    "KEY:2026-12-11T19:25:00+00:00:sell",
     "UPST:2026-12-11T18:30:00+00:00:buy",
     "XPEV:2026-12-11T17:00:00+00:00:buy",
-    "XPEV:2026-12-11T17:15:00+00:00:buy"
+    "XPEV:2026-12-11T17:15:00+00:00:buy",
+    "XPEV:2026-12-11T19:25:00+00:00:sell"
   ],
   "symbols": {
     "AG": {
@@ -23,32 +26,28 @@
       "phase": "watching"
     },
     "HBAN": {
-      "entry": 13.0034925,
-      "entry_bar": "2026-12-11T19:20:00+00:00",
-      "last_bar": "2026-12-11T19:20:00+00:00",
-      "phase": "open",
-      "qty": 11,
-      "signal": {
-        "bar_key": "2026-12-11T19:15:00+00:00",
-        "breakout_level": 13.045,
-        "breakout_percent": 0.15331544653123474,
-        "entry_close": 13.025,
-        "prior_avg_bar_notional_usd": 397801.37,
-        "quote_spread": 0.009999999999999787,
-        "quote_spread_pct": 0.07683442182097415,
-        "rel_volume": 1.7312886772085665,
-        "side": "sell",
-        "signal_bar_notional_usd": 684151.15,
-        "signal_bar_shares": 52526,
-        "signal_bar_trades": 53,
-        "symbol": "HBAN"
-      }
+      "phase": "closed"
     },
     "HPQ": {
       "phase": "watching"
     },
     "KEY": {
-      "phase": "watching"
+      "phase": "pending",
+      "signal": {
+        "bar_key": "2026-12-11T19:25:00+00:00",
+        "breakout_level": 18.085,
+        "breakout_percent": 0.16588332872546938,
+        "entry_close": 18.055,
+        "prior_avg_bar_notional_usd": 128933.78,
+        "quote_spread": 0.010000000000001563,
+        "quote_spread_pct": 0.055417013023006716,
+        "rel_volume": 3.9706565881828215,
+        "side": "sell",
+        "signal_bar_notional_usd": 508988.51,
+        "signal_bar_shares": 28191,
+        "signal_bar_trades": 109,
+        "symbol": "KEY"
+      }
     },
     "KGC": {
       "phase": "watching"
