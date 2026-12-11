@@ -471,7 +471,7 @@
       "result_logged": false,
       "side": "SELL",
       "signal_candle": "2026-12-11T19:15:00+00:00",
-      "status": "pending",
+      "status": "open",
       "stop": 13.08,
       "submitted": "2026-12-11T19:20:48+00:00",
       "symbol": "HBAN",
