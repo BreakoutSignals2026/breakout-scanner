@@ -1,27 +1,88 @@
 {
   "books": {
     "inverse": {
-      "positions": {},
+      "positions": {
+        "20261211105226670::4bfdb2e3-e83f-4a3d-889f-dd7b333c272d": {
+          "day": "2026-12-11",
+          "eligible": "2026-12-11T15:53:00+00:00",
+          "entry": 9.315339999999999,
+          "entry_time": "2026-12-11T15:52:26.670099+00:00",
+          "extreme": 9.325,
+          "key": "20261211105226670::4bfdb2e3-e83f-4a3d-889f-dd7b333c272d",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 24.0,
+          "reference": 9.325,
+          "side": "sell",
+          "source_cid": "FAST31E_PATH_12111545000000",
+          "source_entry": 9.33,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "PATH"
+        }
+      },
       "results": []
     },
     "original": {
-      "positions": {},
+      "positions": {
+        "20261211105226670::4bfdb2e3-e83f-4a3d-889f-dd7b333c272d": {
+          "day": "2026-12-11",
+          "eligible": "2026-12-11T15:53:00+00:00",
+          "entry": 9.334665,
+          "entry_time": "2026-12-11T15:52:26.670099+00:00",
+          "extreme": 9.325,
+          "key": "20261211105226670::4bfdb2e3-e83f-4a3d-889f-dd7b333c272d",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 24.0,
+          "reference": 9.325,
+          "side": "buy",
+          "source_cid": "FAST31E_PATH_12111545000000",
+          "source_entry": 9.33,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "PATH"
+        }
+      },
       "results": []
     }
   },
   "checks": {
     "2026-12-11": {
-      "at": "2026-12-11T15:47:50.984415+00:00",
+      "at": "2026-12-11T15:52:28.859829+00:00",
       "cutoff": "2026-12-11T20:45:00+00:00",
       "session_close": "2026-12-11T21:00:00+00:00",
-      "symbols_with_bars": 0,
+      "symbols_with_bars": 1,
       "unresolved_at_close": null
     }
   },
-  "order_cache": {},
-  "seen": [],
-  "sources": {},
+  "order_cache": {
+    "45a0eb39-163c-454d-84b4-23c8c35d90f9": {
+      "client_order_id": "FAST31E_PATH_12111545000000",
+      "side": "buy",
+      "symbol": "PATH"
+    }
+  },
+  "seen": [
+    "20261211105226670::4bfdb2e3-e83f-4a3d-889f-dd7b333c272d"
+  ],
+  "sources": {
+    "FAST31E_PATH_12111545000000": {
+      "day": "2026-12-11",
+      "entries": [
+        {
+          "id": "20261211105226670::4bfdb2e3-e83f-4a3d-889f-dd7b333c272d",
+          "price": 9.33,
+          "qty": 24.0,
+          "time": "2026-12-11T15:52:26.670099+00:00"
+        }
+      ],
+      "exits": [],
+      "side": "buy",
+      "symbol": "PATH"
+    }
+  },
   "started_at": "2026-12-11T13:32:30.499860+00:00",
-  "updated_at": "2026-12-11T15:47:50.984415+00:00",
+  "updated_at": "2026-12-11T15:52:28.859829+00:00",
   "version": 1
 }
