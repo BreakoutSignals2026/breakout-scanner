@@ -5,7 +5,7 @@
     "AMZN": "2026-12-09T14:00:00-05:00",
     "GOOGL": "2026-12-10T14:55:00-05:00",
     "INTC": "2026-12-10T12:55:00-05:00",
-    "META": "2026-12-10T13:00:00-05:00",
+    "META": "2026-12-11T13:35:00-05:00",
     "MRVL": "2026-12-02T12:35:00-05:00",
     "MSFT": "2026-12-10T13:35:00-05:00",
     "NVDA": "2026-12-10T13:00:00-05:00",
@@ -13,31 +13,31 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-11",
-    "scans": 42,
+    "scans": 43,
     "totals": {
-      "bez_potvrdeneho_breakoutu": 36,
+      "bez_potvrdeneho_breakoutu": 38,
       "blocked_positions": 0,
-      "exceptions": 2,
+      "exceptions": 3,
       "malo_5min_sviecok": 175,
-      "nizky_relativny_objem": 207,
-      "submitted": 0,
-      "symbols_checked": 420,
-      "technical_signals": 2
+      "nizky_relativny_objem": 213,
+      "submitted": 1,
+      "symbols_checked": 430,
+      "technical_signals": 4
     }
   },
   "daily_diagnostics_notice": "2026-12-10",
   "daily_start_notice": "2026-12-11",
   "last_scan_diagnostics": {
     "counts": {
-      "bez_potvrdeneho_breakoutu": 1,
+      "bez_potvrdeneho_breakoutu": 2,
       "blocked_positions": 0,
-      "exceptions": 0,
-      "nizky_relativny_objem": 9,
-      "scan_seconds": 80.4,
-      "submitted": 0,
+      "exceptions": 1,
+      "nizky_relativny_objem": 6,
+      "scan_seconds": 81.8,
+      "submitted": 1,
       "symbols_checked": 10,
-      "technical_signals": 0,
-      "time_ny": "2026-12-11T13:37:24-05:00"
+      "technical_signals": 2,
+      "time_ny": "2026-12-11T13:43:18-05:00"
     },
     "date": "2026-12-11",
     "symbols": {
@@ -46,11 +46,11 @@
       "AMZN": "nizky_relativny_objem",
       "GOOGL": "nizky_relativny_objem",
       "INTC": "nizky_relativny_objem",
-      "META": "nizky_relativny_objem",
-      "MRVL": "nizky_relativny_objem",
-      "MSFT": "nizky_relativny_objem",
+      "META": "order_submitted",
+      "MRVL": "bez_potvrdeneho_breakoutu",
+      "MSFT": "bez_potvrdeneho_breakoutu",
       "NVDA": "nizky_relativny_objem",
-      "TSLA": "bez_potvrdeneho_breakoutu"
+      "TSLA": "TSLA: cena mimo signálu (0.562%)"
     }
   },
   "trades": {
@@ -1321,6 +1321,21 @@
       "submitted": "2026-12-10T18:07:27+00:00",
       "symbol": "META",
       "tp": 641.08
+    },
+    "B252_META_202612111335": {
+      "client_id": "B252_META_202612111335",
+      "entry_id": "10eaf33e-cae5-4816-ab89-6943b32ef856",
+      "planned_risk": 3.664,
+      "qty": 1,
+      "reference_entry": 687.34,
+      "result_logged": false,
+      "side": "BUY",
+      "signal_candle": "2026-12-11T13:35:00-05:00",
+      "status": "pending",
+      "stop": 685.06,
+      "submitted": "2026-12-11T18:42:54+00:00",
+      "symbol": "META",
+      "tp": 691.9
     },
     "B252_MRVL_202610291435": {
       "client_id": "B252_MRVL_202610291435",

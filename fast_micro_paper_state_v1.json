@@ -1541,7 +1541,7 @@
       "result_logged": false,
       "side": "BUY",
       "signal_candle": "2026-12-11T18:30:00+00:00",
-      "status": "pending",
+      "status": "open",
       "stop": 16.88,
       "submitted": "2026-12-11T18:35:48+00:00",
       "symbol": "UPST",
