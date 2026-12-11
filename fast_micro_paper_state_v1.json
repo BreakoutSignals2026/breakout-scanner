@@ -1292,7 +1292,7 @@
       "result_logged": false,
       "side": "SELL",
       "signal_candle": "2026-12-11T20:00:00+00:00",
-      "status": "pending",
+      "status": "open",
       "stop": 19.23,
       "submitted": "2026-12-11T20:05:48+00:00",
       "symbol": "NCLH",
