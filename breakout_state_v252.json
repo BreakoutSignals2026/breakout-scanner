@@ -13,16 +13,16 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-11",
-    "scans": 56,
+    "scans": 57,
     "totals": {
       "bez_potvrdeneho_breakoutu": 58,
       "blocked_positions": 2,
-      "exceptions": 7,
+      "exceptions": 8,
       "malo_5min_sviecok": 175,
-      "nizky_relativny_objem": 317,
+      "nizky_relativny_objem": 326,
       "submitted": 1,
-      "symbols_checked": 558,
-      "technical_signals": 8
+      "symbols_checked": 568,
+      "technical_signals": 9
     }
   },
   "daily_diagnostics_notice": "2026-12-10",
@@ -30,18 +30,18 @@
   "last_scan_diagnostics": {
     "counts": {
       "blocked_positions": 0,
-      "exceptions": 0,
-      "nizky_relativny_objem": 10,
-      "scan_seconds": 80.5,
+      "exceptions": 1,
+      "nizky_relativny_objem": 9,
+      "scan_seconds": 80.8,
       "submitted": 0,
       "symbols_checked": 10,
-      "technical_signals": 0,
-      "time_ny": "2026-12-11T14:59:34-05:00"
+      "technical_signals": 1,
+      "time_ny": "2026-12-11T15:05:27-05:00"
     },
     "date": "2026-12-11",
     "symbols": {
       "AAPL": "nizky_relativny_objem",
-      "AMD": "nizky_relativny_objem",
+      "AMD": "AMD: zastaraná kotácia 51.7s",
       "AMZN": "nizky_relativny_objem",
       "GOOGL": "nizky_relativny_objem",
       "INTC": "nizky_relativny_objem",
