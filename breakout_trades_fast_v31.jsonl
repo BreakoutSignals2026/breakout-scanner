@@ -1448,3 +1448,8 @@
 {"timestamp": "2026-12-11T20:23:50+00:00", "action": "closed", "symbol": "QBTS", "entry": 9.02, "exit": 8.77, "qty": 7.0, "side": "sell", "pnl": 1.75, "pnl_pct": 2.772, "reason": "trailing stop", "holding_seconds": 10580}
 {"timestamp": "2026-12-11T20:23:51+00:00", "action": "closed", "symbol": "RGTI", "entry": 10.33, "exit": 10.41, "qty": 20.0, "side": "sell", "pnl": -1.6, "pnl_pct": -0.774, "reason": "trailing stop", "holding_seconds": 2039}
 {"timestamp": "2026-12-11T20:37:32+00:00", "action": "closed", "symbol": "SNAP", "entry": 5.35, "exit": 5.42, "qty": 40.0, "side": "sell", "pnl": -2.8, "pnl_pct": -1.308, "reason": "trailing stop", "holding_seconds": 1076}
+{"timestamp": "2026-12-11T20:45:35+00:00", "action": "eod_stop_cancel_requested", "symbol": "AA", "id": "79fa151f-eae2-4e74-a962-8c8cb01b56e3"}
+{"timestamp": "2026-12-11T20:45:36+00:00", "action": "eod_stop_cancel_requested", "symbol": "BB", "id": "351e74fa-da6f-412f-a3e7-35ebc7f16376"}
+{"timestamp": "2026-12-11T20:45:37+00:00", "action": "eod_stop_cancel_requested", "symbol": "HIMS", "id": "a65720c7-84ca-4a04-8f3c-e308edff1a65"}
+{"timestamp": "2026-12-11T20:45:38+00:00", "action": "eod_stop_cancel_requested", "symbol": "NOK", "id": "c3bc4570-825d-4d19-a236-ecf115529eaf"}
+{"timestamp": "2026-12-11T20:45:39+00:00", "action": "eod_stop_cancel_requested", "symbol": "RIVN", "id": "20dde602-930a-4e37-ae4d-9db79baa60e3"}
