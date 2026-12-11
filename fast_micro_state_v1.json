@@ -1,8 +1,8 @@
 {
   "daily": {
     "attempts": 3,
-    "closed": 1,
-    "pnl_usd": -0.8
+    "closed": 2,
+    "pnl_usd": -1.59
   },
   "date": "2026-12-11",
   "seen": [
@@ -45,31 +45,12 @@
       "phase": "watching"
     },
     "UPST": {
-      "entry": 16.983484999999998,
-      "entry_bar": "2026-12-11T18:35:00+00:00",
-      "last_bar": "2026-12-11T18:55:00+00:00",
-      "phase": "open",
-      "qty": 8,
-      "signal": {
-        "bar_key": "2026-12-11T18:30:00+00:00",
-        "breakout_level": 16.93,
-        "breakout_percent": 0.23626698168930388,
-        "entry_close": 16.97,
-        "prior_avg_bar_notional_usd": 20075.42,
-        "quote_spread": 0.00999999999999801,
-        "quote_spread_pct": 0.0589448865310817,
-        "rel_volume": 3.111982631836963,
-        "side": "buy",
-        "signal_bar_notional_usd": 62839.91,
-        "signal_bar_shares": 3703,
-        "signal_bar_trades": 47,
-        "symbol": "UPST"
-      }
+      "phase": "closed"
     },
     "XPEV": {
       "entry": 8.959474999999998,
       "entry_bar": "2026-12-11T17:05:00+00:00",
-      "last_bar": "2026-12-11T18:55:00+00:00",
+      "last_bar": "2026-12-11T19:00:00+00:00",
       "phase": "open",
       "qty": 15,
       "signal": {
