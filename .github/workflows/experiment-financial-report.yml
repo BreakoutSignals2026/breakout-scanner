@@ -1,0 +1,53 @@
+name: Virtual overnight financial report
+on:
+  workflow_dispatch:
+    inputs:
+      session_date:
+        description: 'Evening date YYYY-MM-DD (blank = latest completed night, Bratislava 18:00–next 10:00)'
+        required: false
+        type: string
+  push:
+    branches: [main]
+    paths: ['.github/workflows/experiment-financial-report.yml']
+permissions:
+  contents: read
+concurrency:
+  group: experiment-financial-report
+  cancel-in-progress: false
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: experiment/overnight-prediction
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: experiment/state
+          path: state-remote
+          persist-credentials: false
+      - name: Test report calculations and read-only state access
+        run: PYTHONPATH=experiments python3 -m unittest discover -s experiments -p 'test_financial_report.py'
+      - name: Read financial ledger (no trading and no state writes)
+        env:
+          STATE_KEY: ${{ secrets.STATE_KEY }}
+          APCA_API_KEY_ID: ${{ secrets.ALPACA_API_KEY }}
+          APCA_API_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
+          SESSION_DATE: ${{ inputs.session_date }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          args=(--state state-remote/paper-state.enc --output financial-report)
+          if [[ -n "$SESSION_DATE" ]]; then
+            args+=(--session-date "$SESSION_DATE")
+          fi
+          python3 experiments/financial_report.py "${args[@]}"
+      - name: Downloadable financial report and CSV ledger
+        uses: actions/upload-artifact@v4
+        with:
+          name: virtual-overnight-financial-report-${{ github.run_id }}
+          path: financial-report/
+          if-no-files-found: error
+          retention-days: 30
