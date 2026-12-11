@@ -1532,6 +1532,21 @@
       "symbol": "UPST",
       "tp": 16.47
     },
+    "MICRO1_UPST_202612111330": {
+      "client_id": "MICRO1_UPST_202612111330",
+      "entry_id": "a031afdf-3f38-4138-be90-b15248bf67fc",
+      "planned_risk": 0.936,
+      "qty": 8,
+      "reference_entry": 16.97,
+      "result_logged": false,
+      "side": "BUY",
+      "signal_candle": "2026-12-11T18:30:00+00:00",
+      "status": "pending",
+      "stop": 16.88,
+      "submitted": "2026-12-11T18:35:48+00:00",
+      "symbol": "UPST",
+      "tp": 17.2
+    },
     "MICRO1_XPEV_202611041120": {
       "client_id": "MICRO1_XPEV_202611041120",
       "entry_id": "ef2a42ee-d229-4e1b-9f4b-be99415d2c91",
