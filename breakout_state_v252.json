@@ -13,44 +13,44 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-11",
-    "scans": 43,
+    "scans": 44,
     "totals": {
-      "bez_potvrdeneho_breakoutu": 38,
-      "blocked_positions": 0,
-      "exceptions": 3,
+      "bez_potvrdeneho_breakoutu": 39,
+      "blocked_positions": 1,
+      "exceptions": 4,
       "malo_5min_sviecok": 175,
-      "nizky_relativny_objem": 213,
+      "nizky_relativny_objem": 220,
       "submitted": 1,
-      "symbols_checked": 430,
-      "technical_signals": 4
+      "symbols_checked": 439,
+      "technical_signals": 5
     }
   },
   "daily_diagnostics_notice": "2026-12-10",
   "daily_start_notice": "2026-12-11",
   "last_scan_diagnostics": {
     "counts": {
-      "bez_potvrdeneho_breakoutu": 2,
-      "blocked_positions": 0,
+      "bez_potvrdeneho_breakoutu": 1,
+      "blocked_positions": 1,
       "exceptions": 1,
-      "nizky_relativny_objem": 6,
-      "scan_seconds": 81.8,
-      "submitted": 1,
-      "symbols_checked": 10,
-      "technical_signals": 2,
-      "time_ny": "2026-12-11T13:43:18-05:00"
+      "nizky_relativny_objem": 7,
+      "scan_seconds": 72.5,
+      "submitted": 0,
+      "symbols_checked": 9,
+      "technical_signals": 1,
+      "time_ny": "2026-12-11T13:49:03-05:00"
     },
     "date": "2026-12-11",
     "symbols": {
       "AAPL": "nizky_relativny_objem",
       "AMD": "nizky_relativny_objem",
       "AMZN": "nizky_relativny_objem",
-      "GOOGL": "nizky_relativny_objem",
+      "GOOGL": "bez_potvrdeneho_breakoutu",
       "INTC": "nizky_relativny_objem",
-      "META": "order_submitted",
-      "MRVL": "bez_potvrdeneho_breakoutu",
-      "MSFT": "bez_potvrdeneho_breakoutu",
+      "META": "position_or_order_blocked",
+      "MRVL": "nizky_relativny_objem",
+      "MSFT": "nizky_relativny_objem",
       "NVDA": "nizky_relativny_objem",
-      "TSLA": "TSLA: cena mimo signálu (0.562%)"
+      "TSLA": "TSLA: IEX spread 2.009% nad 0.3%"
     }
   },
   "trades": {
@@ -1331,7 +1331,7 @@
       "result_logged": false,
       "side": "BUY",
       "signal_candle": "2026-12-11T13:35:00-05:00",
-      "status": "pending",
+      "status": "open",
       "stop": 685.06,
       "submitted": "2026-12-11T18:42:54+00:00",
       "symbol": "META",
