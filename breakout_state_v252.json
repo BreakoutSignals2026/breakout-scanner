@@ -13,16 +13,16 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-11",
-    "scans": 20,
+    "scans": 21,
     "totals": {
-      "bez_potvrdeneho_breakoutu": 3,
+      "bez_potvrdeneho_breakoutu": 5,
       "blocked_positions": 0,
-      "exceptions": 1,
+      "exceptions": 2,
       "malo_5min_sviecok": 175,
-      "nizky_relativny_objem": 21,
+      "nizky_relativny_objem": 28,
       "submitted": 0,
-      "symbols_checked": 200,
-      "technical_signals": 1
+      "symbols_checked": 210,
+      "technical_signals": 2
     }
   },
   "daily_diagnostics_notice": "2026-12-10",
@@ -33,20 +33,20 @@
       "blocked_positions": 0,
       "exceptions": 1,
       "nizky_relativny_objem": 7,
-      "scan_seconds": 81.6,
+      "scan_seconds": 81.1,
       "submitted": 0,
       "symbols_checked": 10,
       "technical_signals": 1,
-      "time_ny": "2026-12-11T11:27:28-05:00"
+      "time_ny": "2026-12-11T11:33:24-05:00"
     },
     "date": "2026-12-11",
     "symbols": {
-      "AAPL": "bez_potvrdeneho_breakoutu",
-      "AMD": "AMD: IEX spread 2.641% nad 0.3%",
+      "AAPL": "nizky_relativny_objem",
+      "AMD": "bez_potvrdeneho_breakoutu",
       "AMZN": "nizky_relativny_objem",
       "GOOGL": "nizky_relativny_objem",
       "INTC": "nizky_relativny_objem",
-      "META": "nizky_relativny_objem",
+      "META": "META: IEX spread 0.345% nad 0.3%",
       "MRVL": "nizky_relativny_objem",
       "MSFT": "nizky_relativny_objem",
       "NVDA": "nizky_relativny_objem",
