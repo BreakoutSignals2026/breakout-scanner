@@ -1,13 +1,14 @@
 {
   "daily": {
-    "attempts": 5,
-    "closed": 4,
-    "pnl_usd": -0.74
+    "attempts": 7,
+    "closed": 5,
+    "pnl_usd": -1.56
   },
   "date": "2026-12-11",
   "seen": [
     "AG:2026-12-11T16:25:00+00:00:buy",
     "AG:2026-12-11T18:00:00+00:00:buy",
+    "CDE:2026-12-11T19:45:00+00:00:sell",
     "HBAN:2026-12-11T19:15:00+00:00:sell",
     "HBAN:2026-12-11T19:20:00+00:00:sell",
     "HBAN:2026-12-11T19:25:00+00:00:sell",
@@ -15,6 +16,7 @@
     "HBAN:2026-12-11T19:40:00+00:00:sell",
     "HPQ:2026-12-11T18:35:00+00:00:sell",
     "KEY:2026-12-11T19:25:00+00:00:sell",
+    "NCLH:2026-12-11T20:00:00+00:00:sell",
     "UPST:2026-12-11T18:30:00+00:00:buy",
     "XPEV:2026-12-11T17:00:00+00:00:buy",
     "XPEV:2026-12-11T17:15:00+00:00:buy",
@@ -25,7 +27,7 @@
       "phase": "closed"
     },
     "CDE": {
-      "phase": "watching"
+      "phase": "closed"
     },
     "HBAN": {
       "phase": "closed"
@@ -36,7 +38,7 @@
     "KEY": {
       "entry": 18.040972500000002,
       "entry_bar": "2026-12-11T19:30:00+00:00",
-      "last_bar": "2026-12-11T19:40:00+00:00",
+      "last_bar": "2026-12-11T20:05:00+00:00",
       "phase": "open",
       "qty": 8,
       "signal": {
@@ -62,7 +64,26 @@
       "phase": "watching"
     },
     "NCLH": {
-      "phase": "watching"
+      "entry": 19.135424999999998,
+      "entry_bar": "2026-12-11T20:05:00+00:00",
+      "last_bar": "2026-12-11T20:05:00+00:00",
+      "phase": "open",
+      "qty": 8,
+      "signal": {
+        "bar_key": "2026-12-11T20:00:00+00:00",
+        "breakout_level": 19.2,
+        "breakout_percent": 0.2083333333333289,
+        "entry_close": 19.16,
+        "prior_avg_bar_notional_usd": 209479.38,
+        "quote_spread": 0.010000000000001563,
+        "quote_spread_pct": 0.05226025607526294,
+        "rel_volume": 1.782741583362059,
+        "side": "sell",
+        "signal_bar_notional_usd": 371589.04,
+        "signal_bar_shares": 19394,
+        "signal_bar_trades": 64,
+        "symbol": "NCLH"
+      }
     },
     "PFE": {
       "phase": "watching"
