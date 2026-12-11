@@ -655,7 +655,7 @@
       "result_logged": false,
       "side": "SELL",
       "signal_candle": "2026-12-11T19:25:00+00:00",
-      "status": "pending",
+      "status": "open",
       "stop": 18.14,
       "submitted": "2026-12-11T19:30:49+00:00",
       "symbol": "KEY",
