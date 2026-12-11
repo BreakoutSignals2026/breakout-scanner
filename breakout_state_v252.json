@@ -13,44 +13,44 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-11",
-    "scans": 43,
+    "scans": 46,
     "totals": {
-      "bez_potvrdeneho_breakoutu": 38,
-      "blocked_positions": 0,
-      "exceptions": 3,
+      "bez_potvrdeneho_breakoutu": 42,
+      "blocked_positions": 2,
+      "exceptions": 5,
       "malo_5min_sviecok": 175,
-      "nizky_relativny_objem": 213,
+      "nizky_relativny_objem": 235,
       "submitted": 1,
-      "symbols_checked": 430,
-      "technical_signals": 4
+      "symbols_checked": 458,
+      "technical_signals": 6
     }
   },
   "daily_diagnostics_notice": "2026-12-10",
   "daily_start_notice": "2026-12-11",
   "last_scan_diagnostics": {
     "counts": {
-      "bez_potvrdeneho_breakoutu": 2,
+      "bez_potvrdeneho_breakoutu": 3,
       "blocked_positions": 0,
-      "exceptions": 1,
-      "nizky_relativny_objem": 6,
-      "scan_seconds": 81.8,
-      "submitted": 1,
+      "exceptions": 0,
+      "nizky_relativny_objem": 7,
+      "scan_seconds": 81.0,
+      "submitted": 0,
       "symbols_checked": 10,
-      "technical_signals": 2,
-      "time_ny": "2026-12-11T13:43:18-05:00"
+      "technical_signals": 0,
+      "time_ny": "2026-12-11T14:00:42-05:00"
     },
     "date": "2026-12-11",
     "symbols": {
       "AAPL": "nizky_relativny_objem",
-      "AMD": "nizky_relativny_objem",
+      "AMD": "bez_potvrdeneho_breakoutu",
       "AMZN": "nizky_relativny_objem",
       "GOOGL": "nizky_relativny_objem",
       "INTC": "nizky_relativny_objem",
-      "META": "order_submitted",
-      "MRVL": "bez_potvrdeneho_breakoutu",
-      "MSFT": "bez_potvrdeneho_breakoutu",
+      "META": "bez_potvrdeneho_breakoutu",
+      "MRVL": "nizky_relativny_objem",
+      "MSFT": "nizky_relativny_objem",
       "NVDA": "nizky_relativny_objem",
-      "TSLA": "TSLA: cena mimo signálu (0.562%)"
+      "TSLA": "bez_potvrdeneho_breakoutu"
     }
   },
   "trades": {
@@ -1328,10 +1328,10 @@
       "planned_risk": 3.664,
       "qty": 1,
       "reference_entry": 687.34,
-      "result_logged": false,
+      "result_logged": true,
       "side": "BUY",
       "signal_candle": "2026-12-11T13:35:00-05:00",
-      "status": "pending",
+      "status": "closed",
       "stop": 685.06,
       "submitted": "2026-12-11T18:42:54+00:00",
       "symbol": "META",
