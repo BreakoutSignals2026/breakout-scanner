@@ -1,0 +1,29 @@
+name: FAST inverse virtual checks (NO ORDERS)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - virtual_fast_inverse.py
+      - tests/test_fast_inverse.py
+      - .github/workflows/fast_inverse_virtual_check.yml
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Test independent trails, costs, partial fills and restart recovery
+        run: python -m unittest discover -s tests -p test_fast_inverse.py
+      - name: Read-only Alpaca collector smoke check (temporary results, no state push)
+        env:
+          ALPACA_API_KEY: ${{ secrets.ALPACA_API_KEY }}
+          ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
+        run: python -u virtual_fast_inverse.py
