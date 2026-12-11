@@ -1,14 +1,35 @@
 {
   "daily": {
-    "attempts": 0,
+    "attempts": 1,
     "closed": 0,
     "pnl_usd": 0.0
   },
   "date": "2026-12-11",
-  "seen": [],
+  "seen": [
+    "AG:2026-12-11T16:25:00+00:00:buy"
+  ],
   "symbols": {
     "AG": {
-      "phase": "watching"
+      "entry": 12.246117499999997,
+      "entry_bar": "2026-12-11T16:30:00+00:00",
+      "last_bar": "2026-12-11T16:30:00+00:00",
+      "phase": "open",
+      "qty": 11,
+      "signal": {
+        "bar_key": "2026-12-11T16:25:00+00:00",
+        "breakout_level": 12.23,
+        "breakout_percent": 0.24529844644316728,
+        "entry_close": 12.26,
+        "prior_avg_bar_notional_usd": 108189.09,
+        "quote_spread": 0.009999999999999787,
+        "quote_spread_pct": 0.08153281695882418,
+        "rel_volume": 1.7359610324169978,
+        "side": "buy",
+        "signal_bar_notional_usd": 190066.78,
+        "signal_bar_shares": 15503,
+        "signal_bar_trades": 47,
+        "symbol": "AG"
+      }
     },
     "CDE": {
       "phase": "watching"
