@@ -69,7 +69,7 @@
     "SNAP": "2026-12-10T17:55:00+00:00",
     "SOFI": "2026-12-10T15:55:00+00:00",
     "U": "2026-11-12T17:10:00+00:00",
-    "VALE": "2026-12-09T19:05:00+00:00"
+    "VALE": "2026-12-11T18:30:00+00:00"
   },
   "one_shot_paper_entry_attempted": "2026-10-21T18:02:15+00:00",
   "trades": {
@@ -562,21 +562,20 @@
       "symbol": "U"
     },
     "VALE": {
-      "bar_key": "2026-12-09T19:05:00+00:00",
-      "entry_cid": "FAST31E_VALE_12091905000000",
-      "entry_fill_price": 10.07,
-      "entry_filled_at": "2026-12-09T19:11:21.698778081Z",
-      "entry_order_id": "c6b13595-6537-4b16-b287-e9bb1d92f70d",
-      "exit_cid": "FAST31X_VALE_12091905000000",
-      "exit_order_id": "bac46c34-ecbc-4224-a240-c1350e68f948",
+      "bar_key": "2026-12-11T18:30:00+00:00",
+      "entry_cid": "FAST31E_VALE_12111830000000",
+      "entry_fill_price": 10.2,
+      "entry_filled_at": "2026-12-11T18:37:52.605484895Z",
+      "entry_order_id": "137aecec-21f3-42ed-ac93-29ae4485d7ec",
+      "exit_cid": "FAST31X_VALE_12111830000000",
+      "exit_order_id": "74bbdfca-196b-45a9-a71b-331be11a5c5a",
       "filled_qty": 22,
-      "realized_pnl": -2.42,
-      "reference_price": 10.07,
+      "reference_price": 10.2,
       "requested_qty": 22,
-      "side": "sell",
+      "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "closed",
-      "submitted_at": "2026-12-09T19:11:20+00:00",
+      "status": "protected",
+      "submitted_at": "2026-12-11T18:37:51+00:00",
       "symbol": "VALE"
     }
   },
