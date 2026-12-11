@@ -1458,3 +1458,8 @@
 {"timestamp": "2026-12-11T20:46:15+00:00", "action": "eod_close_submitted", "symbol": "HIMS", "qty": 18, "order_id": "fe1d924b-53c5-4d68-9c68-3616db33663f"}
 {"timestamp": "2026-12-11T20:46:16+00:00", "action": "eod_close_submitted", "symbol": "NOK", "qty": 30, "order_id": "44fcb907-11fe-4637-b718-bfd3533bedda"}
 {"timestamp": "2026-12-11T20:46:18+00:00", "action": "eod_close_submitted", "symbol": "RIVN", "qty": 19, "order_id": "f717aded-016c-4f10-83a5-6e8108b43c55"}
+{"timestamp": "2026-12-11T20:46:52+00:00", "action": "closed", "symbol": "AA", "entry": 35.59, "exit": 35.8, "qty": 6.0, "side": "sell", "pnl": -1.26, "pnl_pct": -0.59, "reason": "koniec seansy", "holding_seconds": 1906}
+{"timestamp": "2026-12-11T20:46:52+00:00", "action": "closed", "symbol": "BB", "entry": 10.58, "exit": 10.48, "qty": 15.0, "side": "sell", "pnl": 1.5, "pnl_pct": 0.945, "reason": "koniec seansy", "holding_seconds": 5761}
+{"timestamp": "2026-12-11T20:46:53+00:00", "action": "closed", "symbol": "HIMS", "entry": 13.02, "exit": 12.96, "qty": 18.0, "side": "sell", "pnl": 1.08, "pnl_pct": 0.461, "reason": "koniec seansy", "holding_seconds": 6323}
+{"timestamp": "2026-12-11T20:46:54+00:00", "action": "closed", "symbol": "NOK", "entry": 7.46, "exit": 7.49, "qty": 30.0, "side": "sell", "pnl": -0.9, "pnl_pct": -0.402, "reason": "koniec seansy", "holding_seconds": 11011}
+{"timestamp": "2026-12-11T20:46:55+00:00", "action": "closed", "symbol": "RIVN", "entry": 11.81, "exit": 11.89, "qty": 19.0, "side": "buy", "pnl": 1.52, "pnl_pct": 0.677, "reason": "koniec seansy", "holding_seconds": 7151}
