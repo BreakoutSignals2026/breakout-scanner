@@ -1,0 +1,49 @@
+name: FAST inverse virtual recovery (NO ORDERS)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/fast_inverse_virtual_recover.yml]
+permissions:
+  contents: write
+concurrency:
+  group: fast-scanner
+  cancel-in-progress: false
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Test real Alpaca short-side execution aliases
+        run: python -m unittest discover -s tests -p test_fast_inverse.py
+      - name: Recover missed virtual lots and prices using GET only
+        env:
+          ALPACA_API_KEY: ${{ secrets.ALPACA_API_KEY }}
+          ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
+        run: python -u virtual_fast_inverse.py
+      - name: Save authoritative recovered virtual state only
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add virtual_fast_inverse_state_v1.json virtual_fast_inverse_results_v1.csv virtual_fast_inverse_summary_v1.json
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m "Recover FAST inverse virtual fills and independent exits"
+          for attempt in 1 2 3 4 5; do
+            git pull --no-rebase -X ours origin main
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            sleep 3
+          done
+          exit 1

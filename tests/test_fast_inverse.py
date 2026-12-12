@@ -52,6 +52,19 @@ class InverseTests(unittest.TestCase):
         self.ingest([activity("unrelated", "micro")])
         self.assertNotIn("unrelated", self.state["books"]["inverse"]["positions"])
 
+    def test_real_alpaca_sell_short_activity_and_buy_to_cover(self):
+        self.order["side"] = "sell"
+        self.ingest([activity(side="sell_short")])
+        self.assertEqual(self.state["books"]["inverse"]["positions"]["fill1"]["side"], "buy")
+        close_order = {"client_order_id": CID.replace("FAST31E_", "FAST31X_"), "side": "buy", "symbol": "TEST"}
+        with patch.object(sim, "get", return_value=close_order):
+            sim.ingest(self.state, [activity("cover", "exit", "buy_to_cover", "3", "99", "2026-12-11T15:10:00Z")], self.local)
+        self.assertEqual(sim.summaries(self.state)["days"]["2026-12-11"]["actual_fast"]["realized_gross_pnl_closed_orders"], 3)
+
+    def test_unknown_execution_side_is_not_silently_inverted(self):
+        with self.assertRaises(ValueError):
+            sim.normalized_side("unexpected")
+
     def test_restart_dedupe_and_partial_fill_lots(self):
         self.ingest()
         self.state = json.loads(json.dumps(self.state))

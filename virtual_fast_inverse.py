@@ -30,6 +30,15 @@ def dt(value):
     return t.astimezone(timezone.utc)
 
 
+def normalized_side(value):
+    # Alpaca activity sides distinguish a short sale from an ordinary sale,
+    # while the corresponding order uses side="sell" for both.
+    aliases = {"buy": "buy", "buy_to_cover": "buy", "sell": "sell", "sell_short": "sell"}
+    if value not in aliases:
+        raise ValueError("Unknown Alpaca execution side")
+    return aliases[value]
+
+
 def get(url, params=None):
     """The only network primitive. No broker mutation methods are supported."""
     key = os.environ.get("ALPACA_API_KEY") or os.environ["APCA_API_KEY_ID"]
@@ -138,8 +147,8 @@ def ingest(state, fills, source_state):
             if not all(math.isfinite(x) and x > 0 for x in (qty, price)):
                 raise ValueError("Invalid FAST fill")
             if cid.startswith("FAST31E_"):
-                side = order["side"]
-                if side not in ("buy", "sell") or fill["side"] != side:
+                side = normalized_side(order["side"])
+                if normalized_side(fill["side"]) != side:
                     raise ValueError("Inconsistent entry side")
                 spread, source = spread_for(order, price, source_state)
                 mid = price - spread / 2 if side == "buy" else price + spread / 2
@@ -168,7 +177,7 @@ def ingest(state, fills, source_state):
     for parent, fill, qty, price, t in closing:
         if parent in state["sources"]:
             source_order = state["sources"][parent]
-            if fill["side"] == source_order["side"]:
+            if normalized_side(fill["side"]) == source_order["side"]:
                 raise ValueError("Inconsistent closing side")
             source_order["exits"].append({"id": fill["id"], "qty": qty, "price": price, "time": t.isoformat()})
     state["seen"] = sorted(seen)
