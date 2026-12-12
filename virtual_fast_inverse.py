@@ -250,6 +250,8 @@ def virtual_summary(state, day, book):
 
 def summaries(state):
     out = {"started_at": state["started_at"], "updated_at": state.get("updated_at"), "days": {}}
+    if state.get("recovery_events"):
+        out["recovery_events"] = state["recovery_events"]
     for day in sorted({s["day"] for s in state["sources"].values()}):
         actual = []
         source_qty = 0

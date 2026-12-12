@@ -65,6 +65,11 @@ class InverseTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             sim.normalized_side("unexpected")
 
+    def test_reconstruction_audit_remains_visible_in_summary(self):
+        event = {"day": "2026-12-11", "reason": "collector interruption"}
+        self.state["recovery_events"] = [event]
+        self.assertEqual(sim.summaries(self.state)["recovery_events"], [event])
+
     def test_restart_dedupe_and_partial_fill_lots(self):
         self.ingest()
         self.state = json.loads(json.dumps(self.state))

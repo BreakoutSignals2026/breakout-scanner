@@ -18,7 +18,7 @@
           "missing_minutes": 41,
           "net_pnl": 3.1381200000000096,
           "partial_entry_minute_excluded": true,
-          "qty": 24.0,
+          "qty": 24,
           "reason": "session_exit",
           "reference": 9.325,
           "side": "sell",
@@ -43,7 +43,7 @@
           "missing_minutes": 10,
           "net_pnl": -0.11472310000000661,
           "partial_entry_minute_excluded": true,
-          "qty": 2.0,
+          "qty": 2,
           "reason": "trailing_stop_1.2pct",
           "reference": 10.475000000000001,
           "side": "buy",
@@ -68,7 +68,7 @@
           "missing_minutes": 24,
           "net_pnl": 3.8204549999999666,
           "partial_entry_minute_excluded": true,
-          "qty": 18.0,
+          "qty": 18,
           "reason": "session_exit",
           "reference": 12.875,
           "side": "sell",
@@ -93,7 +93,7 @@
           "missing_minutes": 18,
           "net_pnl": 0.6750575000000063,
           "partial_entry_minute_excluded": true,
-          "qty": 1.0,
+          "qty": 1,
           "reason": "session_exit",
           "reference": 30.305,
           "side": "sell",
@@ -118,7 +118,7 @@
           "missing_minutes": 1,
           "net_pnl": -0.6168175000000097,
           "partial_entry_minute_excluded": true,
-          "qty": 13.0,
+          "qty": 13,
           "reason": "trailing_stop_1.2pct",
           "reference": 12.455,
           "side": "buy",
@@ -143,7 +143,7 @@
           "missing_minutes": 1,
           "net_pnl": -0.2372375000000037,
           "partial_entry_minute_excluded": true,
-          "qty": 5.0,
+          "qty": 5,
           "reason": "trailing_stop_1.2pct",
           "reference": 12.455,
           "side": "buy",
@@ -168,7 +168,7 @@
           "missing_minutes": 0,
           "net_pnl": -1.2919463199999865,
           "partial_entry_minute_excluded": true,
-          "qty": 7.0,
+          "qty": 7,
           "reason": "trailing_stop_1.2pct",
           "reference": 22.145,
           "side": "buy",
@@ -193,7 +193,7 @@
           "missing_minutes": 0,
           "net_pnl": -0.5536912799999942,
           "partial_entry_minute_excluded": true,
-          "qty": 3.0,
+          "qty": 3,
           "reason": "trailing_stop_1.2pct",
           "reference": 22.145,
           "side": "buy",
@@ -218,7 +218,7 @@
           "missing_minutes": 23,
           "net_pnl": -0.2745417000000008,
           "partial_entry_minute_excluded": true,
-          "qty": 2.0,
+          "qty": 2,
           "reason": "trailing_stop_1.2pct",
           "reference": 9.025,
           "side": "buy",
@@ -243,7 +243,7 @@
           "missing_minutes": 23,
           "net_pnl": -0.6863542500000019,
           "partial_entry_minute_excluded": true,
-          "qty": 5.0,
+          "qty": 5,
           "reason": "trailing_stop_1.2pct",
           "reference": 9.025,
           "side": "buy",
@@ -268,7 +268,7 @@
           "missing_minutes": 51,
           "net_pnl": -0.0074749999999987795,
           "partial_entry_minute_excluded": true,
-          "qty": 1.0,
+          "qty": 1,
           "reason": "late_session_exit_data_gap",
           "reference": 7.465,
           "side": "buy",
@@ -293,7 +293,7 @@
           "missing_minutes": 51,
           "net_pnl": -0.09717499999998414,
           "partial_entry_minute_excluded": true,
-          "qty": 13.0,
+          "qty": 13,
           "reason": "late_session_exit_data_gap",
           "reference": 7.465,
           "side": "buy",
@@ -318,7 +318,7 @@
           "missing_minutes": 51,
           "net_pnl": -0.11959999999998047,
           "partial_entry_minute_excluded": true,
-          "qty": 16.0,
+          "qty": 16,
           "reason": "late_session_exit_data_gap",
           "reference": 7.465,
           "side": "buy",
@@ -343,7 +343,7 @@
           "missing_minutes": 5,
           "net_pnl": 3.7642499999999837,
           "partial_entry_minute_excluded": true,
-          "qty": 5.0,
+          "qty": 5,
           "reason": "session_exit",
           "reference": 17.549999999999997,
           "side": "sell",
@@ -368,7 +368,7 @@
           "missing_minutes": 5,
           "net_pnl": 5.269949999999977,
           "partial_entry_minute_excluded": true,
-          "qty": 7.0,
+          "qty": 7,
           "reason": "session_exit",
           "reference": 17.549999999999997,
           "side": "sell",
@@ -393,7 +393,7 @@
           "missing_minutes": 18,
           "net_pnl": 1.825668459999989,
           "partial_entry_minute_excluded": true,
-          "qty": 14.0,
+          "qty": 14,
           "reason": "trailing_stop_1.2pct",
           "reference": 9.455,
           "side": "sell",
@@ -418,7 +418,7 @@
           "missing_minutes": 21,
           "net_pnl": 1.8669749999999528,
           "partial_entry_minute_excluded": true,
-          "qty": 22.0,
+          "qty": 22,
           "reason": "session_exit",
           "reference": 10.194999999999999,
           "side": "sell",
@@ -443,7 +443,7 @@
           "missing_minutes": 3,
           "net_pnl": -1.46960744000001,
           "partial_entry_minute_excluded": true,
-          "qty": 19.0,
+          "qty": 19,
           "reason": "trailing_stop_1.2pct",
           "reference": 11.805,
           "side": "sell",
@@ -468,7 +468,7 @@
           "missing_minutes": 17,
           "net_pnl": -0.7039799999999888,
           "partial_entry_minute_excluded": true,
-          "qty": 8.0,
+          "qty": 8,
           "reason": "session_exit",
           "reference": 13.025,
           "side": "buy",
@@ -493,7 +493,7 @@
           "missing_minutes": 17,
           "net_pnl": -0.8799749999999861,
           "partial_entry_minute_excluded": true,
-          "qty": 10.0,
+          "qty": 10,
           "reason": "session_exit",
           "reference": 13.025,
           "side": "buy",
@@ -518,7 +518,7 @@
           "missing_minutes": 13,
           "net_pnl": -0.8131950000000123,
           "partial_entry_minute_excluded": true,
-          "qty": 6.0,
+          "qty": 6,
           "reason": "trailing_stop_1.2pct",
           "reference": 10.585,
           "side": "buy",
@@ -543,7 +543,7 @@
           "missing_minutes": 13,
           "net_pnl": -1.2197925000000185,
           "partial_entry_minute_excluded": true,
-          "qty": 9.0,
+          "qty": 9,
           "reason": "trailing_stop_1.2pct",
           "reference": 10.585,
           "side": "buy",
@@ -568,7 +568,7 @@
           "missing_minutes": 3,
           "net_pnl": -0.3020099999999934,
           "partial_entry_minute_excluded": true,
-          "qty": 6.0,
+          "qty": 6,
           "reason": "session_exit",
           "reference": 10.34,
           "side": "buy",
@@ -593,7 +593,7 @@
           "missing_minutes": 3,
           "net_pnl": -0.7046899999999846,
           "partial_entry_minute_excluded": true,
-          "qty": 14.0,
+          "qty": 14,
           "reason": "session_exit",
           "reference": 10.34,
           "side": "buy",
@@ -618,7 +618,7 @@
           "missing_minutes": 3,
           "net_pnl": 0.6558750000000395,
           "partial_entry_minute_excluded": true,
-          "qty": 6.0,
+          "qty": 6,
           "reason": "session_exit",
           "reference": 35.6,
           "side": "buy",
@@ -643,7 +643,7 @@
           "missing_minutes": 4,
           "net_pnl": 0.7849000000000487,
           "partial_entry_minute_excluded": true,
-          "qty": 40.0,
+          "qty": 40,
           "reason": "session_exit",
           "reference": 5.3549999999999995,
           "side": "buy",
@@ -673,7 +673,7 @@
           "missing_minutes": 2,
           "net_pnl": -2.0845492799999956,
           "partial_entry_minute_excluded": true,
-          "qty": 24.0,
+          "qty": 24,
           "reason": "trailing_stop_1.2pct",
           "reference": 9.325,
           "side": "buy",
@@ -698,7 +698,7 @@
           "missing_minutes": 21,
           "net_pnl": 0.039100000000000815,
           "partial_entry_minute_excluded": true,
-          "qty": 2.0,
+          "qty": 2,
           "reason": "trailing_stop_1.2pct",
           "reference": 10.475000000000001,
           "side": "sell",
@@ -723,7 +723,7 @@
           "missing_minutes": 10,
           "net_pnl": -3.2904000000000093,
           "partial_entry_minute_excluded": true,
-          "qty": 18.0,
+          "qty": 18,
           "reason": "trailing_stop_1.2pct",
           "reference": 12.875,
           "side": "buy",
@@ -748,7 +748,7 @@
           "missing_minutes": 1,
           "net_pnl": -0.4051274999999974,
           "partial_entry_minute_excluded": true,
-          "qty": 1.0,
+          "qty": 1,
           "reason": "trailing_stop_1.2pct",
           "reference": 30.305,
           "side": "buy",
@@ -773,7 +773,7 @@
           "missing_minutes": 1,
           "net_pnl": 0.13502332999998223,
           "partial_entry_minute_excluded": true,
-          "qty": 13.0,
+          "qty": 13,
           "reason": "trailing_stop_1.2pct",
           "reference": 12.455,
           "side": "sell",
@@ -798,7 +798,7 @@
           "missing_minutes": 1,
           "net_pnl": 0.051932049999993166,
           "partial_entry_minute_excluded": true,
-          "qty": 5.0,
+          "qty": 5,
           "reason": "trailing_stop_1.2pct",
           "reference": 12.455,
           "side": "sell",
@@ -823,7 +823,7 @@
           "missing_minutes": 0,
           "net_pnl": -0.7368658500000114,
           "partial_entry_minute_excluded": true,
-          "qty": 7.0,
+          "qty": 7,
           "reason": "trailing_stop_1.2pct",
           "reference": 22.145,
           "side": "sell",
@@ -848,7 +848,7 @@
           "missing_minutes": 0,
           "net_pnl": -0.3157996500000049,
           "partial_entry_minute_excluded": true,
-          "qty": 3.0,
+          "qty": 3,
           "reason": "trailing_stop_1.2pct",
           "reference": 22.145,
           "side": "sell",
@@ -873,7 +873,7 @@
           "missing_minutes": 42,
           "net_pnl": 0.514996379999999,
           "partial_entry_minute_excluded": true,
-          "qty": 2.0,
+          "qty": 2,
           "reason": "trailing_stop_1.2pct",
           "reference": 9.025,
           "side": "sell",
@@ -898,7 +898,7 @@
           "missing_minutes": 42,
           "net_pnl": 1.2874909499999976,
           "partial_entry_minute_excluded": true,
-          "qty": 5.0,
+          "qty": 5,
           "reason": "trailing_stop_1.2pct",
           "reference": 9.025,
           "side": "sell",
@@ -923,7 +923,7 @@
           "missing_minutes": 51,
           "net_pnl": -0.047474999999999705,
           "partial_entry_minute_excluded": true,
-          "qty": 1.0,
+          "qty": 1,
           "reason": "late_session_exit_data_gap",
           "reference": 7.465,
           "side": "sell",
@@ -948,7 +948,7 @@
           "missing_minutes": 51,
           "net_pnl": -0.6171749999999961,
           "partial_entry_minute_excluded": true,
-          "qty": 13.0,
+          "qty": 13,
           "reason": "late_session_exit_data_gap",
           "reference": 7.465,
           "side": "sell",
@@ -973,7 +973,7 @@
           "missing_minutes": 51,
           "net_pnl": -0.7595999999999953,
           "partial_entry_minute_excluded": true,
-          "qty": 16.0,
+          "qty": 16,
           "reason": "late_session_exit_data_gap",
           "reference": 7.465,
           "side": "sell",
@@ -998,7 +998,7 @@
           "missing_minutes": 1,
           "net_pnl": -1.0433469999999823,
           "partial_entry_minute_excluded": true,
-          "qty": 5.0,
+          "qty": 5,
           "reason": "trailing_stop_1.2pct",
           "reference": 17.549999999999997,
           "side": "buy",
@@ -1023,7 +1023,7 @@
           "missing_minutes": 1,
           "net_pnl": -1.4606857999999752,
           "partial_entry_minute_excluded": true,
-          "qty": 7.0,
+          "qty": 7,
           "reason": "trailing_stop_1.2pct",
           "reference": 17.549999999999997,
           "side": "buy",
@@ -1048,7 +1048,7 @@
           "missing_minutes": 5,
           "net_pnl": -1.2519500000000323,
           "partial_entry_minute_excluded": true,
-          "qty": 14.0,
+          "qty": 14,
           "reason": "trailing_stop_1.2pct",
           "reference": 9.455,
           "side": "buy",
@@ -1073,7 +1073,7 @@
           "missing_minutes": 16,
           "net_pnl": -1.9836299999999814,
           "partial_entry_minute_excluded": true,
-          "qty": 22.0,
+          "qty": 22,
           "reason": "trailing_stop_1.2pct",
           "reference": 10.194999999999999,
           "side": "buy",
@@ -1098,7 +1098,7 @@
           "missing_minutes": 3,
           "net_pnl": 1.5796125000000187,
           "partial_entry_minute_excluded": true,
-          "qty": 19.0,
+          "qty": 19,
           "reason": "session_exit",
           "reference": 11.805,
           "side": "buy",
@@ -1123,7 +1123,7 @@
           "missing_minutes": 17,
           "net_pnl": 0.17602000000000656,
           "partial_entry_minute_excluded": true,
-          "qty": 8.0,
+          "qty": 8,
           "reason": "session_exit",
           "reference": 13.025,
           "side": "sell",
@@ -1148,7 +1148,7 @@
           "missing_minutes": 17,
           "net_pnl": 0.22002500000000821,
           "partial_entry_minute_excluded": true,
-          "qty": 10.0,
+          "qty": 10,
           "reason": "session_exit",
           "reference": 13.025,
           "side": "sell",
@@ -1173,7 +1173,7 @@
           "missing_minutes": 18,
           "net_pnl": 0.506835000000001,
           "partial_entry_minute_excluded": true,
-          "qty": 6.0,
+          "qty": 6,
           "reason": "session_exit",
           "reference": 10.585,
           "side": "sell",
@@ -1198,7 +1198,7 @@
           "missing_minutes": 18,
           "net_pnl": 0.7602525000000017,
           "partial_entry_minute_excluded": true,
-          "qty": 9.0,
+          "qty": 9,
           "reason": "session_exit",
           "reference": 10.585,
           "side": "sell",
@@ -1223,7 +1223,7 @@
           "missing_minutes": 3,
           "net_pnl": -0.5008893599999964,
           "partial_entry_minute_excluded": true,
-          "qty": 6.0,
+          "qty": 6,
           "reason": "trailing_stop_1.2pct",
           "reference": 10.34,
           "side": "sell",
@@ -1248,7 +1248,7 @@
           "missing_minutes": 3,
           "net_pnl": -1.1687418399999916,
           "partial_entry_minute_excluded": true,
-          "qty": 14.0,
+          "qty": 14,
           "reason": "trailing_stop_1.2pct",
           "reference": 10.34,
           "side": "sell",
@@ -1273,7 +1273,7 @@
           "missing_minutes": 3,
           "net_pnl": -1.4441249999999264,
           "partial_entry_minute_excluded": true,
-          "qty": 6.0,
+          "qty": 6,
           "reason": "session_exit",
           "reference": 35.6,
           "side": "sell",
@@ -1298,7 +1298,7 @@
           "missing_minutes": 4,
           "net_pnl": -3.585885199999987,
           "partial_entry_minute_excluded": true,
-          "qty": 40.0,
+          "qty": 40,
           "reason": "trailing_stop_1.2pct",
           "reference": 5.3549999999999995,
           "side": "sell",
@@ -1613,7 +1613,7 @@
         {
           "id": "20261211151430906::71c3a4e9-1cc4-41c8-8595-8aed1a5c6ae4",
           "price": 35.59,
-          "qty": 6.0,
+          "qty": 6,
           "time": "2026-12-11T20:14:30.906923+00:00"
         }
       ],
@@ -1621,13 +1621,13 @@
         {
           "id": "20261211154614108::bd061a66-577b-4596-a343-de2e116b97f5",
           "price": 35.8,
-          "qty": 2.0,
+          "qty": 2,
           "time": "2026-12-11T20:46:14.108096+00:00"
         },
         {
           "id": "20261211154616442::097ed45d-4cf2-4a42-97e9-85d0000f6d85",
           "price": 35.8,
-          "qty": 4.0,
+          "qty": 4,
           "time": "2026-12-11T20:46:16.442779+00:00"
         }
       ],
@@ -1640,13 +1640,13 @@
         {
           "id": "20261211141017721::92e33168-1950-4f7a-ad77-200c7e118a85",
           "price": 10.58,
-          "qty": 6.0,
+          "qty": 6,
           "time": "2026-12-11T19:10:17.721552+00:00"
         },
         {
           "id": "20261211141018593::cdff97ff-bb83-434f-8804-5987dde163f5",
           "price": 10.58,
-          "qty": 9.0,
+          "qty": 9,
           "time": "2026-12-11T19:10:18.593865+00:00"
         }
       ],
@@ -1654,19 +1654,19 @@
         {
           "id": "20261211154616912::60dbc057-c726-431c-b610-c0b492782e54",
           "price": 10.48,
-          "qty": 11.0,
+          "qty": 11,
           "time": "2026-12-11T20:46:16.912399+00:00"
         },
         {
           "id": "20261211154617613::69770472-3d09-421a-98be-3653a08e77f7",
           "price": 10.48,
-          "qty": 1.0,
+          "qty": 1,
           "time": "2026-12-11T20:46:17.613894+00:00"
         },
         {
           "id": "20261211154619482::deb62530-f68e-4fa9-818b-ffe1ed7aaad8",
           "price": 10.48,
-          "qty": 3.0,
+          "qty": 3,
           "time": "2026-12-11T20:46:19.482566+00:00"
         }
       ],
@@ -1679,7 +1679,7 @@
         {
           "id": "20261211114247580::3dcf1641-f95b-4fd0-9b3d-554361ac0b58",
           "price": 30.31,
-          "qty": 1.0,
+          "qty": 1,
           "time": "2026-12-11T16:42:47.580973+00:00"
         }
       ],
@@ -1687,7 +1687,7 @@
         {
           "id": "20261211122539696::9cf0f9b3-80d5-473b-8a8f-4657e8f7f2dd",
           "price": 29.96,
-          "qty": 1.0,
+          "qty": 1,
           "time": "2026-12-11T17:25:39.696540+00:00"
         }
       ],
@@ -1700,7 +1700,7 @@
         {
           "id": "20261211111519264::b55e9e96-edb0-4d1f-89d6-91dc683a5586",
           "price": 10.47,
-          "qty": 2.0,
+          "qty": 2,
           "time": "2026-12-11T16:15:19.264470+00:00"
         }
       ],
@@ -1708,13 +1708,13 @@
         {
           "id": "20261211140023294::df37e165-6550-4e30-b0df-f9abae8a4f39",
           "price": 10.41,
-          "qty": 1.0,
+          "qty": 1,
           "time": "2026-12-11T19:00:23.294156+00:00"
         },
         {
           "id": "20261211140024461::0bb36818-f2e4-4748-b12c-4c341b39504b",
           "price": 10.41,
-          "qty": 1.0,
+          "qty": 1,
           "time": "2026-12-11T19:00:24.461905+00:00"
         }
       ],
@@ -1727,13 +1727,13 @@
         {
           "id": "20261211120124078::3cb119b0-0e8b-4937-9d28-e255a82aa3e6",
           "price": 22.13,
-          "qty": 7.0,
+          "qty": 7,
           "time": "2026-12-11T17:01:24.078560+00:00"
         },
         {
           "id": "20261211120125396::8a419942-31c5-4e9b-9d89-9ee864459d24",
           "price": 22.13,
-          "qty": 3.0,
+          "qty": 3,
           "time": "2026-12-11T17:01:25.396129+00:00"
         }
       ],
@@ -1741,7 +1741,7 @@
         {
           "id": "20261211121526316::2ef24735-d8d8-4373-bcef-356471ccfa26",
           "price": 22.2,
-          "qty": 10.0,
+          "qty": 10,
           "time": "2026-12-11T17:15:26.316427+00:00"
         }
       ],
@@ -1754,13 +1754,13 @@
         {
           "id": "20261211140058140::c7bc7ffd-05bc-40ab-a820-eb880f952f62",
           "price": 13.02,
-          "qty": 8.0,
+          "qty": 8,
           "time": "2026-12-11T19:00:58.140690+00:00"
         },
         {
           "id": "20261211140059057::9b7cfcad-6f3a-421c-bd1c-6e04394471e6",
           "price": 13.02,
-          "qty": 10.0,
+          "qty": 10,
           "time": "2026-12-11T19:00:59.057349+00:00"
         }
       ],
@@ -1768,25 +1768,25 @@
         {
           "id": "20261211154618119::e7a3cc7b-f29f-4df9-b0e5-3eed993f4ecd",
           "price": 12.96,
-          "qty": 1.0,
+          "qty": 1,
           "time": "2026-12-11T20:46:18.119548+00:00"
         },
         {
           "id": "20261211154618657::14efacea-848f-4f19-9499-ac141e3f78ed",
           "price": 12.96,
-          "qty": 9.0,
+          "qty": 9,
           "time": "2026-12-11T20:46:18.657046+00:00"
         },
         {
           "id": "20261211154621209::514cb031-8780-44d5-b67e-2e2503e52882",
           "price": 12.96,
-          "qty": 6.0,
+          "qty": 6,
           "time": "2026-12-11T20:46:21.209242+00:00"
         },
         {
           "id": "20261211154621769::b5bddc32-a60b-45b5-8a85-e38a6238a579",
           "price": 12.96,
-          "qty": 2.0,
+          "qty": 2,
           "time": "2026-12-11T20:46:21.769096+00:00"
         }
       ],
@@ -1799,13 +1799,13 @@
         {
           "id": "20261211115200336::247f9775-3fc6-482f-8a47-02a74cb12e71",
           "price": 12.45,
-          "qty": 13.0,
+          "qty": 13,
           "time": "2026-12-11T16:52:00.336019+00:00"
         },
         {
           "id": "20261211115200818::38bf0d03-65fc-4126-9d41-769d1baabb76",
           "price": 12.45,
-          "qty": 5.0,
+          "qty": 5,
           "time": "2026-12-11T16:52:00.818348+00:00"
         }
       ],
@@ -1813,25 +1813,25 @@
         {
           "id": "20261211121008501::7edaf3ee-74e1-4ae5-a3f8-9b7fde3e4ada",
           "price": 12.59,
-          "qty": 3.0,
+          "qty": 3,
           "time": "2026-12-11T17:10:08.501841+00:00"
         },
         {
           "id": "20261211121009177::5f90b878-3268-4eff-8477-ab6ad28680ea",
           "price": 12.59,
-          "qty": 7.0,
+          "qty": 7,
           "time": "2026-12-11T17:10:09.177302+00:00"
         },
         {
           "id": "20261211121010475::99443b88-e503-4ada-9d59-8390f87f1f50",
           "price": 12.59,
-          "qty": 7.0,
+          "qty": 7,
           "time": "2026-12-11T17:10:10.475546+00:00"
         },
         {
           "id": "20261211121011423::b931b965-e73d-46c5-84da-f970bd781754",
           "price": 12.58,
-          "qty": 1.0,
+          "qty": 1,
           "time": "2026-12-11T17:10:11.423243+00:00"
         }
       ],
@@ -1844,7 +1844,7 @@
         {
           "id": "20261211132838262::c4bdef54-a9ca-4e14-a89a-18053c67fc19",
           "price": 9.46,
-          "qty": 14.0,
+          "qty": 14,
           "time": "2026-12-11T18:28:38.262228+00:00"
         }
       ],
@@ -1852,19 +1852,19 @@
         {
           "id": "20261211140843834::8b987f86-e5eb-4d5b-83bf-cffc064b11be",
           "price": 9.4,
-          "qty": 6.0,
+          "qty": 6,
           "time": "2026-12-11T19:08:43.834949+00:00"
         },
         {
           "id": "20261211140844437::42e7bf75-8993-45e4-967b-c30e9e0a7a3a",
           "price": 9.41,
-          "qty": 4.0,
+          "qty": 4,
           "time": "2026-12-11T19:08:44.437545+00:00"
         },
         {
           "id": "20261211140845291::9670cabe-d199-4f4b-86a0-8e7b0fdebffe",
           "price": 9.41,
-          "qty": 4.0,
+          "qty": 4,
           "time": "2026-12-11T19:08:45.291316+00:00"
         }
       ],
@@ -1877,19 +1877,19 @@
         {
           "id": "20261211124248625::ec76d039-1250-440b-b62c-69120a22ce01",
           "price": 7.46,
-          "qty": 1.0,
+          "qty": 1,
           "time": "2026-12-11T17:42:48.625984+00:00"
         },
         {
           "id": "20261211124249610::299f5c78-a77d-463f-861f-3170298d3c05",
           "price": 7.46,
-          "qty": 13.0,
+          "qty": 13,
           "time": "2026-12-11T17:42:49.610247+00:00"
         },
         {
           "id": "20261211124250156::e2ccddde-5eff-4920-ada5-56e44bb2c87f",
           "price": 7.46,
-          "qty": 16.0,
+          "qty": 16,
           "time": "2026-12-11T17:42:50.156277+00:00"
         }
       ],
@@ -1897,25 +1897,25 @@
         {
           "id": "20261211154617797::cc5ebae1-f846-4e01-8e9b-3e193e857e0a",
           "price": 7.49,
-          "qty": 4.0,
+          "qty": 4,
           "time": "2026-12-11T20:46:17.797777+00:00"
         },
         {
           "id": "20261211154619642::c4217b52-44eb-426f-bb3d-741e4184db8c",
           "price": 7.49,
-          "qty": 13.0,
+          "qty": 13,
           "time": "2026-12-11T20:46:19.642919+00:00"
         },
         {
           "id": "20261211154620887::e31f3037-54ee-4616-8537-04e075039d57",
           "price": 7.49,
-          "qty": 8.0,
+          "qty": 8,
           "time": "2026-12-11T20:46:20.887047+00:00"
         },
         {
           "id": "20261211154621477::bad432dc-46b7-4fda-a111-2a48af445da6",
           "price": 7.49,
-          "qty": 5.0,
+          "qty": 5,
           "time": "2026-12-11T20:46:21.477050+00:00"
         }
       ],
@@ -1928,7 +1928,7 @@
         {
           "id": "20261211113809466::b0d8c84b-dc39-44bf-a23d-0258ac911b8e",
           "price": 12.88,
-          "qty": 18.0,
+          "qty": 18,
           "time": "2026-12-11T16:38:09.466038+00:00"
         }
       ],
@@ -1936,25 +1936,25 @@
         {
           "id": "20261211130147142::a3d49668-9dc5-4d30-b67e-4d217078fc98",
           "price": 12.73,
-          "qty": 6.0,
+          "qty": 6,
           "time": "2026-12-11T18:01:47.142006+00:00"
         },
         {
           "id": "20261211130148449::7d769346-7986-420a-a5e0-8391d9a88046",
           "price": 12.73,
-          "qty": 5.0,
+          "qty": 5,
           "time": "2026-12-11T18:01:48.449817+00:00"
         },
         {
           "id": "20261211130148711::ec86c9d1-0911-4f7d-8325-b22fb3e34c48",
           "price": 12.73,
-          "qty": 6.0,
+          "qty": 6,
           "time": "2026-12-11T18:01:48.711065+00:00"
         },
         {
           "id": "20261211130149630::4fc4106f-d2f3-4b17-a89b-900c41f46bd7",
           "price": 12.73,
-          "qty": 1.0,
+          "qty": 1,
           "time": "2026-12-11T18:01:49.630937+00:00"
         }
       ],
@@ -1967,7 +1967,7 @@
         {
           "id": "20261211105226670::4bfdb2e3-e83f-4a3d-889f-dd7b333c272d",
           "price": 9.33,
-          "qty": 24.0,
+          "qty": 24,
           "time": "2026-12-11T15:52:26.670099+00:00"
         }
       ],
@@ -1975,7 +1975,7 @@
         {
           "id": "20261211122225419::239b399c-2515-4396-8270-e0ebf058713a",
           "price": 9.27,
-          "qty": 24.0,
+          "qty": 24,
           "time": "2026-12-11T17:22:25.419740+00:00"
         }
       ],
@@ -1988,13 +1988,13 @@
         {
           "id": "20261211122426093::e60eb471-e42c-4e91-b0d5-e4fb07135ca2",
           "price": 9.02,
-          "qty": 2.0,
+          "qty": 2,
           "time": "2026-12-11T17:24:26.093487+00:00"
         },
         {
           "id": "20261211122426982::33dd0dc5-bc82-4e0d-b200-51d9e4c61f39",
           "price": 9.02,
-          "qty": 5.0,
+          "qty": 5,
           "time": "2026-12-11T17:24:26.982211+00:00"
         }
       ],
@@ -2002,7 +2002,7 @@
         {
           "id": "20261211152047019::c07743ab-9cb2-40c5-a95b-933e59d1f3ef",
           "price": 8.77,
-          "qty": 7.0,
+          "qty": 7,
           "time": "2026-12-11T20:20:47.019351+00:00"
         }
       ],
@@ -2015,13 +2015,13 @@
         {
           "id": "20261211144656812::e3faf79a-c9e8-41c1-9697-690d4d5d139e",
           "price": 10.33,
-          "qty": 6.0,
+          "qty": 6,
           "time": "2026-12-11T19:46:56.812946+00:00"
         },
         {
           "id": "20261211144657450::baa2ba36-400f-4926-ad69-3bc79cd99404",
           "price": 10.33,
-          "qty": 14.0,
+          "qty": 14,
           "time": "2026-12-11T19:46:57.450264+00:00"
         }
       ],
@@ -2029,13 +2029,13 @@
         {
           "id": "20261211152055879::c6aa3215-1dcc-4640-b0f5-b19d419fa2a3",
           "price": 10.41,
-          "qty": 18.0,
+          "qty": 18,
           "time": "2026-12-11T20:20:55.879188+00:00"
         },
         {
           "id": "20261211152056457::a71a97c5-3220-46a6-a652-7bcdef4f6f67",
           "price": 10.41,
-          "qty": 2.0,
+          "qty": 2,
           "time": "2026-12-11T20:20:56.457281+00:00"
         }
       ],
@@ -2048,13 +2048,13 @@
         {
           "id": "20261211130542614::5f888618-51f3-418d-94cc-3225fd7c7a0d",
           "price": 17.56,
-          "qty": 5.0,
+          "qty": 5,
           "time": "2026-12-11T18:05:42.614819+00:00"
         },
         {
           "id": "20261211130543314::543164cb-eaa6-428a-8e54-eed4a1d75b17",
           "price": 17.56,
-          "qty": 7.0,
+          "qty": 7,
           "time": "2026-12-11T18:05:43.314865+00:00"
         }
       ],
@@ -2062,7 +2062,7 @@
         {
           "id": "20261211132244091::b1b1085d-8ba0-4467-a145-eca05eb9a737",
           "price": 17.39,
-          "qty": 12.0,
+          "qty": 12,
           "time": "2026-12-11T18:22:44.091079+00:00"
         }
       ],
@@ -2075,7 +2075,7 @@
         {
           "id": "20261211134708442::dbabfcfe-3853-4aea-99ae-088b2ca2351d",
           "price": 11.81,
-          "qty": 19.0,
+          "qty": 19,
           "time": "2026-12-11T18:47:08.442797+00:00"
         }
       ],
@@ -2083,7 +2083,7 @@
         {
           "id": "20261211154619616::0b5830ea-2b59-4a12-bbfe-8cc35a12d8c8",
           "price": 11.89,
-          "qty": 19.0,
+          "qty": 19,
           "time": "2026-12-11T20:46:19.616779+00:00"
         }
       ],
@@ -2096,7 +2096,7 @@
         {
           "id": "20261211151912972::1675adb8-09b8-44ed-8291-040076445427",
           "price": 5.35,
-          "qty": 40.0,
+          "qty": 40,
           "time": "2026-12-11T20:19:12.972237+00:00"
         }
       ],
@@ -2104,19 +2104,19 @@
         {
           "id": "20261211153707583::22c7ecaf-7695-4d84-a0a5-74ef56381381",
           "price": 5.42,
-          "qty": 23.0,
+          "qty": 23,
           "time": "2026-12-11T20:37:07.583519+00:00"
         },
         {
           "id": "20261211153708055::8a57ebde-db14-4655-9531-c6a08651e4e6",
           "price": 5.42,
-          "qty": 16.0,
+          "qty": 16,
           "time": "2026-12-11T20:37:08.055420+00:00"
         },
         {
           "id": "20261211153709197::49119f81-0ee8-467c-9977-5d795a401030",
           "price": 5.42,
-          "qty": 1.0,
+          "qty": 1,
           "time": "2026-12-11T20:37:09.197538+00:00"
         }
       ],
@@ -2129,7 +2129,7 @@
         {
           "id": "20261211133752605::96ae8cb5-8f44-4243-a212-4a6f0e7f7600",
           "price": 10.2,
-          "qty": 22.0,
+          "qty": 22,
           "time": "2026-12-11T18:37:52.605485+00:00"
         }
       ],
@@ -2137,31 +2137,31 @@
         {
           "id": "20261211151032647::d4b73911-1270-42f0-9034-ad8e625412cf",
           "price": 10.14,
-          "qty": 3.0,
+          "qty": 3,
           "time": "2026-12-11T20:10:32.647479+00:00"
         },
         {
           "id": "20261211151034139::8b999005-0983-4af3-a4e5-361c75011c09",
           "price": 10.14,
-          "qty": 8.0,
+          "qty": 8,
           "time": "2026-12-11T20:10:34.139776+00:00"
         },
         {
           "id": "20261211151034706::95147d02-5847-465a-94ff-0195e2038691",
           "price": 10.14,
-          "qty": 9.0,
+          "qty": 9,
           "time": "2026-12-11T20:10:34.706733+00:00"
         },
         {
           "id": "20261211151035903::c2f4c6af-2b33-4623-99b9-9f050bd6507f",
           "price": 10.14,
-          "qty": 1.0,
+          "qty": 1,
           "time": "2026-12-11T20:10:35.903301+00:00"
         },
         {
           "id": "20261211151037199::160da06f-13c2-48a8-995b-2be68fa4b4ef",
           "price": 10.14,
-          "qty": 1.0,
+          "qty": 1,
           "time": "2026-12-11T20:10:37.199159+00:00"
         }
       ],
@@ -2171,5 +2171,14 @@
   },
   "started_at": "2026-12-11T13:32:30.499860+00:00",
   "updated_at": "2026-12-12T12:49:53.781056+00:00",
-  "version": 1
+  "version": 1,
+  "recovery_events": [
+    {
+      "day": "2026-12-11",
+      "recovered_at": "2026-12-12T12:49:53.781056+00:00",
+      "reason": "Collector stopped on Alpaca sell_short activity alias; repaired and reconstructed from stored fills and IEX minute bars",
+      "quality": "post-session reconstruction; minute gaps and excluded partial entry minutes; not uninterrupted live monitoring",
+      "workflow_run": 48976225808
+    }
+  ]
 }
