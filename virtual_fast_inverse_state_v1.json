@@ -1318,6 +1318,13 @@
       "session_close": "2026-12-11T21:00:00+00:00",
       "symbols_with_bars": 17,
       "unresolved_at_close": 0
+    },
+    "2026-12-14": {
+      "at": "2026-12-14T14:30:29.267111+00:00",
+      "cutoff": "2026-12-14T20:45:00+00:00",
+      "session_close": "2026-12-14T21:00:00+00:00",
+      "symbols_with_bars": 0,
+      "unresolved_at_close": null
     }
   },
   "order_cache": {
@@ -1508,6 +1515,15 @@
     },
     "ff75c497-47b7-452e-898f-261ffc29e2ea": null
   },
+  "recovery_events": [
+    {
+      "day": "2026-12-11",
+      "quality": "post-session reconstruction; minute gaps and excluded partial entry minutes; not uninterrupted live monitoring",
+      "reason": "Collector stopped on Alpaca sell_short activity alias; repaired and reconstructed from stored fills and IEX minute bars",
+      "recovered_at": "2026-12-12T12:49:53.781056+00:00",
+      "workflow_run": 48976225808
+    }
+  ],
   "seen": [
     "20261211105226670::4bfdb2e3-e83f-4a3d-889f-dd7b333c272d",
     "20261211111519264::b55e9e96-edb0-4d1f-89d6-91dc683a5586",
@@ -2170,15 +2186,6 @@
     }
   },
   "started_at": "2026-12-11T13:32:30.499860+00:00",
-  "updated_at": "2026-12-12T12:49:53.781056+00:00",
-  "version": 1,
-  "recovery_events": [
-    {
-      "day": "2026-12-11",
-      "recovered_at": "2026-12-12T12:49:53.781056+00:00",
-      "reason": "Collector stopped on Alpaca sell_short activity alias; repaired and reconstructed from stored fills and IEX minute bars",
-      "quality": "post-session reconstruction; minute gaps and excluded partial entry minutes; not uninterrupted live monitoring",
-      "workflow_run": 48976225808
-    }
-  ]
+  "updated_at": "2026-12-14T14:30:29.267111+00:00",
+  "version": 1
 }
