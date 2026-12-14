@@ -1467,3 +1467,4 @@
 {"timestamp": "2026-12-14T15:57:11+00:00", "action": "exit_accepted", "symbol": "IREN", "order_id": "fcc1b741-0bd2-410c-988b-3eea43cdf63e", "qty": 19}
 {"timestamp": "2026-12-14T16:01:46+00:00", "action": "entry_submitted", "symbol": "CHWY", "order_id": "f5c86597-0830-41ea-b0c7-a1343102b1e5", "requested_qty": 8, "reference": 27.57, "side": "buy", "estimated_risk": 2.81, "spread_percent": 0.073, "rel_volume": 2.0769366656291797, "breakout_percent": 0.4005826656955551, "bar_notional_usd": 1134505.5, "quote_age_seconds": 0.261207, "chase_percent": 0.0, "signal_age_seconds": 107}
 {"timestamp": "2026-12-14T16:01:52+00:00", "action": "exit_accepted", "symbol": "CHWY", "order_id": "2e914cec-ab53-43c7-9d67-0e6a7111baf6", "qty": 7}
+{"timestamp": "2026-12-14T16:20:08+00:00", "action": "closed", "symbol": "IREN", "entry": 11.75, "exit": 11.86, "qty": 19.0, "side": "sell", "pnl": -2.09, "pnl_pct": -0.936, "reason": "trailing stop", "holding_seconds": 1304}
