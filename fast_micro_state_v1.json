@@ -1,12 +1,13 @@
 {
   "daily": {
     "attempts": 3,
-    "closed": 2,
-    "pnl_usd": -1.72
+    "closed": 3,
+    "pnl_usd": -2.49
   },
   "date": "2026-12-14",
   "seen": [
     "HBAN:2026-12-14T16:45:00+00:00:sell",
+    "HBAN:2026-12-14T18:30:00+00:00:buy",
     "HPQ:2026-12-14T16:50:00+00:00:sell",
     "T:2026-12-14T16:15:00+00:00:sell",
     "UPST:2026-12-14T16:40:00+00:00:sell",
@@ -42,26 +43,7 @@
       "phase": "watching"
     },
     "T": {
-      "entry": 22.553715000000004,
-      "entry_bar": "2026-12-14T16:20:00+00:00",
-      "last_bar": "2026-12-14T18:25:00+00:00",
-      "phase": "open",
-      "qty": 6,
-      "signal": {
-        "bar_key": "2026-12-14T16:15:00+00:00",
-        "breakout_level": 22.605,
-        "breakout_percent": 0.19907100199071753,
-        "entry_close": 22.56,
-        "prior_avg_bar_notional_usd": 385451.63,
-        "quote_spread": 0.010000000000001563,
-        "quote_spread_pct": 0.044316419233332884,
-        "rel_volume": 4.159343591350367,
-        "side": "sell",
-        "signal_bar_notional_usd": 1597248.0,
-        "signal_bar_shares": 70800,
-        "signal_bar_trades": 137,
-        "symbol": "T"
-      }
+      "phase": "closed"
     },
     "UPST": {
       "phase": "watching"
