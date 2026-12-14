@@ -1,7 +1,26 @@
 {
   "books": {
     "inverse": {
-      "positions": {},
+      "positions": {
+        "20261214105708658::a8765b25-eee8-4d0d-8995-3a6689167b0f": {
+          "day": "2026-12-14",
+          "eligible": "2026-12-14T15:58:00+00:00",
+          "entry": 11.765880000000001,
+          "entry_time": "2026-12-14T15:57:08.658846+00:00",
+          "extreme": 11.755,
+          "key": "20261214105708658::a8765b25-eee8-4d0d-8995-3a6689167b0f",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 19.0,
+          "reference": 11.755,
+          "side": "buy",
+          "source_cid": "FAST31E_IREN_12141550000000",
+          "source_entry": 11.75,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "IREN"
+        }
+      },
       "results": [
         {
           "cost_fees": 0.24,
@@ -656,7 +675,26 @@
       ]
     },
     "original": {
-      "positions": {},
+      "positions": {
+        "20261214105708658::a8765b25-eee8-4d0d-8995-3a6689167b0f": {
+          "day": "2026-12-14",
+          "eligible": "2026-12-14T15:58:00+00:00",
+          "entry": 11.744125,
+          "entry_time": "2026-12-14T15:57:08.658846+00:00",
+          "extreme": 11.755,
+          "key": "20261214105708658::a8765b25-eee8-4d0d-8995-3a6689167b0f",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 19.0,
+          "reference": 11.755,
+          "side": "sell",
+          "source_cid": "FAST31E_IREN_12141550000000",
+          "source_entry": 11.75,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "IREN"
+        }
+      },
       "results": [
         {
           "cost_fees": 0.24,
@@ -1320,10 +1358,10 @@
       "unresolved_at_close": 0
     },
     "2026-12-14": {
-      "at": "2026-12-14T15:52:32.883619+00:00",
+      "at": "2026-12-14T15:57:11.439849+00:00",
       "cutoff": "2026-12-14T20:45:00+00:00",
       "session_close": "2026-12-14T21:00:00+00:00",
-      "symbols_with_bars": 0,
+      "symbols_with_bars": 1,
       "unresolved_at_close": null
     }
   },
@@ -1391,6 +1429,11 @@
       "client_order_id": "FAST31E_PATH_12111545000000",
       "side": "buy",
       "symbol": "PATH"
+    },
+    "485bf1ea-86b8-485e-8af2-c4446d1387ee": {
+      "client_order_id": "FAST31E_IREN_12141550000000",
+      "side": "sell",
+      "symbol": "IREN"
     },
     "4ea1e778-5a78-4699-8404-be17a5e9e1a0": {
       "client_order_id": "FAST31E_AA_12112005000000",
@@ -1620,7 +1663,8 @@
     "20261211154620887::e31f3037-54ee-4616-8537-04e075039d57",
     "20261211154621209::514cb031-8780-44d5-b67e-2e2503e52882",
     "20261211154621477::bad432dc-46b7-4fda-a111-2a48af445da6",
-    "20261211154621769::b5bddc32-a60b-45b5-8a85-e38a6238a579"
+    "20261211154621769::b5bddc32-a60b-45b5-8a85-e38a6238a579",
+    "20261214105708658::a8765b25-eee8-4d0d-8995-3a6689167b0f"
   ],
   "sources": {
     "FAST31E_AA_12112005000000": {
@@ -1851,6 +1895,20 @@
           "time": "2026-12-11T17:10:11.423243+00:00"
         }
       ],
+      "side": "sell",
+      "symbol": "IREN"
+    },
+    "FAST31E_IREN_12141550000000": {
+      "day": "2026-12-14",
+      "entries": [
+        {
+          "id": "20261214105708658::a8765b25-eee8-4d0d-8995-3a6689167b0f",
+          "price": 11.75,
+          "qty": 19.0,
+          "time": "2026-12-14T15:57:08.658846+00:00"
+        }
+      ],
+      "exits": [],
       "side": "sell",
       "symbol": "IREN"
     },
@@ -2186,6 +2244,6 @@
     }
   },
   "started_at": "2026-12-11T13:32:30.499860+00:00",
-  "updated_at": "2026-12-14T15:52:32.883619+00:00",
+  "updated_at": "2026-12-14T15:57:11.439849+00:00",
   "version": 1
 }
