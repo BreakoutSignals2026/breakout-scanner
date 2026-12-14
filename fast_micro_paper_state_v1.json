@@ -1868,7 +1868,7 @@
       "result_logged": false,
       "side": "SELL",
       "signal_candle": "2026-12-14T17:05:00+00:00",
-      "status": "pending",
+      "status": "open",
       "stop": 9.13,
       "submitted": "2026-12-14T17:10:47+00:00",
       "symbol": "XPEV",
