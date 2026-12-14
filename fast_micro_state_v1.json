@@ -1,11 +1,12 @@
 {
   "daily": {
-    "attempts": 2,
-    "closed": 0,
-    "pnl_usd": 0.0
+    "attempts": 3,
+    "closed": 1,
+    "pnl_usd": -0.89
   },
   "date": "2026-12-14",
   "seen": [
+    "HBAN:2026-12-14T16:45:00+00:00:sell",
     "T:2026-12-14T16:15:00+00:00:sell",
     "UPST:2026-12-14T16:40:00+00:00:sell",
     "XPEV:2026-12-14T16:15:00+00:00:buy"
@@ -18,7 +19,22 @@
       "phase": "watching"
     },
     "HBAN": {
-      "phase": "watching"
+      "phase": "pending",
+      "signal": {
+        "bar_key": "2026-12-14T16:45:00+00:00",
+        "breakout_level": 12.875,
+        "breakout_percent": 0.23300970873785912,
+        "entry_close": 12.845,
+        "prior_avg_bar_notional_usd": 629875.75,
+        "quote_spread": 0.009999999999999787,
+        "quote_spread_pct": 0.07779074290159305,
+        "rel_volume": 1.856213060475095,
+        "side": "sell",
+        "signal_bar_notional_usd": 1155780.26,
+        "signal_bar_shares": 89979,
+        "signal_bar_trades": 94,
+        "symbol": "HBAN"
+      }
     },
     "HPQ": {
       "phase": "watching"
@@ -41,7 +57,7 @@
     "T": {
       "entry": 22.553715000000004,
       "entry_bar": "2026-12-14T16:20:00+00:00",
-      "last_bar": "2026-12-14T16:40:00+00:00",
+      "last_bar": "2026-12-14T16:45:00+00:00",
       "phase": "open",
       "qty": 6,
       "signal": {
@@ -64,26 +80,7 @@
       "phase": "watching"
     },
     "XPEV": {
-      "entry": 9.194592499999999,
-      "entry_bar": "2026-12-14T16:20:00+00:00",
-      "last_bar": "2026-12-14T16:40:00+00:00",
-      "phase": "open",
-      "qty": 15,
-      "signal": {
-        "bar_key": "2026-12-14T16:15:00+00:00",
-        "breakout_level": 9.17,
-        "breakout_percent": 0.16357688113413923,
-        "entry_close": 9.185,
-        "prior_avg_bar_notional_usd": 76999.71,
-        "quote_spread": 0.009999999999999787,
-        "quote_spread_pct": 0.10887316276537602,
-        "rel_volume": 1.6207124596539368,
-        "side": "buy",
-        "signal_bar_notional_usd": 125678.36,
-        "signal_bar_shares": 13683,
-        "signal_bar_trades": 51,
-        "symbol": "XPEV"
-      }
+      "phase": "closed"
     }
   }
 }
