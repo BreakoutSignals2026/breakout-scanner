@@ -1,27 +1,7 @@
 {
   "books": {
     "inverse": {
-      "positions": {
-        "20261214105708658::a8765b25-eee8-4d0d-8995-3a6689167b0f": {
-          "day": "2026-12-14",
-          "eligible": "2026-12-14T15:58:00+00:00",
-          "entry": 11.765880000000001,
-          "entry_time": "2026-12-14T15:57:08.658846+00:00",
-          "extreme": 11.86,
-          "key": "20261214105708658::a8765b25-eee8-4d0d-8995-3a6689167b0f",
-          "last": "2026-12-14T16:22:00Z",
-          "missing_minutes": 0,
-          "partial_entry_minute_excluded": true,
-          "qty": 19.0,
-          "reference": 11.755,
-          "side": "buy",
-          "source_cid": "FAST31E_IREN_12141550000000",
-          "source_entry": 11.75,
-          "spread": 0.01,
-          "spread_source": "FAST observed entry spread",
-          "symbol": "IREN"
-        }
-      },
+      "positions": {},
       "results": [
         {
           "cost_fees": 0.24,
@@ -722,6 +702,31 @@
           "spread": 0.02,
           "spread_source": "FAST observed entry spread",
           "symbol": "CHWY"
+        },
+        {
+          "cost_fees": 0.19,
+          "day": "2026-12-14",
+          "eligible": "2026-12-14T15:58:00+00:00",
+          "entry": 11.765880000000001,
+          "entry_time": "2026-12-14T15:57:08.658846+00:00",
+          "exit": 11.6991475,
+          "exit_time": "2026-12-14T16:26:00Z",
+          "extreme": 11.86,
+          "gross_pnl": -1.26791750000001,
+          "key": "20261214105708658::a8765b25-eee8-4d0d-8995-3a6689167b0f",
+          "last": "2026-12-14T16:25:00Z",
+          "missing_minutes": 0,
+          "net_pnl": -1.45791750000001,
+          "partial_entry_minute_excluded": true,
+          "qty": 19.0,
+          "reason": "trailing_stop_1.2pct",
+          "reference": 11.755,
+          "side": "buy",
+          "source_cid": "FAST31E_IREN_12141550000000",
+          "source_entry": 11.75,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "IREN"
         }
       ]
     },
@@ -734,7 +739,7 @@
           "entry_time": "2026-12-14T16:01:47.915309+00:00",
           "extreme": 28.035,
           "key": "20261214110147915::2cad3b26-61ae-4805-9d4c-47c3d14f381e",
-          "last": "2026-12-14T16:22:00Z",
+          "last": "2026-12-14T16:27:00Z",
           "missing_minutes": 0,
           "partial_entry_minute_excluded": true,
           "qty": 5.0,
@@ -753,7 +758,7 @@
           "entry_time": "2026-12-14T16:01:48.670556+00:00",
           "extreme": 28.035,
           "key": "20261214110148670::06cf100d-217f-45b6-9503-a2f359671364",
-          "last": "2026-12-14T16:22:00Z",
+          "last": "2026-12-14T16:27:00Z",
           "missing_minutes": 0,
           "partial_entry_minute_excluded": true,
           "qty": 2.0,
@@ -1454,7 +1459,7 @@
       "unresolved_at_close": 0
     },
     "2026-12-14": {
-      "at": "2026-12-14T16:24:43.655410+00:00",
+      "at": "2026-12-14T16:29:16.927701+00:00",
       "cutoff": "2026-12-14T20:45:00+00:00",
       "session_close": "2026-12-14T21:00:00+00:00",
       "symbols_with_bars": 2,
@@ -2391,6 +2396,6 @@
     }
   },
   "started_at": "2026-12-11T13:32:30.499860+00:00",
-  "updated_at": "2026-12-14T16:24:43.655410+00:00",
+  "updated_at": "2026-12-14T16:29:16.927701+00:00",
   "version": 1
 }
