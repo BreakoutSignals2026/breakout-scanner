@@ -13,15 +13,15 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-14",
-    "scans": 31,
+    "scans": 32,
     "totals": {
-      "bez_potvrdeneho_breakoutu": 21,
-      "blocked_positions": 2,
+      "bez_potvrdeneho_breakoutu": 24,
+      "blocked_positions": 3,
       "exceptions": 7,
       "malo_5min_sviecok": 172,
-      "nizky_relativny_objem": 107,
+      "nizky_relativny_objem": 113,
       "submitted": 1,
-      "symbols_checked": 308,
+      "symbols_checked": 317,
       "technical_signals": 8
     }
   },
@@ -29,25 +29,25 @@
   "daily_start_notice": "2026-12-14",
   "last_scan_diagnostics": {
     "counts": {
-      "bez_potvrdeneho_breakoutu": 2,
+      "bez_potvrdeneho_breakoutu": 3,
       "blocked_positions": 1,
-      "exceptions": 3,
-      "nizky_relativny_objem": 4,
-      "scan_seconds": 73.7,
+      "exceptions": 0,
+      "nizky_relativny_objem": 6,
+      "scan_seconds": 73.1,
       "submitted": 0,
       "symbols_checked": 9,
-      "technical_signals": 3,
-      "time_ny": "2026-12-14T12:33:10-05:00"
+      "technical_signals": 0,
+      "time_ny": "2026-12-14T12:38:57-05:00"
     },
     "date": "2026-12-14",
     "symbols": {
       "AAPL": "bez_potvrdeneho_breakoutu",
-      "AMD": "bez_potvrdeneho_breakoutu",
+      "AMD": "nizky_relativny_objem",
       "AMZN": "nizky_relativny_objem",
       "GOOGL": "nizky_relativny_objem",
-      "INTC": "INTC: cena mimo signálu (0.334%)",
-      "META": "Rozpočet $5 je príliš malý (qty=0)",
-      "MRVL": "MRVL: IEX spread 1.669% nad 0.3%",
+      "INTC": "bez_potvrdeneho_breakoutu",
+      "META": "bez_potvrdeneho_breakoutu",
+      "MRVL": "nizky_relativny_objem",
       "MSFT": "nizky_relativny_objem",
       "NVDA": "position_or_order_blocked",
       "TSLA": "nizky_relativny_objem"
