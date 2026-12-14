@@ -7,10 +7,10 @@
           "eligible": "2026-12-14T18:36:00+00:00",
           "entry": 9.205395,
           "entry_time": "2026-12-14T18:35:45.878822+00:00",
-          "extreme": 9.1,
+          "extreme": 9.09,
           "key": "20261214133545878::07a53c05-feb2-4c95-92f5-fb9570f85bc8",
-          "last": "2026-12-14T20:11:00Z",
-          "missing_minutes": 15,
+          "last": "2026-12-14T20:15:00Z",
+          "missing_minutes": 16,
           "partial_entry_minute_excluded": true,
           "qty": 18.0,
           "reference": 9.215,
@@ -28,8 +28,8 @@
           "entry_time": "2026-12-14T19:08:13.513405+00:00",
           "extreme": 9.2,
           "key": "20261214140813513::f44f6f64-e92a-49de-854c-4ccf692771bf",
-          "last": "2026-12-14T20:11:00Z",
-          "missing_minutes": 3,
+          "last": "2026-12-14T20:15:00Z",
+          "missing_minutes": 4,
           "partial_entry_minute_excluded": true,
           "qty": 22.0,
           "reference": 9.155000000000001,
@@ -47,8 +47,8 @@
           "entry_time": "2026-12-14T19:08:14.902366+00:00",
           "extreme": 9.2,
           "key": "20261214140814902::3d59d908-9940-4225-b789-70bd931e4434",
-          "last": "2026-12-14T20:11:00Z",
-          "missing_minutes": 3,
+          "last": "2026-12-14T20:15:00Z",
+          "missing_minutes": 4,
           "partial_entry_minute_excluded": true,
           "qty": 2.0,
           "reference": 9.155000000000001,
@@ -64,9 +64,9 @@
           "eligible": "2026-12-14T19:14:00+00:00",
           "entry": 12.15392,
           "entry_time": "2026-12-14T19:13:01.380947+00:00",
-          "extreme": 12.1,
+          "extreme": 12.07,
           "key": "20261214141301380::eec8a437-2a5e-40c5-a056-41635ce373ca",
-          "last": "2026-12-14T20:11:00Z",
+          "last": "2026-12-14T20:15:00Z",
           "missing_minutes": 1,
           "partial_entry_minute_excluded": true,
           "qty": 14.0,
@@ -1166,8 +1166,8 @@
           "entry_time": "2026-12-14T19:08:13.513405+00:00",
           "extreme": 9.1,
           "key": "20261214140813513::f44f6f64-e92a-49de-854c-4ccf692771bf",
-          "last": "2026-12-14T20:11:00Z",
-          "missing_minutes": 3,
+          "last": "2026-12-14T20:15:00Z",
+          "missing_minutes": 4,
           "partial_entry_minute_excluded": true,
           "qty": 22.0,
           "reference": 9.155000000000001,
@@ -1185,8 +1185,8 @@
           "entry_time": "2026-12-14T19:08:14.902366+00:00",
           "extreme": 9.1,
           "key": "20261214140814902::3d59d908-9940-4225-b789-70bd931e4434",
-          "last": "2026-12-14T20:11:00Z",
-          "missing_minutes": 3,
+          "last": "2026-12-14T20:15:00Z",
+          "missing_minutes": 4,
           "partial_entry_minute_excluded": true,
           "qty": 2.0,
           "reference": 9.155000000000001,
@@ -2336,7 +2336,7 @@
       "unresolved_at_close": 0
     },
     "2026-12-14": {
-      "at": "2026-12-14T20:13:10.097430+00:00",
+      "at": "2026-12-14T20:17:46.090169+00:00",
       "cutoff": "2026-12-14T20:45:00+00:00",
       "session_close": "2026-12-14T21:00:00+00:00",
       "symbols_with_bars": 3,
@@ -2404,6 +2404,7 @@
       "symbol": "CHWY"
     },
     "2febd7ea-ee83-4e0c-b7fd-d046363932c5": null,
+    "31b75cb4-67ff-4271-a3ee-60fc9665a3e4": null,
     "34f17997-1c0e-4d92-9b72-7d7db923dc5c": {
       "client_order_id": "FAST31E_GME_12111655000000",
       "side": "sell",
@@ -2844,7 +2845,8 @@
     "20261214144406793::a661352b-64cd-44f5-8479-a0fcda50716f",
     "20261214150547761::29aabf62-dc77-427a-a740-15f7a70fa0a9",
     "20261214150720916::8f44abae-d76d-4d3a-a931-7468c9eaca66",
-    "20261214151043215::a4d8f20b-10b8-4ab0-9b6f-9d0616c2232f"
+    "20261214151043215::a4d8f20b-10b8-4ab0-9b6f-9d0616c2232f",
+    "20261214151707574::63c99550-3380-4785-8b0c-d6b7e8778393"
   ],
   "sources": {
     "FAST31E_AA_12112005000000": {
@@ -3815,6 +3817,6 @@
     }
   },
   "started_at": "2026-12-11T13:32:30.499860+00:00",
-  "updated_at": "2026-12-14T20:13:10.097430+00:00",
+  "updated_at": "2026-12-14T20:17:46.090169+00:00",
   "version": 1
 }
