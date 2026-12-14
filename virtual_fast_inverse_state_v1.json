@@ -7,9 +7,9 @@
           "eligible": "2026-12-14T16:44:00+00:00",
           "entry": 9.954975000000001,
           "entry_time": "2026-12-14T16:43:04.738209+00:00",
-          "extreme": 10.24,
+          "extreme": 10.32,
           "key": "20261214114304738::ff3bac15-ea40-4c0e-845e-083d3442cbe1",
-          "last": "2026-12-14T19:06:00Z",
+          "last": "2026-12-14T19:11:00Z",
           "missing_minutes": 6,
           "partial_entry_minute_excluded": true,
           "qty": 23.0,
@@ -28,7 +28,7 @@
           "entry_time": "2026-12-14T16:57:06.844600+00:00",
           "extreme": 10.75,
           "key": "20261214115706844::c1d6cbc1-eac1-4c5f-88f7-47749f69338a",
-          "last": "2026-12-14T19:06:00Z",
+          "last": "2026-12-14T19:11:00Z",
           "missing_minutes": 25,
           "partial_entry_minute_excluded": true,
           "qty": 8.0,
@@ -47,8 +47,8 @@
           "entry_time": "2026-12-14T17:11:43.481868+00:00",
           "extreme": 5.325,
           "key": "20261214121143481::a89529b1-1daa-4e5a-b96c-cf13c9463bf4",
-          "last": "2026-12-14T19:06:00Z",
-          "missing_minutes": 21,
+          "last": "2026-12-14T19:11:00Z",
+          "missing_minutes": 24,
           "partial_entry_minute_excluded": true,
           "qty": 23.0,
           "reference": 5.255,
@@ -66,8 +66,8 @@
           "entry_time": "2026-12-14T17:11:44.083196+00:00",
           "extreme": 5.325,
           "key": "20261214121144083::cb68ebb2-3162-48b7-bc71-18201f698f32",
-          "last": "2026-12-14T19:06:00Z",
-          "missing_minutes": 21,
+          "last": "2026-12-14T19:11:00Z",
+          "missing_minutes": 24,
           "partial_entry_minute_excluded": true,
           "qty": 18.0,
           "reference": 5.255,
@@ -85,8 +85,8 @@
           "entry_time": "2026-12-14T18:35:45.878822+00:00",
           "extreme": 9.17,
           "key": "20261214133545878::07a53c05-feb2-4c95-92f5-fb9570f85bc8",
-          "last": "2026-12-14T19:06:00Z",
-          "missing_minutes": 3,
+          "last": "2026-12-14T19:11:00Z",
+          "missing_minutes": 6,
           "partial_entry_minute_excluded": true,
           "qty": 18.0,
           "reference": 9.215,
@@ -104,6 +104,7 @@
           "entry_time": "2026-12-14T19:08:13.513405+00:00",
           "extreme": 9.155000000000001,
           "key": "20261214140813513::f44f6f64-e92a-49de-854c-4ccf692771bf",
+          "last": "2026-12-14T19:11:00Z",
           "missing_minutes": 0,
           "partial_entry_minute_excluded": true,
           "qty": 22.0,
@@ -122,6 +123,7 @@
           "entry_time": "2026-12-14T19:08:14.902366+00:00",
           "extreme": 9.155000000000001,
           "key": "20261214140814902::3d59d908-9940-4225-b789-70bd931e4434",
+          "last": "2026-12-14T19:11:00Z",
           "missing_minutes": 0,
           "partial_entry_minute_excluded": true,
           "qty": 2.0,
@@ -132,6 +134,24 @@
           "spread": 0.01,
           "spread_source": "FAST observed entry spread",
           "symbol": "PATH"
+        },
+        "20261214141301380::eec8a437-2a5e-40c5-a056-41635ce373ca": {
+          "day": "2026-12-14",
+          "eligible": "2026-12-14T19:14:00+00:00",
+          "entry": 12.15392,
+          "entry_time": "2026-12-14T19:13:01.380947+00:00",
+          "extreme": 12.165,
+          "key": "20261214141301380::eec8a437-2a5e-40c5-a056-41635ce373ca",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 14.0,
+          "reference": 12.165,
+          "side": "sell",
+          "source_cid": "FAST31E_RIVN_12141905000000",
+          "source_entry": 12.17,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "RIVN"
         }
       },
       "results": [
@@ -1121,8 +1141,8 @@
           "entry_time": "2026-12-14T18:35:45.878822+00:00",
           "extreme": 9.25,
           "key": "20261214133545878::07a53c05-feb2-4c95-92f5-fb9570f85bc8",
-          "last": "2026-12-14T19:06:00Z",
-          "missing_minutes": 3,
+          "last": "2026-12-14T19:11:00Z",
+          "missing_minutes": 6,
           "partial_entry_minute_excluded": true,
           "qty": 18.0,
           "reference": 9.215,
@@ -1138,8 +1158,9 @@
           "eligible": "2026-12-14T19:09:00+00:00",
           "entry": 9.145425000000001,
           "entry_time": "2026-12-14T19:08:13.513405+00:00",
-          "extreme": 9.155000000000001,
+          "extreme": 9.1,
           "key": "20261214140813513::f44f6f64-e92a-49de-854c-4ccf692771bf",
+          "last": "2026-12-14T19:11:00Z",
           "missing_minutes": 0,
           "partial_entry_minute_excluded": true,
           "qty": 22.0,
@@ -1156,8 +1177,9 @@
           "eligible": "2026-12-14T19:09:00+00:00",
           "entry": 9.145425000000001,
           "entry_time": "2026-12-14T19:08:14.902366+00:00",
-          "extreme": 9.155000000000001,
+          "extreme": 9.1,
           "key": "20261214140814902::3d59d908-9940-4225-b789-70bd931e4434",
+          "last": "2026-12-14T19:11:00Z",
           "missing_minutes": 0,
           "partial_entry_minute_excluded": true,
           "qty": 2.0,
@@ -1168,6 +1190,24 @@
           "spread": 0.01,
           "spread_source": "FAST observed entry spread",
           "symbol": "PATH"
+        },
+        "20261214141301380::eec8a437-2a5e-40c5-a056-41635ce373ca": {
+          "day": "2026-12-14",
+          "eligible": "2026-12-14T19:14:00+00:00",
+          "entry": 12.176084999999999,
+          "entry_time": "2026-12-14T19:13:01.380947+00:00",
+          "extreme": 12.165,
+          "key": "20261214141301380::eec8a437-2a5e-40c5-a056-41635ce373ca",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 14.0,
+          "reference": 12.165,
+          "side": "buy",
+          "source_cid": "FAST31E_RIVN_12141905000000",
+          "source_entry": 12.17,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "RIVN"
         }
       },
       "results": [
@@ -2258,10 +2298,10 @@
       "unresolved_at_close": 0
     },
     "2026-12-14": {
-      "at": "2026-12-14T19:08:20.819592+00:00",
+      "at": "2026-12-14T19:13:08.174865+00:00",
       "cutoff": "2026-12-14T20:45:00+00:00",
       "session_close": "2026-12-14T21:00:00+00:00",
-      "symbols_with_bars": 5,
+      "symbols_with_bars": 6,
       "unresolved_at_close": null
     }
   },
@@ -2431,6 +2471,11 @@
       "client_order_id": "FAST31X_PTON_12141705000000",
       "side": "buy",
       "symbol": "PTON"
+    },
+    "884efcaf-c686-4a14-8418-3d4dd1868e3a": {
+      "client_order_id": "FAST31E_RIVN_12141905000000",
+      "side": "buy",
+      "symbol": "RIVN"
     },
     "8b3c3e46-3180-4434-842a-9bbe4064a453": {
       "client_order_id": "FAST31E_NU_12111630000000",
@@ -2734,7 +2779,8 @@
     "20261214140548695::805971de-8324-4ada-94df-dc38e8aee8ea",
     "20261214140549281::949251be-efcd-45b9-a3a6-d4824bbbe03b",
     "20261214140813513::f44f6f64-e92a-49de-854c-4ccf692771bf",
-    "20261214140814902::3d59d908-9940-4225-b789-70bd931e4434"
+    "20261214140814902::3d59d908-9940-4225-b789-70bd931e4434",
+    "20261214141301380::eec8a437-2a5e-40c5-a056-41635ce373ca"
   ],
   "sources": {
     "FAST31E_AA_12112005000000": {
@@ -3488,6 +3534,20 @@
       "side": "buy",
       "symbol": "RIVN"
     },
+    "FAST31E_RIVN_12141905000000": {
+      "day": "2026-12-14",
+      "entries": [
+        {
+          "id": "20261214141301380::eec8a437-2a5e-40c5-a056-41635ce373ca",
+          "price": 12.17,
+          "qty": 14.0,
+          "time": "2026-12-14T19:13:01.380947+00:00"
+        }
+      ],
+      "exits": [],
+      "side": "buy",
+      "symbol": "RIVN"
+    },
     "FAST31E_SNAP_12112010000000": {
       "day": "2026-12-11",
       "entries": [
@@ -3646,6 +3706,6 @@
     }
   },
   "started_at": "2026-12-11T13:32:30.499860+00:00",
-  "updated_at": "2026-12-14T19:08:20.819592+00:00",
+  "updated_at": "2026-12-14T19:13:08.174865+00:00",
   "version": 1
 }
