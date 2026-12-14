@@ -31,7 +31,7 @@
     "HPQ": {
       "entry": 27.406287500000005,
       "entry_bar": "2026-12-14T19:05:00+00:00",
-      "last_bar": "2026-12-14T20:00:00+00:00",
+      "last_bar": "2026-12-14T20:05:00+00:00",
       "phase": "open",
       "qty": 5,
       "signal": {
@@ -60,7 +60,11 @@
       "phase": "watching"
     },
     "NCLH": {
-      "phase": "pending",
+      "entry": 18.5092475,
+      "entry_bar": "2026-12-14T20:05:00+00:00",
+      "last_bar": "2026-12-14T20:05:00+00:00",
+      "phase": "open",
+      "qty": 8,
       "signal": {
         "bar_key": "2026-12-14T20:00:00+00:00",
         "breakout_level": 18.455,
