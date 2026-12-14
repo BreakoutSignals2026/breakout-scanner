@@ -1489,3 +1489,4 @@
 {"timestamp": "2026-12-14T17:39:57+00:00", "action": "closed", "symbol": "BB", "entry": 10.55, "exit": 10.67, "qty": 8.0, "side": "sell", "pnl": -0.96, "pnl_pct": -1.137, "reason": "trailing stop", "holding_seconds": 2500}
 {"timestamp": "2026-12-14T17:40:00+00:00", "action": "closed", "symbol": "SNAP", "entry": 5.39, "exit": 5.41, "qty": 35.0, "side": "sell", "pnl": -0.7, "pnl_pct": -0.371, "reason": "trailing stop", "holding_seconds": 1841}
 {"timestamp": "2026-12-14T17:44:41+00:00", "action": "closed", "symbol": "PTON", "entry": 5.25, "exit": 5.27, "qty": 41.0, "side": "sell", "pnl": -0.82, "pnl_pct": -0.381, "reason": "trailing stop", "holding_seconds": 1794}
+{"timestamp": "2026-12-14T17:58:35+00:00", "action": "closed", "symbol": "GME", "entry": 20.32, "exit": 20.49, "qty": 11.0, "side": "sell", "pnl": -1.87, "pnl_pct": -0.837, "reason": "trailing stop", "holding_seconds": 2520}
