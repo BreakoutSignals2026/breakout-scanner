@@ -1,7 +1,44 @@
 {
   "books": {
     "inverse": {
-      "positions": {},
+      "positions": {
+        "20261214113825331::f2254a19-4a50-4c75-9f7b-78a847821a79": {
+          "day": "2026-12-14",
+          "eligible": "2026-12-14T16:39:00+00:00",
+          "entry": 16.428209999999996,
+          "entry_time": "2026-12-14T16:38:25.331502+00:00",
+          "extreme": 16.415,
+          "key": "20261214113825331::f2254a19-4a50-4c75-9f7b-78a847821a79",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 4.0,
+          "reference": 16.415,
+          "side": "buy",
+          "source_cid": "FAST31E_RIOT_12141630000000",
+          "source_entry": 16.41,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "RIOT"
+        },
+        "20261214113825942::5a4ff79d-5ea2-4ff8-bbaa-b7cb22276863": {
+          "day": "2026-12-14",
+          "eligible": "2026-12-14T16:39:00+00:00",
+          "entry": 16.418204999999997,
+          "entry_time": "2026-12-14T16:38:25.942866+00:00",
+          "extreme": 16.404999999999998,
+          "key": "20261214113825942::5a4ff79d-5ea2-4ff8-bbaa-b7cb22276863",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 10.0,
+          "reference": 16.404999999999998,
+          "side": "buy",
+          "source_cid": "FAST31E_RIOT_12141630000000",
+          "source_entry": 16.4,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "RIOT"
+        }
+      },
       "results": [
         {
           "cost_fees": 0.24,
@@ -739,7 +776,7 @@
           "entry_time": "2026-12-14T16:01:47.915309+00:00",
           "extreme": 28.035,
           "key": "20261214110147915::2cad3b26-61ae-4805-9d4c-47c3d14f381e",
-          "last": "2026-12-14T16:31:00Z",
+          "last": "2026-12-14T16:36:00Z",
           "missing_minutes": 0,
           "partial_entry_minute_excluded": true,
           "qty": 5.0,
@@ -758,7 +795,7 @@
           "entry_time": "2026-12-14T16:01:48.670556+00:00",
           "extreme": 28.035,
           "key": "20261214110148670::06cf100d-217f-45b6-9503-a2f359671364",
-          "last": "2026-12-14T16:31:00Z",
+          "last": "2026-12-14T16:36:00Z",
           "missing_minutes": 0,
           "partial_entry_minute_excluded": true,
           "qty": 2.0,
@@ -769,6 +806,42 @@
           "spread": 0.02,
           "spread_source": "FAST observed entry spread",
           "symbol": "CHWY"
+        },
+        "20261214113825331::f2254a19-4a50-4c75-9f7b-78a847821a79": {
+          "day": "2026-12-14",
+          "eligible": "2026-12-14T16:39:00+00:00",
+          "entry": 16.401795,
+          "entry_time": "2026-12-14T16:38:25.331502+00:00",
+          "extreme": 16.415,
+          "key": "20261214113825331::f2254a19-4a50-4c75-9f7b-78a847821a79",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 4.0,
+          "reference": 16.415,
+          "side": "sell",
+          "source_cid": "FAST31E_RIOT_12141630000000",
+          "source_entry": 16.41,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "RIOT"
+        },
+        "20261214113825942::5a4ff79d-5ea2-4ff8-bbaa-b7cb22276863": {
+          "day": "2026-12-14",
+          "eligible": "2026-12-14T16:39:00+00:00",
+          "entry": 16.3918,
+          "entry_time": "2026-12-14T16:38:25.942866+00:00",
+          "extreme": 16.404999999999998,
+          "key": "20261214113825942::5a4ff79d-5ea2-4ff8-bbaa-b7cb22276863",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 10.0,
+          "reference": 16.404999999999998,
+          "side": "sell",
+          "source_cid": "FAST31E_RIOT_12141630000000",
+          "source_entry": 16.4,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "RIOT"
         }
       },
       "results": [
@@ -1459,10 +1532,10 @@
       "unresolved_at_close": 0
     },
     "2026-12-14": {
-      "at": "2026-12-14T16:33:50.297773+00:00",
+      "at": "2026-12-14T16:38:28.217148+00:00",
       "cutoff": "2026-12-14T20:45:00+00:00",
       "session_close": "2026-12-14T21:00:00+00:00",
-      "symbols_with_bars": 1,
+      "symbols_with_bars": 2,
       "unresolved_at_close": null
     }
   },
@@ -1602,6 +1675,11 @@
       "client_order_id": "FAST31E_HIMS_12111855000000",
       "side": "sell",
       "symbol": "HIMS"
+    },
+    "962083d9-9fb6-4e9c-b695-8403f3deb6ef": {
+      "client_order_id": "FAST31E_RIOT_12141630000000",
+      "side": "sell",
+      "symbol": "RIOT"
     },
     "9936b912-4bd7-450e-8e70-007681102a9e": null,
     "9b448a94-e138-484b-852e-fcb91ab353a1": {
@@ -1783,7 +1861,9 @@
     "20261214111852851::90ca3931-c29f-46c3-b4d3-abe0b637b04b",
     "20261214112048510::cd66eba7-629b-44e0-aa4f-9ed4fbc81e21",
     "20261214112049956::685e10e5-6a36-491c-86a9-e108c3db3454",
-    "20261214112050199::c6f692d2-2d0d-4cd7-b987-74f02e267404"
+    "20261214112050199::c6f692d2-2d0d-4cd7-b987-74f02e267404",
+    "20261214113825331::f2254a19-4a50-4c75-9f7b-78a847821a79",
+    "20261214113825942::5a4ff79d-5ea2-4ff8-bbaa-b7cb22276863"
   ],
   "sources": {
     "FAST31E_AA_12112005000000": {
@@ -2295,6 +2375,26 @@
       "side": "buy",
       "symbol": "RIOT"
     },
+    "FAST31E_RIOT_12141630000000": {
+      "day": "2026-12-14",
+      "entries": [
+        {
+          "id": "20261214113825331::f2254a19-4a50-4c75-9f7b-78a847821a79",
+          "price": 16.41,
+          "qty": 4.0,
+          "time": "2026-12-14T16:38:25.331502+00:00"
+        },
+        {
+          "id": "20261214113825942::5a4ff79d-5ea2-4ff8-bbaa-b7cb22276863",
+          "price": 16.4,
+          "qty": 10.0,
+          "time": "2026-12-14T16:38:25.942866+00:00"
+        }
+      ],
+      "exits": [],
+      "side": "sell",
+      "symbol": "RIOT"
+    },
     "FAST31E_RIVN_12111840000000": {
       "day": "2026-12-11",
       "entries": [
@@ -2396,6 +2496,6 @@
     }
   },
   "started_at": "2026-12-11T13:32:30.499860+00:00",
-  "updated_at": "2026-12-14T16:33:50.297773+00:00",
+  "updated_at": "2026-12-14T16:38:28.217148+00:00",
   "version": 1
 }
