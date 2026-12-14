@@ -40,15 +40,15 @@
       }
     }
   },
-  "started_at": "2026-12-11T13:32:30.499860+00:00",
-  "updated_at": "2026-12-12T12:49:53.781056+00:00",
   "recovery_events": [
     {
       "day": "2026-12-11",
-      "recovered_at": "2026-12-12T12:49:53.781056+00:00",
-      "reason": "Collector stopped on Alpaca sell_short activity alias; repaired and reconstructed from stored fills and IEX minute bars",
       "quality": "post-session reconstruction; minute gaps and excluded partial entry minutes; not uninterrupted live monitoring",
+      "reason": "Collector stopped on Alpaca sell_short activity alias; repaired and reconstructed from stored fills and IEX minute bars",
+      "recovered_at": "2026-12-12T12:49:53.781056+00:00",
       "workflow_run": 48976225808
     }
-  ]
+  ],
+  "started_at": "2026-12-11T13:32:30.499860+00:00",
+  "updated_at": "2026-12-14T14:30:29.267111+00:00"
 }
