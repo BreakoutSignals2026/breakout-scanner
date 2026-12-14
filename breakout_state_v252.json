@@ -25,7 +25,7 @@
       "technical_signals": 13
     }
   },
-  "daily_diagnostics_notice": "2026-12-11",
+  "daily_diagnostics_notice": "2026-12-14",
   "daily_start_notice": "2026-12-14",
   "last_scan_diagnostics": {
     "counts": {
@@ -1631,13 +1631,15 @@
     "B252_MSFT_202612141510": {
       "client_id": "B252_MSFT_202612141510",
       "entry_id": "31b75cb4-67ff-4271-a3ee-60fc9665a3e4",
+      "eod_client_id": "B252_EOD_MSFT_202612141510",
+      "eod_order_id": "45af5c42-1bc9-43e4-a69e-aef2a61cd7fd",
       "planned_risk": 4.723,
       "qty": 3,
       "reference_entry": 428.64,
-      "result_logged": false,
+      "result_logged": true,
       "side": "SELL",
       "signal_candle": "2026-12-14T15:10:00-05:00",
-      "status": "open",
+      "status": "closed",
       "stop": 429.62,
       "submitted": "2026-12-14T20:17:06+00:00",
       "symbol": "MSFT",
