@@ -24,7 +24,11 @@
       "phase": "watching"
     },
     "CDE": {
-      "phase": "pending",
+      "entry": 12.48875,
+      "entry_bar": "2026-12-14T20:20:00+00:00",
+      "last_bar": "2026-12-14T20:20:00+00:00",
+      "phase": "open",
+      "qty": 11,
       "signal": {
         "bar_key": "2026-12-14T20:15:00+00:00",
         "breakout_level": 12.52,
@@ -47,7 +51,7 @@
     "HPQ": {
       "entry": 27.406287500000005,
       "entry_bar": "2026-12-14T19:05:00+00:00",
-      "last_bar": "2026-12-14T20:15:00+00:00",
+      "last_bar": "2026-12-14T20:20:00+00:00",
       "phase": "open",
       "qty": 5,
       "signal": {
