@@ -80,10 +80,10 @@
     },
     "2026-12-15": {
       "actual_fast": {
-        "closed_orders": 3,
+        "closed_orders": 4,
         "entry_qty": 98.0,
         "fees": "not allocated; gross only",
-        "realized_gross_pnl_closed_orders": -3.3100000000000023
+        "realized_gross_pnl_closed_orders": -5.399999999999977
       },
       "inverse": {
         "closed_fill_lots": 1,
@@ -128,5 +128,5 @@
     }
   ],
   "started_at": "2026-12-11T13:32:30.499860+00:00",
-  "updated_at": "2026-12-15T17:33:07.425194+00:00"
+  "updated_at": "2026-12-15T17:37:42.921052+00:00"
 }
