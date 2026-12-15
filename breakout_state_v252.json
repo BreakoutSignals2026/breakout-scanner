@@ -12,45 +12,42 @@
     "TSLA": "2026-12-01T11:25:00-05:00"
   },
   "daily_diagnostics": {
-    "date": "2026-12-14",
-    "scans": 61,
+    "date": "2026-12-15",
+    "scans": 1,
     "totals": {
-      "bez_potvrdeneho_breakoutu": 67,
-      "blocked_positions": 17,
-      "exceptions": 11,
-      "malo_5min_sviecok": 172,
-      "nizky_relativny_objem": 341,
-      "submitted": 2,
-      "symbols_checked": 593,
-      "technical_signals": 13
+      "blocked_positions": 0,
+      "exceptions": 0,
+      "malo_5min_sviecok": 10,
+      "submitted": 0,
+      "symbols_checked": 10,
+      "technical_signals": 0
     }
   },
   "daily_diagnostics_notice": "2026-12-14",
-  "daily_start_notice": "2026-12-14",
+  "daily_start_notice": "2026-12-15",
   "last_scan_diagnostics": {
     "counts": {
-      "bez_potvrdeneho_breakoutu": 1,
-      "blocked_positions": 1,
-      "exceptions": 1,
-      "nizky_relativny_objem": 7,
-      "scan_seconds": 73.4,
+      "blocked_positions": 0,
+      "exceptions": 0,
+      "malo_5min_sviecok": 10,
+      "scan_seconds": 81.1,
       "submitted": 0,
-      "symbols_checked": 9,
-      "technical_signals": 1,
-      "time_ny": "2026-12-14T15:28:49-05:00"
+      "symbols_checked": 10,
+      "technical_signals": 0,
+      "time_ny": "2026-12-15T09:35:30-05:00"
     },
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "symbols": {
-      "AAPL": "nizky_relativny_objem",
-      "AMD": "nizky_relativny_objem",
-      "AMZN": "nizky_relativny_objem",
-      "GOOGL": "bez_potvrdeneho_breakoutu",
-      "INTC": "nizky_relativny_objem",
-      "META": "nizky_relativny_objem",
-      "MRVL": "MRVL: IEX spread 2.960% nad 0.3%",
-      "MSFT": "position_or_order_blocked",
-      "NVDA": "nizky_relativny_objem",
-      "TSLA": "nizky_relativny_objem"
+      "AAPL": "malo_5min_sviecok",
+      "AMD": "malo_5min_sviecok",
+      "AMZN": "malo_5min_sviecok",
+      "GOOGL": "malo_5min_sviecok",
+      "INTC": "malo_5min_sviecok",
+      "META": "malo_5min_sviecok",
+      "MRVL": "malo_5min_sviecok",
+      "MSFT": "malo_5min_sviecok",
+      "NVDA": "malo_5min_sviecok",
+      "TSLA": "malo_5min_sviecok"
     }
   },
   "trades": {
