@@ -9,7 +9,7 @@
           "entry_time": "2026-12-15T16:24:23.041376+00:00",
           "extreme": 5.255,
           "key": "20261215112423041::c8cb7ea2-c43d-47d6-a710-5d2c5f9f8485",
-          "last": "2026-12-15T19:44:00Z",
+          "last": "2026-12-15T19:48:00Z",
           "missing_minutes": 9,
           "partial_entry_minute_excluded": true,
           "qty": 10.0,
@@ -28,7 +28,7 @@
           "entry_time": "2026-12-15T16:24:24.126277+00:00",
           "extreme": 5.255,
           "key": "20261215112424126::ee0c43d7-0e66-4b00-a1f1-2a0cdd42183b",
-          "last": "2026-12-15T19:44:00Z",
+          "last": "2026-12-15T19:48:00Z",
           "missing_minutes": 9,
           "partial_entry_minute_excluded": true,
           "qty": 30.0,
@@ -47,8 +47,8 @@
           "entry_time": "2026-12-15T18:10:12.797673+00:00",
           "extreme": 12.525,
           "key": "20261215131012797::9b5a5d42-cd88-4623-9552-267c98fcdcf3",
-          "last": "2026-12-15T19:44:00Z",
-          "missing_minutes": 19,
+          "last": "2026-12-15T19:48:00Z",
+          "missing_minutes": 20,
           "partial_entry_minute_excluded": true,
           "qty": 18.0,
           "reference": 12.655,
@@ -64,8 +64,9 @@
           "eligible": "2026-12-15T19:47:00+00:00",
           "entry": 34.92253000000001,
           "entry_time": "2026-12-15T19:46:14.291383+00:00",
-          "extreme": 34.95,
+          "extreme": 34.9,
           "key": "20261215144614291::288f7269-3ee4-4da0-bc2b-505725289599",
+          "last": "2026-12-15T19:48:00Z",
           "missing_minutes": 0,
           "partial_entry_minute_excluded": true,
           "qty": 2.0,
@@ -82,8 +83,9 @@
           "eligible": "2026-12-15T19:47:00+00:00",
           "entry": 34.92253000000001,
           "entry_time": "2026-12-15T19:46:15.421053+00:00",
-          "extreme": 34.95,
+          "extreme": 34.9,
           "key": "20261215144615421::cf2180ce-85cd-4960-ae5f-86c6268901db",
+          "last": "2026-12-15T19:48:00Z",
           "missing_minutes": 0,
           "partial_entry_minute_excluded": true,
           "qty": 4.0,
@@ -1433,8 +1435,8 @@
           "entry_time": "2026-12-15T18:10:12.797673+00:00",
           "extreme": 12.655,
           "key": "20261215131012797::9b5a5d42-cd88-4623-9552-267c98fcdcf3",
-          "last": "2026-12-15T19:44:00Z",
-          "missing_minutes": 19,
+          "last": "2026-12-15T19:48:00Z",
+          "missing_minutes": 20,
           "partial_entry_minute_excluded": true,
           "qty": 18.0,
           "reference": 12.655,
@@ -1452,6 +1454,7 @@
           "entry_time": "2026-12-15T19:46:14.291383+00:00",
           "extreme": 34.95,
           "key": "20261215144614291::288f7269-3ee4-4da0-bc2b-505725289599",
+          "last": "2026-12-15T19:48:00Z",
           "missing_minutes": 0,
           "partial_entry_minute_excluded": true,
           "qty": 2.0,
@@ -1470,6 +1473,7 @@
           "entry_time": "2026-12-15T19:46:15.421053+00:00",
           "extreme": 34.95,
           "key": "20261215144615421::cf2180ce-85cd-4960-ae5f-86c6268901db",
+          "last": "2026-12-15T19:48:00Z",
           "missing_minutes": 0,
           "partial_entry_minute_excluded": true,
           "qty": 4.0,
@@ -2877,7 +2881,7 @@
       "unresolved_at_close": 0
     },
     "2026-12-15": {
-      "at": "2026-12-15T19:46:17.135400+00:00",
+      "at": "2026-12-15T19:50:51.101095+00:00",
       "cutoff": "2026-12-15T20:45:00+00:00",
       "session_close": "2026-12-15T21:00:00+00:00",
       "symbols_with_bars": 3,
@@ -3046,6 +3050,7 @@
       "symbol": "GME"
     },
     "6552a766-35b8-40d5-aece-177562b21180": null,
+    "67bf294d-5f81-4f82-b88a-1599721b387c": null,
     "68e94e4f-fd0e-45fb-985c-0d2425fa033a": {
       "client_order_id": "FAST31E_RIOT_12151800000000",
       "side": "buy",
@@ -3516,7 +3521,9 @@
     "20261215142049165::274a2102-c80c-48ce-8486-ef993d8a0629",
     "20261215143227933::1b6858ec-a2c1-4f31-88c8-0d167ce74e77",
     "20261215144614291::288f7269-3ee4-4da0-bc2b-505725289599",
-    "20261215144615421::cf2180ce-85cd-4960-ae5f-86c6268901db"
+    "20261215144615421::cf2180ce-85cd-4960-ae5f-86c6268901db",
+    "20261215145047756::fc287b6f-c7b7-4ea4-89c3-f52bb38d3b11",
+    "20261215145048886::ba059fce-0c32-4446-8f2e-76eae56d3e56"
   ],
   "sources": {
     "FAST31E_AAL_12151800000000": {
@@ -4722,6 +4729,6 @@
     }
   },
   "started_at": "2026-12-11T13:32:30.499860+00:00",
-  "updated_at": "2026-12-15T19:46:17.135400+00:00",
+  "updated_at": "2026-12-15T19:50:51.101095+00:00",
   "version": 1
 }
