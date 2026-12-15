@@ -1529,3 +1529,7 @@
 {"timestamp": "2026-12-15T20:45:35+00:00", "action": "eod_stop_cancel_requested", "symbol": "CELH", "id": "bab8042f-af5d-421b-ab29-a8c00ac2c5dd"}
 {"timestamp": "2026-12-15T20:45:36+00:00", "action": "eod_stop_cancel_requested", "symbol": "CHWY", "id": "6d0f798d-6d63-4fe7-822d-56b9e242d02e"}
 {"timestamp": "2026-12-15T20:45:37+00:00", "action": "eod_stop_cancel_requested", "symbol": "RGTI", "id": "d48043d7-7b7c-440d-92ca-fcfc8f53cf1d"}
+{"timestamp": "2026-12-15T20:46:11+00:00", "action": "eod_close_submitted", "symbol": "AAL", "qty": 18, "order_id": "6eeadaf5-2860-47b2-8b85-5a5aba7873b8"}
+{"timestamp": "2026-12-15T20:46:12+00:00", "action": "eod_close_submitted", "symbol": "CELH", "qty": 6, "order_id": "d70f64c6-3967-4d0c-bf4e-a2bb33fa3e94"}
+{"timestamp": "2026-12-15T20:46:13+00:00", "action": "eod_close_submitted", "symbol": "CHWY", "qty": 8, "order_id": "ff4e7324-ba6a-4eaf-a5e5-ea4925b2618a"}
+{"timestamp": "2026-12-15T20:46:14+00:00", "action": "eod_close_submitted", "symbol": "RGTI", "qty": 18, "order_id": "9d93c1d7-1066-43cc-a3b4-5d3a1a3f7f09"}
