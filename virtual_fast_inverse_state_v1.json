@@ -9,8 +9,8 @@
           "entry_time": "2026-12-15T18:10:12.797673+00:00",
           "extreme": 12.525,
           "key": "20261215131012797::9b5a5d42-cd88-4623-9552-267c98fcdcf3",
-          "last": "2026-12-15T20:11:00Z",
-          "missing_minutes": 22,
+          "last": "2026-12-15T20:16:00Z",
+          "missing_minutes": 23,
           "partial_entry_minute_excluded": true,
           "qty": 18.0,
           "reference": 12.655,
@@ -28,8 +28,8 @@
           "entry_time": "2026-12-15T19:46:14.291383+00:00",
           "extreme": 34.9,
           "key": "20261215144614291::288f7269-3ee4-4da0-bc2b-505725289599",
-          "last": "2026-12-15T20:11:00Z",
-          "missing_minutes": 3,
+          "last": "2026-12-15T20:15:00Z",
+          "missing_minutes": 4,
           "partial_entry_minute_excluded": true,
           "qty": 2.0,
           "reference": 34.95,
@@ -47,8 +47,8 @@
           "entry_time": "2026-12-15T19:46:15.421053+00:00",
           "extreme": 34.9,
           "key": "20261215144615421::cf2180ce-85cd-4960-ae5f-86c6268901db",
-          "last": "2026-12-15T20:11:00Z",
-          "missing_minutes": 3,
+          "last": "2026-12-15T20:15:00Z",
+          "missing_minutes": 4,
           "partial_entry_minute_excluded": true,
           "qty": 4.0,
           "reference": 34.95,
@@ -58,6 +58,42 @@
           "spread": 0.02,
           "spread_source": "FAST observed entry spread",
           "symbol": "CELH"
+        },
+        "20261215151818851::2f64227f-18c2-4aa1-9950-6ffad0056e49": {
+          "day": "2026-12-15",
+          "eligible": "2026-12-15T20:19:00+00:00",
+          "entry": 10.564715,
+          "entry_time": "2026-12-15T20:18:18.851038+00:00",
+          "extreme": 10.575,
+          "key": "20261215151818851::2f64227f-18c2-4aa1-9950-6ffad0056e49",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 6.0,
+          "reference": 10.575,
+          "side": "sell",
+          "source_cid": "FAST31E_RGTI_12152010000000",
+          "source_entry": 10.58,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "RGTI"
+        },
+        "20261215151819708::448d6158-026e-459b-8471-775e2e0adbc6": {
+          "day": "2026-12-15",
+          "eligible": "2026-12-15T20:19:00+00:00",
+          "entry": 10.564715,
+          "entry_time": "2026-12-15T20:18:19.708175+00:00",
+          "extreme": 10.575,
+          "key": "20261215151819708::448d6158-026e-459b-8471-775e2e0adbc6",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 12.0,
+          "reference": 10.575,
+          "side": "sell",
+          "source_cid": "FAST31E_RGTI_12152010000000",
+          "source_entry": 10.58,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "RGTI"
         }
       },
       "results": [
@@ -1447,8 +1483,8 @@
           "entry_time": "2026-12-15T18:10:12.797673+00:00",
           "extreme": 12.655,
           "key": "20261215131012797::9b5a5d42-cd88-4623-9552-267c98fcdcf3",
-          "last": "2026-12-15T20:11:00Z",
-          "missing_minutes": 22,
+          "last": "2026-12-15T20:16:00Z",
+          "missing_minutes": 23,
           "partial_entry_minute_excluded": true,
           "qty": 18.0,
           "reference": 12.655,
@@ -1466,8 +1502,8 @@
           "entry_time": "2026-12-15T19:46:14.291383+00:00",
           "extreme": 35.14,
           "key": "20261215144614291::288f7269-3ee4-4da0-bc2b-505725289599",
-          "last": "2026-12-15T20:11:00Z",
-          "missing_minutes": 3,
+          "last": "2026-12-15T20:15:00Z",
+          "missing_minutes": 4,
           "partial_entry_minute_excluded": true,
           "qty": 2.0,
           "reference": 34.95,
@@ -1485,8 +1521,8 @@
           "entry_time": "2026-12-15T19:46:15.421053+00:00",
           "extreme": 35.14,
           "key": "20261215144615421::cf2180ce-85cd-4960-ae5f-86c6268901db",
-          "last": "2026-12-15T20:11:00Z",
-          "missing_minutes": 3,
+          "last": "2026-12-15T20:15:00Z",
+          "missing_minutes": 4,
           "partial_entry_minute_excluded": true,
           "qty": 4.0,
           "reference": 34.95,
@@ -1496,6 +1532,42 @@
           "spread": 0.02,
           "spread_source": "FAST observed entry spread",
           "symbol": "CELH"
+        },
+        "20261215151818851::2f64227f-18c2-4aa1-9950-6ffad0056e49": {
+          "day": "2026-12-15",
+          "eligible": "2026-12-15T20:19:00+00:00",
+          "entry": 10.585289999999999,
+          "entry_time": "2026-12-15T20:18:18.851038+00:00",
+          "extreme": 10.575,
+          "key": "20261215151818851::2f64227f-18c2-4aa1-9950-6ffad0056e49",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 6.0,
+          "reference": 10.575,
+          "side": "buy",
+          "source_cid": "FAST31E_RGTI_12152010000000",
+          "source_entry": 10.58,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "RGTI"
+        },
+        "20261215151819708::448d6158-026e-459b-8471-775e2e0adbc6": {
+          "day": "2026-12-15",
+          "eligible": "2026-12-15T20:19:00+00:00",
+          "entry": 10.585289999999999,
+          "entry_time": "2026-12-15T20:18:19.708175+00:00",
+          "extreme": 10.575,
+          "key": "20261215151819708::448d6158-026e-459b-8471-775e2e0adbc6",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 12.0,
+          "reference": 10.575,
+          "side": "buy",
+          "source_cid": "FAST31E_RGTI_12152010000000",
+          "source_entry": 10.58,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "RGTI"
         }
       },
       "results": [
@@ -2893,10 +2965,10 @@
       "unresolved_at_close": 0
     },
     "2026-12-15": {
-      "at": "2026-12-15T20:13:41.036162+00:00",
+      "at": "2026-12-15T20:18:23.801212+00:00",
       "cutoff": "2026-12-15T20:45:00+00:00",
       "session_close": "2026-12-15T21:00:00+00:00",
-      "symbols_with_bars": 2,
+      "symbols_with_bars": 3,
       "unresolved_at_close": null
     }
   },
@@ -3247,6 +3319,11 @@
       "side": "sell",
       "symbol": "SNAP"
     },
+    "def6bf8c-29ef-4a6f-8f11-125bf6450647": {
+      "client_order_id": "FAST31E_RGTI_12152010000000",
+      "side": "buy",
+      "symbol": "RGTI"
+    },
     "e31387c8-2ffd-4ac9-983b-f008682caf98": {
       "client_order_id": "FAST31E_SNAP_12112010000000",
       "side": "sell",
@@ -3535,7 +3612,9 @@
     "20261215144614291::288f7269-3ee4-4da0-bc2b-505725289599",
     "20261215144615421::cf2180ce-85cd-4960-ae5f-86c6268901db",
     "20261215145047756::fc287b6f-c7b7-4ea4-89c3-f52bb38d3b11",
-    "20261215145048886::ba059fce-0c32-4446-8f2e-76eae56d3e56"
+    "20261215145048886::ba059fce-0c32-4446-8f2e-76eae56d3e56",
+    "20261215151818851::2f64227f-18c2-4aa1-9950-6ffad0056e49",
+    "20261215151819708::448d6158-026e-459b-8471-775e2e0adbc6"
   ],
   "sources": {
     "FAST31E_AAL_12151800000000": {
@@ -4370,6 +4449,26 @@
       "side": "sell",
       "symbol": "RGTI"
     },
+    "FAST31E_RGTI_12152010000000": {
+      "day": "2026-12-15",
+      "entries": [
+        {
+          "id": "20261215151818851::2f64227f-18c2-4aa1-9950-6ffad0056e49",
+          "price": 10.58,
+          "qty": 6.0,
+          "time": "2026-12-15T20:18:18.851038+00:00"
+        },
+        {
+          "id": "20261215151819708::448d6158-026e-459b-8471-775e2e0adbc6",
+          "price": 10.58,
+          "qty": 12.0,
+          "time": "2026-12-15T20:18:19.708175+00:00"
+        }
+      ],
+      "exits": [],
+      "side": "buy",
+      "symbol": "RGTI"
+    },
     "FAST31E_RIOT_12111800000000": {
       "day": "2026-12-11",
       "entries": [
@@ -4741,6 +4840,6 @@
     }
   },
   "started_at": "2026-12-11T13:32:30.499860+00:00",
-  "updated_at": "2026-12-15T20:13:41.036162+00:00",
+  "updated_at": "2026-12-15T20:18:23.801212+00:00",
   "version": 1
 }
