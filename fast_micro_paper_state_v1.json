@@ -983,6 +983,21 @@
       "symbol": "KGC",
       "tp": 20.17
     },
+    "MICRO1_KGC_202612151255": {
+      "client_id": "MICRO1_KGC_202612151255",
+      "entry_id": "20f4b49f-58d2-485b-893e-5d7a756ea408",
+      "planned_risk": 0.899,
+      "qty": 7,
+      "reference_entry": 18.46,
+      "result_logged": false,
+      "side": "BUY",
+      "signal_candle": "2026-12-15T17:55:00+00:00",
+      "status": "pending",
+      "stop": 18.36,
+      "submitted": "2026-12-15T18:00:48+00:00",
+      "symbol": "KGC",
+      "tp": 18.71
+    },
     "MICRO1_LYFT_202610301250": {
       "client_id": "MICRO1_LYFT_202610301250",
       "entry_id": "d47edc4c-15c8-48a7-8256-d466315ab383",
