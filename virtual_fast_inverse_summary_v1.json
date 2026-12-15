@@ -81,7 +81,7 @@
     "2026-12-15": {
       "actual_fast": {
         "closed_orders": 5,
-        "entry_qty": 128.0,
+        "entry_qty": 134.0,
         "fees": "not allocated; gross only",
         "realized_gross_pnl_closed_orders": -6.359999999999957
       },
@@ -90,12 +90,12 @@
         "closed_orders": 4,
         "flat": 0,
         "losses": 3,
-        "open_fill_lots": 3,
-        "open_orders": 2,
+        "open_fill_lots": 5,
+        "open_orders": 3,
         "realized_net_pnl": -3.1174402500000693,
         "results_with_assumed_spread": 0,
         "results_with_data_gaps": 5,
-        "source_orders": 6,
+        "source_orders": 7,
         "wins": 1
       },
       "matched_closed_comparison": {
@@ -108,12 +108,12 @@
         "closed_orders": 5,
         "flat": 0,
         "losses": 4,
-        "open_fill_lots": 1,
-        "open_orders": 1,
+        "open_fill_lots": 3,
+        "open_orders": 2,
         "realized_net_pnl": -4.7063514299999145,
         "results_with_assumed_spread": 0,
         "results_with_data_gaps": 6,
-        "source_orders": 6,
+        "source_orders": 7,
         "wins": 1
       }
     }
@@ -128,5 +128,5 @@
     }
   ],
   "started_at": "2026-12-11T13:32:30.499860+00:00",
-  "updated_at": "2026-12-15T19:41:38.325684+00:00"
+  "updated_at": "2026-12-15T19:46:17.135400+00:00"
 }
