@@ -1,8 +1,8 @@
 {
   "daily": {
     "attempts": 6,
-    "closed": 4,
-    "pnl_usd": -3.3
+    "closed": 5,
+    "pnl_usd": -3.31
   },
   "date": "2026-12-15",
   "seen": [
@@ -53,26 +53,7 @@
       "phase": "watching"
     },
     "T": {
-      "entry": 22.331154999999995,
-      "entry_bar": "2026-12-15T19:10:00+00:00",
-      "last_bar": "2026-12-15T20:35:00+00:00",
-      "phase": "open",
-      "qty": 6,
-      "signal": {
-        "bar_key": "2026-12-15T19:05:00+00:00",
-        "breakout_level": 22.27,
-        "breakout_percent": 0.17961383026492658,
-        "entry_close": 22.31,
-        "prior_avg_bar_notional_usd": 353296.51,
-        "quote_spread": 0.019999999999999574,
-        "quote_spread_pct": 0.08964589870013254,
-        "rel_volume": 2.7877516558548825,
-        "side": "buy",
-        "signal_bar_notional_usd": 988310.69,
-        "signal_bar_shares": 44299,
-        "signal_bar_trades": 71,
-        "symbol": "T"
-      }
+      "phase": "closed"
     },
     "UPST": {
       "phase": "expired",
