@@ -1525,3 +1525,7 @@
 {"timestamp": "2026-12-15T20:18:23+00:00", "action": "exit_accepted", "symbol": "RGTI", "order_id": "d48043d7-7b7c-440d-92ca-fcfc8f53cf1d", "qty": 18}
 {"timestamp": "2026-12-15T20:22:59+00:00", "action": "entry_submitted", "symbol": "CHWY", "order_id": "3e9e3a22-9eee-4eaa-af19-e7e802910ddd", "requested_qty": 8, "reference": 26.5, "side": "sell", "estimated_risk": 2.7, "spread_percent": 0.075, "rel_volume": 1.597942592816335, "breakout_percent": 0.282485875706212, "bar_notional_usd": 204254.62, "quote_age_seconds": 0.094945, "chase_percent": 0.09442870632671795, "signal_age_seconds": 179}
 {"timestamp": "2026-12-15T20:23:03+00:00", "action": "exit_accepted", "symbol": "CHWY", "order_id": "6d0f798d-6d63-4fe7-822d-56b9e242d02e", "qty": 8}
+{"timestamp": "2026-12-15T20:45:34+00:00", "action": "eod_stop_cancel_requested", "symbol": "AAL", "id": "94b5a073-92b8-44dd-b85b-ad5508de825e"}
+{"timestamp": "2026-12-15T20:45:35+00:00", "action": "eod_stop_cancel_requested", "symbol": "CELH", "id": "bab8042f-af5d-421b-ab29-a8c00ac2c5dd"}
+{"timestamp": "2026-12-15T20:45:36+00:00", "action": "eod_stop_cancel_requested", "symbol": "CHWY", "id": "6d0f798d-6d63-4fe7-822d-56b9e242d02e"}
+{"timestamp": "2026-12-15T20:45:37+00:00", "action": "eod_stop_cancel_requested", "symbol": "RGTI", "id": "d48043d7-7b7c-440d-92ca-fcfc8f53cf1d"}
