@@ -1529,3 +1529,11 @@
 {"timestamp": "2026-12-15T20:45:35+00:00", "action": "eod_stop_cancel_requested", "symbol": "CELH", "id": "bab8042f-af5d-421b-ab29-a8c00ac2c5dd"}
 {"timestamp": "2026-12-15T20:45:36+00:00", "action": "eod_stop_cancel_requested", "symbol": "CHWY", "id": "6d0f798d-6d63-4fe7-822d-56b9e242d02e"}
 {"timestamp": "2026-12-15T20:45:37+00:00", "action": "eod_stop_cancel_requested", "symbol": "RGTI", "id": "d48043d7-7b7c-440d-92ca-fcfc8f53cf1d"}
+{"timestamp": "2026-12-15T20:46:11+00:00", "action": "eod_close_submitted", "symbol": "AAL", "qty": 18, "order_id": "6eeadaf5-2860-47b2-8b85-5a5aba7873b8"}
+{"timestamp": "2026-12-15T20:46:12+00:00", "action": "eod_close_submitted", "symbol": "CELH", "qty": 6, "order_id": "d70f64c6-3967-4d0c-bf4e-a2bb33fa3e94"}
+{"timestamp": "2026-12-15T20:46:13+00:00", "action": "eod_close_submitted", "symbol": "CHWY", "qty": 8, "order_id": "ff4e7324-ba6a-4eaf-a5e5-ea4925b2618a"}
+{"timestamp": "2026-12-15T20:46:14+00:00", "action": "eod_close_submitted", "symbol": "RGTI", "qty": 18, "order_id": "9d93c1d7-1066-43cc-a3b4-5d3a1a3f7f09"}
+{"timestamp": "2026-12-15T20:46:48+00:00", "action": "closed", "symbol": "AAL", "entry": 12.66, "exit": 12.62, "qty": 18.0, "side": "buy", "pnl": -0.72, "pnl_pct": -0.316, "reason": "koniec seansy", "holding_seconds": 9363}
+{"timestamp": "2026-12-15T20:46:49+00:00", "action": "closed", "symbol": "CELH", "entry": 34.96, "exit": 35.018333, "qty": 6.0, "side": "buy", "pnl": 0.35, "pnl_pct": 0.167, "reason": "koniec seansy", "holding_seconds": 3602}
+{"timestamp": "2026-12-15T20:46:49+00:00", "action": "closed", "symbol": "CHWY", "entry": 26.5, "exit": 26.26, "qty": 8.0, "side": "sell", "pnl": 1.92, "pnl_pct": 0.906, "reason": "koniec seansy", "holding_seconds": 1399}
+{"timestamp": "2026-12-15T20:46:50+00:00", "action": "closed", "symbol": "RGTI", "entry": 10.58, "exit": 10.67, "qty": 18.0, "side": "buy", "pnl": 1.62, "pnl_pct": 0.851, "reason": "koniec seansy", "holding_seconds": 1681}
