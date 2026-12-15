@@ -9,7 +9,7 @@
           "entry_time": "2026-12-15T16:24:23.041376+00:00",
           "extreme": 5.265,
           "key": "20261215112423041::c8cb7ea2-c43d-47d6-a710-5d2c5f9f8485",
-          "last": "2026-12-15T19:12:00Z",
+          "last": "2026-12-15T19:15:00Z",
           "missing_minutes": 7,
           "partial_entry_minute_excluded": true,
           "qty": 10.0,
@@ -28,7 +28,7 @@
           "entry_time": "2026-12-15T16:24:24.126277+00:00",
           "extreme": 5.265,
           "key": "20261215112424126::ee0c43d7-0e66-4b00-a1f1-2a0cdd42183b",
-          "last": "2026-12-15T19:12:00Z",
+          "last": "2026-12-15T19:15:00Z",
           "missing_minutes": 7,
           "partial_entry_minute_excluded": true,
           "qty": 30.0,
@@ -47,7 +47,7 @@
           "entry_time": "2026-12-15T18:05:22.136150+00:00",
           "extreme": 16.17,
           "key": "20261215130522136::5cb4e49f-de82-4e4d-9c98-828fb7cbbf74",
-          "last": "2026-12-15T19:12:00Z",
+          "last": "2026-12-15T19:16:00Z",
           "missing_minutes": 4,
           "partial_entry_minute_excluded": true,
           "qty": 8.0,
@@ -66,7 +66,7 @@
           "entry_time": "2026-12-15T18:05:23.403834+00:00",
           "extreme": 16.17,
           "key": "20261215130523403::14452486-88d5-404e-9f41-015fef7c256b",
-          "last": "2026-12-15T19:12:00Z",
+          "last": "2026-12-15T19:16:00Z",
           "missing_minutes": 4,
           "partial_entry_minute_excluded": true,
           "qty": 3.0,
@@ -85,7 +85,7 @@
           "entry_time": "2026-12-15T18:05:23.945551+00:00",
           "extreme": 16.17,
           "key": "20261215130523945::89405432-03fc-4f4c-9a72-33ccb99111f1",
-          "last": "2026-12-15T19:12:00Z",
+          "last": "2026-12-15T19:16:00Z",
           "missing_minutes": 4,
           "partial_entry_minute_excluded": true,
           "qty": 1.0,
@@ -104,8 +104,8 @@
           "entry_time": "2026-12-15T18:10:12.797673+00:00",
           "extreme": 12.53,
           "key": "20261215131012797::9b5a5d42-cd88-4623-9552-267c98fcdcf3",
-          "last": "2026-12-15T19:12:00Z",
-          "missing_minutes": 15,
+          "last": "2026-12-15T19:16:00Z",
+          "missing_minutes": 18,
           "partial_entry_minute_excluded": true,
           "qty": 18.0,
           "reference": 12.655,
@@ -1379,8 +1379,8 @@
           "entry_time": "2026-12-15T18:10:12.797673+00:00",
           "extreme": 12.655,
           "key": "20261215131012797::9b5a5d42-cd88-4623-9552-267c98fcdcf3",
-          "last": "2026-12-15T19:12:00Z",
-          "missing_minutes": 15,
+          "last": "2026-12-15T19:16:00Z",
+          "missing_minutes": 18,
           "partial_entry_minute_excluded": true,
           "qty": 18.0,
           "reference": 12.655,
@@ -2787,7 +2787,7 @@
       "unresolved_at_close": 0
     },
     "2026-12-15": {
-      "at": "2026-12-15T19:14:15.914357+00:00",
+      "at": "2026-12-15T19:18:49.641747+00:00",
       "cutoff": "2026-12-15T20:45:00+00:00",
       "session_close": "2026-12-15T21:00:00+00:00",
       "symbols_with_bars": 3,
@@ -3116,6 +3116,7 @@
       "side": "sell",
       "symbol": "BB"
     },
+    "d7d5c788-0052-4b35-94ed-3cdbd646ce3e": null,
     "d90587e5-2f9f-40aa-b947-866bc81fb6ac": {
       "client_order_id": "FAST31E_RIVN_12151605000000",
       "side": "buy",
@@ -3411,7 +3412,10 @@
     "20261215140720651::b0c2d490-f7bb-4d3b-8af1-97896865cd00",
     "20261215141010706::5e44f6ec-5990-4c8a-9a43-66cfbb2bd386",
     "20261215141012497::e188b16c-1e84-48dd-80f3-1e5514c340bc",
-    "20261215141047488::48b3be41-fb65-4200-b55d-d798bc4d0f32"
+    "20261215141047488::48b3be41-fb65-4200-b55d-d798bc4d0f32",
+    "20261215141602253::7d91326c-87ba-4bc6-a6af-e0fa9d259590",
+    "20261215141603519::7d1a05f6-d2c0-46be-bf94-dbe0c6500659",
+    "20261215141604287::ecff3a5d-1648-4d40-81da-245cf9eb21f3"
   ],
   "sources": {
     "FAST31E_AAL_12151800000000": {
@@ -4597,6 +4601,6 @@
     }
   },
   "started_at": "2026-12-11T13:32:30.499860+00:00",
-  "updated_at": "2026-12-15T19:14:15.914357+00:00",
+  "updated_at": "2026-12-15T19:18:49.641747+00:00",
   "version": 1
 }
