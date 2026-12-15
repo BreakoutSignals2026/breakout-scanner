@@ -1,11 +1,14 @@
 {
   "daily": {
-    "attempts": 0,
+    "attempts": 2,
     "closed": 0,
     "pnl_usd": 0.0
   },
   "date": "2026-12-15",
-  "seen": [],
+  "seen": [
+    "LYFT:2026-12-15T15:55:00+00:00:sell",
+    "UPST:2026-12-15T15:55:00+00:00:sell"
+  ],
   "symbols": {
     "AG": {
       "phase": "watching"
@@ -26,7 +29,22 @@
       "phase": "watching"
     },
     "LYFT": {
-      "phase": "watching"
+      "phase": "pending",
+      "signal": {
+        "bar_key": "2026-12-15T15:55:00+00:00",
+        "breakout_level": 14.165,
+        "breakout_percent": 0.5647723261560064,
+        "entry_close": 14.085,
+        "prior_avg_bar_notional_usd": 133029.47,
+        "quote_spread": 0.009999999999999787,
+        "quote_spread_pct": 0.07089684509039196,
+        "rel_volume": 1.5740734109221126,
+        "side": "sell",
+        "signal_bar_notional_usd": 206373.42,
+        "signal_bar_shares": 14652,
+        "signal_bar_trades": 94,
+        "symbol": "LYFT"
+      }
     },
     "NCLH": {
       "phase": "watching"
@@ -38,7 +56,22 @@
       "phase": "watching"
     },
     "UPST": {
-      "phase": "watching"
+      "phase": "pending",
+      "signal": {
+        "bar_key": "2026-12-15T15:55:00+00:00",
+        "breakout_level": 15.77,
+        "breakout_percent": 0.5707038681039941,
+        "entry_close": 15.68,
+        "prior_avg_bar_notional_usd": 24165.08,
+        "quote_spread": 0.02999999999999936,
+        "quote_spread_pct": 0.19150973507819574,
+        "rel_volume": 2.8031116467623534,
+        "side": "sell",
+        "signal_bar_notional_usd": 66859.52,
+        "signal_bar_shares": 4264,
+        "signal_bar_trades": 67,
+        "symbol": "UPST"
+      }
     },
     "XPEV": {
       "phase": "watching"
