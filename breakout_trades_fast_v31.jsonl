@@ -1509,3 +1509,4 @@
 {"timestamp": "2026-12-15T16:10:41+00:00", "action": "exit_accepted", "symbol": "RIVN", "order_id": "b5918858-b33e-4394-8439-876d8fbf6017", "qty": 19}
 {"timestamp": "2026-12-15T16:24:21+00:00", "action": "entry_submitted", "symbol": "SNAP", "order_id": "501a6ffc-6bf0-43b8-af9f-e217986eff32", "requested_qty": 40, "reference": 5.34, "side": "buy", "estimated_risk": 2.96, "spread_percent": 0.187, "rel_volume": 1.564279561247344, "breakout_percent": 0.3762935089369628, "bar_notional_usd": 363297.49, "quote_age_seconds": 0.953936, "chase_percent": 0.09372071227741131, "signal_age_seconds": 262}
 {"timestamp": "2026-12-15T16:24:27+00:00", "action": "exit_accepted", "symbol": "SNAP", "order_id": "dd8b8be6-2fc1-4327-8d22-3e774374117f", "qty": 40}
+{"timestamp": "2026-12-15T16:47:12+00:00", "action": "closed", "symbol": "RIVN", "entry": 12.05, "exit": 12.04, "qty": 19.0, "side": "buy", "pnl": -0.19, "pnl_pct": -0.083, "reason": "trailing stop", "holding_seconds": 1948}
