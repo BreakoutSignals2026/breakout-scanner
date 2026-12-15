@@ -2,7 +2,7 @@
   "cooldown": {
     "AAPL": "2026-12-10T13:00:00-05:00",
     "AMD": "2026-12-15T13:05:00-05:00",
-    "AMZN": "2026-12-09T14:00:00-05:00",
+    "AMZN": "2026-12-15T14:00:00-05:00",
     "GOOGL": "2026-12-10T14:55:00-05:00",
     "INTC": "2026-12-10T12:55:00-05:00",
     "META": "2026-12-11T13:35:00-05:00",
@@ -13,16 +13,16 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-15",
-    "scans": 46,
+    "scans": 47,
     "totals": {
       "bez_potvrdeneho_breakoutu": 47,
       "blocked_positions": 1,
       "exceptions": 4,
       "malo_5min_sviecok": 171,
-      "nizky_relativny_objem": 236,
-      "submitted": 1,
-      "symbols_checked": 459,
-      "technical_signals": 5
+      "nizky_relativny_objem": 245,
+      "submitted": 2,
+      "symbols_checked": 469,
+      "technical_signals": 6
     }
   },
   "daily_diagnostics_notice": "2026-12-14",
@@ -31,18 +31,18 @@
     "counts": {
       "blocked_positions": 0,
       "exceptions": 0,
-      "nizky_relativny_objem": 10,
-      "scan_seconds": 80.4,
-      "submitted": 0,
+      "nizky_relativny_objem": 9,
+      "scan_seconds": 80.9,
+      "submitted": 1,
       "symbols_checked": 10,
-      "technical_signals": 0,
-      "time_ny": "2026-12-15T14:01:40-05:00"
+      "technical_signals": 1,
+      "time_ny": "2026-12-15T14:07:34-05:00"
     },
     "date": "2026-12-15",
     "symbols": {
       "AAPL": "nizky_relativny_objem",
       "AMD": "nizky_relativny_objem",
-      "AMZN": "nizky_relativny_objem",
+      "AMZN": "order_submitted",
       "GOOGL": "nizky_relativny_objem",
       "INTC": "nizky_relativny_objem",
       "META": "nizky_relativny_objem",
@@ -630,6 +630,21 @@
       "submitted": "2026-12-09T19:05:21+00:00",
       "symbol": "AMZN",
       "tp": 254.89
+    },
+    "B252_AMZN_202612151400": {
+      "client_id": "B252_AMZN_202612151400",
+      "entry_id": "54036c6e-5231-4227-8d0c-79a0a5b44989",
+      "planned_risk": 4.849,
+      "qty": 3,
+      "reference_entry": 252.57,
+      "result_logged": false,
+      "side": "SELL",
+      "signal_candle": "2026-12-15T14:00:00-05:00",
+      "status": "pending",
+      "stop": 253.37,
+      "submitted": "2026-12-15T19:07:18+00:00",
+      "symbol": "AMZN",
+      "tp": 250.97
     },
     "B252_GOOGL_202610301245": {
       "client_id": "B252_GOOGL_202610301245",
