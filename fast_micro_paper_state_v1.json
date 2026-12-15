@@ -203,6 +203,21 @@
       "symbol": "AG",
       "tp": 12.45
     },
+    "MICRO1_AG_202612151300": {
+      "client_id": "MICRO1_AG_202612151300",
+      "entry_id": "713c8e08-a93d-44ff-ac04-5f5a964c61bf",
+      "planned_risk": 0.984,
+      "qty": 12,
+      "reference_entry": 11.99,
+      "result_logged": false,
+      "side": "BUY",
+      "signal_candle": "2026-12-15T18:00:00+00:00",
+      "status": "pending",
+      "stop": 11.93,
+      "submitted": "2026-12-15T18:05:48+00:00",
+      "symbol": "AG",
+      "tp": 12.14
+    },
     "MICRO1_CDE_202611021405": {
       "client_id": "MICRO1_CDE_202611021405",
       "entry_id": "1be2ce1c-5a96-4f49-b0f2-737087fad179",
@@ -992,7 +1007,7 @@
       "result_logged": false,
       "side": "BUY",
       "signal_candle": "2026-12-15T17:55:00+00:00",
-      "status": "pending",
+      "status": "open",
       "stop": 18.36,
       "submitted": "2026-12-15T18:00:48+00:00",
       "symbol": "KGC",
