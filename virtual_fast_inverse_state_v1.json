@@ -9,8 +9,8 @@
           "entry_time": "2026-12-15T18:10:12.797673+00:00",
           "extreme": 12.525,
           "key": "20261215131012797::9b5a5d42-cd88-4623-9552-267c98fcdcf3",
-          "last": "2026-12-15T20:02:00Z",
-          "missing_minutes": 21,
+          "last": "2026-12-15T20:07:00Z",
+          "missing_minutes": 22,
           "partial_entry_minute_excluded": true,
           "qty": 18.0,
           "reference": 12.655,
@@ -28,7 +28,7 @@
           "entry_time": "2026-12-15T19:46:14.291383+00:00",
           "extreme": 34.9,
           "key": "20261215144614291::288f7269-3ee4-4da0-bc2b-505725289599",
-          "last": "2026-12-15T20:02:00Z",
+          "last": "2026-12-15T20:06:00Z",
           "missing_minutes": 1,
           "partial_entry_minute_excluded": true,
           "qty": 2.0,
@@ -47,7 +47,7 @@
           "entry_time": "2026-12-15T19:46:15.421053+00:00",
           "extreme": 34.9,
           "key": "20261215144615421::cf2180ce-85cd-4960-ae5f-86c6268901db",
-          "last": "2026-12-15T20:02:00Z",
+          "last": "2026-12-15T20:06:00Z",
           "missing_minutes": 1,
           "partial_entry_minute_excluded": true,
           "qty": 4.0,
@@ -1447,8 +1447,8 @@
           "entry_time": "2026-12-15T18:10:12.797673+00:00",
           "extreme": 12.655,
           "key": "20261215131012797::9b5a5d42-cd88-4623-9552-267c98fcdcf3",
-          "last": "2026-12-15T20:02:00Z",
-          "missing_minutes": 21,
+          "last": "2026-12-15T20:07:00Z",
+          "missing_minutes": 22,
           "partial_entry_minute_excluded": true,
           "qty": 18.0,
           "reference": 12.655,
@@ -1466,7 +1466,7 @@
           "entry_time": "2026-12-15T19:46:14.291383+00:00",
           "extreme": 35.14,
           "key": "20261215144614291::288f7269-3ee4-4da0-bc2b-505725289599",
-          "last": "2026-12-15T20:02:00Z",
+          "last": "2026-12-15T20:06:00Z",
           "missing_minutes": 1,
           "partial_entry_minute_excluded": true,
           "qty": 2.0,
@@ -1485,7 +1485,7 @@
           "entry_time": "2026-12-15T19:46:15.421053+00:00",
           "extreme": 35.14,
           "key": "20261215144615421::cf2180ce-85cd-4960-ae5f-86c6268901db",
-          "last": "2026-12-15T20:02:00Z",
+          "last": "2026-12-15T20:06:00Z",
           "missing_minutes": 1,
           "partial_entry_minute_excluded": true,
           "qty": 4.0,
@@ -2893,10 +2893,10 @@
       "unresolved_at_close": 0
     },
     "2026-12-15": {
-      "at": "2026-12-15T20:04:33.165440+00:00",
+      "at": "2026-12-15T20:09:07.532631+00:00",
       "cutoff": "2026-12-15T20:45:00+00:00",
       "session_close": "2026-12-15T21:00:00+00:00",
-      "symbols_with_bars": 3,
+      "symbols_with_bars": 2,
       "unresolved_at_close": null
     }
   },
@@ -4741,6 +4741,6 @@
     }
   },
   "started_at": "2026-12-11T13:32:30.499860+00:00",
-  "updated_at": "2026-12-15T20:04:33.165440+00:00",
+  "updated_at": "2026-12-15T20:09:07.532631+00:00",
   "version": 1
 }
