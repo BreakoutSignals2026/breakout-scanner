@@ -1,6 +1,6 @@
 {
   "daily": {
-    "attempts": 4,
+    "attempts": 5,
     "closed": 2,
     "pnl_usd": -1.67
   },
@@ -14,6 +14,7 @@
     "KGC:2026-12-15T17:55:00+00:00:buy",
     "KGC:2026-12-15T18:00:00+00:00:buy",
     "LYFT:2026-12-15T15:55:00+00:00:sell",
+    "T:2026-12-15T19:05:00+00:00:buy",
     "UPST:2026-12-15T15:55:00+00:00:sell",
     "UPST:2026-12-15T16:30:00+00:00:sell",
     "UPST:2026-12-15T18:05:00+00:00:buy"
@@ -37,7 +38,7 @@
     "KGC": {
       "entry": 18.47423,
       "entry_bar": "2026-12-15T18:00:00+00:00",
-      "last_bar": "2026-12-15T19:00:00+00:00",
+      "last_bar": "2026-12-15T19:05:00+00:00",
       "phase": "open",
       "qty": 8,
       "signal": {
@@ -66,7 +67,22 @@
       "phase": "watching"
     },
     "T": {
-      "phase": "watching"
+      "phase": "pending",
+      "signal": {
+        "bar_key": "2026-12-15T19:05:00+00:00",
+        "breakout_level": 22.27,
+        "breakout_percent": 0.17961383026492658,
+        "entry_close": 22.31,
+        "prior_avg_bar_notional_usd": 353296.51,
+        "quote_spread": 0.019999999999999574,
+        "quote_spread_pct": 0.08964589870013254,
+        "rel_volume": 2.7877516558548825,
+        "side": "buy",
+        "signal_bar_notional_usd": 988310.69,
+        "signal_bar_shares": 44299,
+        "signal_bar_trades": 71,
+        "symbol": "T"
+      }
     },
     "UPST": {
       "phase": "expired",
