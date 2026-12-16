@@ -13,15 +13,15 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-16",
-    "scans": 38,
+    "scans": 39,
     "totals": {
       "bez_potvrdeneho_breakoutu": 11,
       "blocked_positions": 0,
       "exceptions": 0,
       "malo_5min_sviecok": 170,
-      "nizky_relativny_objem": 199,
+      "nizky_relativny_objem": 209,
       "submitted": 0,
-      "symbols_checked": 380,
+      "symbols_checked": 390,
       "technical_signals": 0
     }
   },
@@ -29,15 +29,14 @@
   "daily_start_notice": "2026-12-16",
   "last_scan_diagnostics": {
     "counts": {
-      "bez_potvrdeneho_breakoutu": 1,
       "blocked_positions": 0,
       "exceptions": 0,
-      "nizky_relativny_objem": 9,
-      "scan_seconds": 81.5,
+      "nizky_relativny_objem": 10,
+      "scan_seconds": 81.1,
       "submitted": 0,
       "symbols_checked": 10,
       "technical_signals": 0,
-      "time_ny": "2026-12-16T13:15:21-05:00"
+      "time_ny": "2026-12-16T13:21:16-05:00"
     },
     "date": "2026-12-16",
     "symbols": {
@@ -50,7 +49,7 @@
       "MRVL": "nizky_relativny_objem",
       "MSFT": "nizky_relativny_objem",
       "NVDA": "nizky_relativny_objem",
-      "TSLA": "bez_potvrdeneho_breakoutu"
+      "TSLA": "nizky_relativny_objem"
     }
   },
   "trades": {
