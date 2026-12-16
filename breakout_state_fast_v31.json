@@ -496,11 +496,12 @@
       "exit_cid": "FAST31X_RIOT_12161605000000",
       "exit_order_id": "f4260fc1-8ab0-4ee2-b0c7-f5eecd201d7d",
       "filled_qty": 14,
+      "realized_pnl": -0.84,
       "reference_price": 15.79,
       "requested_qty": 14,
       "side": "sell",
       "spread_at_entry": 0.02,
-      "status": "protected",
+      "status": "closed",
       "submitted_at": "2026-12-16T16:10:48+00:00",
       "symbol": "RIOT"
     },
