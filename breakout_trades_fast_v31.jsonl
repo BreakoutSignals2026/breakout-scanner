@@ -1541,3 +1541,4 @@
 {"timestamp": "2026-12-16T16:06:13+00:00", "action": "exit_accepted", "symbol": "BB", "order_id": "fec18de1-8dd1-4f52-89a2-e42e81b87826", "qty": 21}
 {"timestamp": "2026-12-16T16:10:48+00:00", "action": "entry_submitted", "symbol": "RIOT", "order_id": "784e64d1-084d-4914-ba19-55bc0f07c74b", "requested_qty": 14, "reference": 15.79, "side": "sell", "estimated_risk": 2.93, "spread_percent": 0.127, "rel_volume": 2.5345672291780077, "breakout_percent": 0.34722222222222043, "bar_notional_usd": 251107.78, "quote_age_seconds": 0.316541, "chase_percent": 0.03167564143173269, "signal_age_seconds": 49}
 {"timestamp": "2026-12-16T16:10:52+00:00", "action": "exit_accepted", "symbol": "RIOT", "order_id": "f4260fc1-8ab0-4ee2-b0c7-f5eecd201d7d", "qty": 14}
+{"timestamp": "2026-12-16T16:24:33+00:00", "action": "closed", "symbol": "RIOT", "entry": 15.8, "exit": 15.86, "qty": 14.0, "side": "sell", "pnl": -0.84, "pnl_pct": -0.38, "reason": "trailing stop", "holding_seconds": 573}
