@@ -269,11 +269,12 @@
       "exit_cid": "FAST31X_FSLY_12161910000000",
       "exit_order_id": "4f9b15f2-5eed-4f6c-adfa-c5d34c007d16",
       "filled_qty": 11,
+      "realized_pnl": -2.86,
       "reference_price": 19.94,
       "requested_qty": 12,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "closed",
       "submitted_at": "2026-12-16T19:18:55+00:00",
       "symbol": "FSLY"
     },
