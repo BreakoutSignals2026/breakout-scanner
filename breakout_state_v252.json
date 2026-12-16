@@ -13,16 +13,16 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-16",
-    "scans": 54,
+    "scans": 55,
     "totals": {
       "bez_potvrdeneho_breakoutu": 39,
-      "blocked_positions": 12,
+      "blocked_positions": 13,
       "cooldown": 4,
       "exceptions": 4,
       "malo_5min_sviecok": 170,
-      "nizky_relativny_objem": 307,
+      "nizky_relativny_objem": 316,
       "submitted": 4,
-      "symbols_checked": 528,
+      "symbols_checked": 537,
       "technical_signals": 12
     }
   },
@@ -30,15 +30,14 @@
   "daily_start_notice": "2026-12-16",
   "last_scan_diagnostics": {
     "counts": {
-      "bez_potvrdeneho_breakoutu": 1,
       "blocked_positions": 1,
       "exceptions": 0,
-      "nizky_relativny_objem": 8,
-      "scan_seconds": 72.9,
+      "nizky_relativny_objem": 9,
+      "scan_seconds": 73.0,
       "submitted": 0,
       "symbols_checked": 9,
       "technical_signals": 0,
-      "time_ny": "2026-12-16T14:53:08-05:00"
+      "time_ny": "2026-12-16T14:58:55-05:00"
     },
     "date": "2026-12-16",
     "symbols": {
@@ -48,7 +47,7 @@
       "GOOGL": "nizky_relativny_objem",
       "INTC": "position_or_order_blocked",
       "META": "nizky_relativny_objem",
-      "MRVL": "bez_potvrdeneho_breakoutu",
+      "MRVL": "nizky_relativny_objem",
       "MSFT": "nizky_relativny_objem",
       "NVDA": "nizky_relativny_objem",
       "TSLA": "nizky_relativny_objem"
