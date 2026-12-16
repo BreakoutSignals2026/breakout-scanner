@@ -1,7 +1,7 @@
 {
   "cooldown": {
     "AAPL": "2026-12-10T13:00:00-05:00",
-    "AMD": "2026-12-15T13:05:00-05:00",
+    "AMD": "2026-12-16T13:20:00-05:00",
     "AMZN": "2026-12-15T14:00:00-05:00",
     "GOOGL": "2026-12-10T14:55:00-05:00",
     "INTC": "2026-12-10T12:55:00-05:00",
@@ -13,16 +13,16 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-16",
-    "scans": 39,
+    "scans": 40,
     "totals": {
       "bez_potvrdeneho_breakoutu": 11,
       "blocked_positions": 0,
       "exceptions": 0,
       "malo_5min_sviecok": 170,
-      "nizky_relativny_objem": 209,
-      "submitted": 0,
-      "symbols_checked": 390,
-      "technical_signals": 0
+      "nizky_relativny_objem": 218,
+      "submitted": 1,
+      "symbols_checked": 400,
+      "technical_signals": 1
     }
   },
   "daily_diagnostics_notice": "2026-12-15",
@@ -31,17 +31,17 @@
     "counts": {
       "blocked_positions": 0,
       "exceptions": 0,
-      "nizky_relativny_objem": 10,
-      "scan_seconds": 81.1,
-      "submitted": 0,
+      "nizky_relativny_objem": 9,
+      "scan_seconds": 82.5,
+      "submitted": 1,
       "symbols_checked": 10,
-      "technical_signals": 0,
-      "time_ny": "2026-12-16T13:21:16-05:00"
+      "technical_signals": 1,
+      "time_ny": "2026-12-16T13:27:12-05:00"
     },
     "date": "2026-12-16",
     "symbols": {
       "AAPL": "nizky_relativny_objem",
-      "AMD": "nizky_relativny_objem",
+      "AMD": "order_submitted",
       "AMZN": "nizky_relativny_objem",
       "GOOGL": "nizky_relativny_objem",
       "INTC": "nizky_relativny_objem",
@@ -416,6 +416,21 @@
       "submitted": "2026-12-15T18:13:33+00:00",
       "symbol": "AMD",
       "tp": 430.5
+    },
+    "B252_AMD_202612161320": {
+      "client_id": "B252_AMD_202612161320",
+      "entry_id": "5eade7ba-0f77-4ee5-a985-56a5102379a3",
+      "planned_risk": 3.141,
+      "qty": 1,
+      "reference_entry": 441.91,
+      "result_logged": false,
+      "side": "BUY",
+      "signal_candle": "2026-12-16T13:20:00-05:00",
+      "status": "pending",
+      "stop": 439.47,
+      "submitted": "2026-12-16T18:26:07+00:00",
+      "symbol": "AMD",
+      "tp": 446.79
     },
     "B252_AMZN_202610221430": {
       "client_id": "B252_AMZN_202610221430",
