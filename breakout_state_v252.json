@@ -13,16 +13,16 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-16",
-    "scans": 57,
+    "scans": 58,
     "totals": {
-      "bez_potvrdeneho_breakoutu": 42,
+      "bez_potvrdeneho_breakoutu": 45,
       "blocked_positions": 14,
       "cooldown": 4,
       "exceptions": 5,
       "malo_5min_sviecok": 170,
-      "nizky_relativny_objem": 331,
+      "nizky_relativny_objem": 338,
       "submitted": 4,
-      "symbols_checked": 556,
+      "symbols_checked": 566,
       "technical_signals": 13
     }
   },
@@ -32,25 +32,25 @@
     "counts": {
       "bez_potvrdeneho_breakoutu": 3,
       "blocked_positions": 0,
-      "exceptions": 1,
-      "nizky_relativny_objem": 6,
-      "scan_seconds": 81.3,
+      "exceptions": 0,
+      "nizky_relativny_objem": 7,
+      "scan_seconds": 81.1,
       "submitted": 0,
       "symbols_checked": 10,
-      "technical_signals": 1,
-      "time_ny": "2026-12-16T15:10:38-05:00"
+      "technical_signals": 0,
+      "time_ny": "2026-12-16T15:16:36-05:00"
     },
     "date": "2026-12-16",
     "symbols": {
       "AAPL": "nizky_relativny_objem",
       "AMD": "bez_potvrdeneho_breakoutu",
       "AMZN": "nizky_relativny_objem",
-      "GOOGL": "bez_potvrdeneho_breakoutu",
-      "INTC": "INTC: cena mimo signálu (0.278%)",
+      "GOOGL": "nizky_relativny_objem",
+      "INTC": "bez_potvrdeneho_breakoutu",
       "META": "nizky_relativny_objem",
-      "MRVL": "nizky_relativny_objem",
+      "MRVL": "bez_potvrdeneho_breakoutu",
       "MSFT": "nizky_relativny_objem",
-      "NVDA": "bez_potvrdeneho_breakoutu",
+      "NVDA": "nizky_relativny_objem",
       "TSLA": "nizky_relativny_objem"
     }
   },
