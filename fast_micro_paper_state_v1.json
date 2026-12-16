@@ -1701,7 +1701,7 @@
       "result_logged": false,
       "side": "BUY",
       "signal_candle": "2026-12-16T16:30:00+00:00",
-      "status": "pending",
+      "status": "open",
       "stop": 22.11,
       "submitted": "2026-12-16T16:35:48+00:00",
       "symbol": "T",
