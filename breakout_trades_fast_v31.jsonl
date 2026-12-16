@@ -1549,3 +1549,4 @@
 {"timestamp": "2026-12-16T16:56:37+00:00", "action": "exit_accepted", "symbol": "CHWY", "order_id": "11647b42-5c15-4c01-bf27-b18cbbee17cd", "qty": 9}
 {"timestamp": "2026-12-16T17:06:10+00:00", "action": "entry_submitted", "symbol": "GME", "order_id": "a7c5ec7b-535b-47f8-ae4f-e7498d50ca99", "requested_qty": 11, "reference": 20.88, "side": "sell", "estimated_risk": 2.98, "spread_percent": 0.096, "rel_volume": 3.337948697426868, "breakout_percent": 0.33388981636060233, "bar_notional_usd": 290482.29, "quote_age_seconds": 1.276179, "chase_percent": 0.07178750897344134, "signal_age_seconds": 70}
 {"timestamp": "2026-12-16T17:06:14+00:00", "action": "exit_accepted", "symbol": "GME", "order_id": "83417b50-becc-4d03-b564-c386d3d7756d", "qty": 11}
+{"timestamp": "2026-12-16T17:56:22+00:00", "action": "closed", "symbol": "CHWY", "entry": 26.15, "exit": 25.84, "qty": 9.0, "side": "buy", "pnl": -2.79, "pnl_pct": -1.185, "reason": "trailing stop", "holding_seconds": 3457}
