@@ -1614,3 +1614,4 @@
 {"timestamp": "2026-12-17T20:01:06+00:00", "action": "exit_accepted", "symbol": "QBTS", "order_id": "fb9585bd-7e27-4e20-bd23-8eb96bf2fb1d", "qty": 5}
 {"timestamp": "2026-12-17T20:05:43+00:00", "action": "entry_submitted", "symbol": "CLF", "order_id": "ed413a3f-9e5b-4252-b72d-98d7150e5a1a", "requested_qty": 20, "reference": 11.09, "side": "buy", "estimated_risk": 2.86, "spread_percent": 0.09, "rel_volume": 2.496819712437864, "breakout_percent": 0.45330915684497475, "bar_notional_usd": 172526.68, "quote_age_seconds": 0.059488, "chase_percent": 0.09025270758122551, "signal_age_seconds": 44}
 {"timestamp": "2026-12-17T20:05:47+00:00", "action": "exit_accepted", "symbol": "CLF", "order_id": "31833555-32af-4b2c-abea-e871a94554df", "qty": 8}
+{"timestamp": "2026-12-17T20:14:59+00:00", "action": "closed", "symbol": "RIOT", "entry": 17.54, "exit": 17.69, "qty": 5.0, "side": "sell", "pnl": -0.75, "pnl_pct": -0.855, "reason": "trailing stop", "holding_seconds": 5076}
