@@ -1630,3 +1630,8 @@
 {"timestamp": "2026-12-17T20:45:37+00:00", "action": "eod_stop_cancel_requested", "symbol": "HIMS", "id": "f16f19cf-b280-4764-bc95-0431578ab815"}
 {"timestamp": "2026-12-17T20:45:38+00:00", "action": "eod_stop_cancel_requested", "symbol": "LUNR", "id": "dafe3808-14e7-4d50-ab55-f4b0c24b96fe"}
 {"timestamp": "2026-12-17T20:45:40+00:00", "action": "eod_stop_cancel_requested", "symbol": "SOFI", "id": "180f2703-4931-4678-9230-768f6fdca4a8"}
+{"timestamp": "2026-12-17T20:46:14+00:00", "action": "eod_close_submitted", "symbol": "CHWY", "qty": 2, "order_id": "d15a4908-9122-4dc4-ab89-52d6968db158"}
+{"timestamp": "2026-12-17T20:46:15+00:00", "action": "eod_close_submitted", "symbol": "F", "qty": 17, "order_id": "30ac71cd-2797-462d-9c83-113ed279aec2"}
+{"timestamp": "2026-12-17T20:46:16+00:00", "action": "eod_close_submitted", "symbol": "HIMS", "qty": 17, "order_id": "6c9bccf9-f212-4c12-9c31-28195caf8de2"}
+{"timestamp": "2026-12-17T20:46:18+00:00", "action": "eod_close_submitted", "symbol": "LUNR", "qty": 24, "order_id": "4f6b2d1d-6375-4107-a0df-a1316a0c4ed7"}
+{"timestamp": "2026-12-17T20:46:19+00:00", "action": "eod_close_submitted", "symbol": "SOFI", "qty": 11, "order_id": "d3d2cdd3-0eac-406b-80b2-9020f2425fd1"}
