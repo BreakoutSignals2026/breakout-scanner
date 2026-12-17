@@ -41,7 +41,11 @@
       "phase": "watching"
     },
     "UPST": {
-      "phase": "pending",
+      "entry": 17.6688275,
+      "entry_bar": "2026-12-17T15:50:00+00:00",
+      "last_bar": "2026-12-17T15:50:00+00:00",
+      "phase": "open",
+      "qty": 8,
       "signal": {
         "bar_key": "2026-12-17T15:45:00+00:00",
         "breakout_level": 17.62,
@@ -59,7 +63,11 @@
       }
     },
     "XPEV": {
-      "phase": "pending",
+      "entry": 8.90945,
+      "entry_bar": "2026-12-17T15:50:00+00:00",
+      "last_bar": "2026-12-17T15:50:00+00:00",
+      "phase": "open",
+      "qty": 15,
       "signal": {
         "bar_key": "2026-12-17T15:45:00+00:00",
         "breakout_level": 8.875,
