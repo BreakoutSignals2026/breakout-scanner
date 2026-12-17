@@ -1635,3 +1635,8 @@
 {"timestamp": "2026-12-17T20:46:16+00:00", "action": "eod_close_submitted", "symbol": "HIMS", "qty": 17, "order_id": "6c9bccf9-f212-4c12-9c31-28195caf8de2"}
 {"timestamp": "2026-12-17T20:46:18+00:00", "action": "eod_close_submitted", "symbol": "LUNR", "qty": 24, "order_id": "4f6b2d1d-6375-4107-a0df-a1316a0c4ed7"}
 {"timestamp": "2026-12-17T20:46:19+00:00", "action": "eod_close_submitted", "symbol": "SOFI", "qty": 11, "order_id": "d3d2cdd3-0eac-406b-80b2-9020f2425fd1"}
+{"timestamp": "2026-12-17T20:46:53+00:00", "action": "closed", "symbol": "CHWY", "entry": 25.99, "exit": 25.97, "qty": 2.0, "side": "buy", "pnl": -0.04, "pnl_pct": -0.077, "reason": "koniec seansy", "holding_seconds": 7692}
+{"timestamp": "2026-12-17T20:46:53+00:00", "action": "closed", "symbol": "F", "entry": 11.7, "exit": 11.58, "qty": 17.0, "side": "buy", "pnl": -2.04, "pnl_pct": -1.026, "reason": "koniec seansy", "holding_seconds": 16232}
+{"timestamp": "2026-12-17T20:46:54+00:00", "action": "closed", "symbol": "HIMS", "entry": 13.09, "exit": 13.05, "qty": 17.0, "side": "buy", "pnl": -0.68, "pnl_pct": -0.306, "reason": "koniec seansy", "holding_seconds": 1043}
+{"timestamp": "2026-12-17T20:46:55+00:00", "action": "closed", "symbol": "LUNR", "entry": 9.33, "exit": 9.39, "qty": 24.0, "side": "buy", "pnl": 1.44, "pnl_pct": 0.643, "reason": "koniec seansy", "holding_seconds": 1599}
+{"timestamp": "2026-12-17T20:46:55+00:00", "action": "closed", "symbol": "SOFI", "entry": 12.649091, "exit": 12.62, "qty": 11.0, "side": "buy", "pnl": -0.32, "pnl_pct": -0.23, "reason": "koniec seansy", "holding_seconds": 17349}
