@@ -25,7 +25,7 @@
       "technical_signals": 6
     }
   },
-  "daily_diagnostics_notice": "2026-12-16",
+  "daily_diagnostics_notice": "2026-12-17",
   "daily_start_notice": "2026-12-17",
   "last_scan_diagnostics": {
     "counts": {
@@ -1233,13 +1233,15 @@
     "B252_INTC_202612171125": {
       "client_id": "B252_INTC_202612171125",
       "entry_id": "c221a4eb-4190-4928-9589-ff1514afa174",
+      "eod_client_id": "B252_EOD_INTC_202612171125",
+      "eod_order_id": "d445af25-ea3e-4967-99fb-1e8e852e0d93",
       "planned_risk": 4.589,
       "qty": 10,
       "reference_entry": 57.82,
-      "result_logged": false,
+      "result_logged": true,
       "side": "BUY",
       "signal_candle": "2026-12-17T11:25:00-05:00",
-      "status": "open",
+      "status": "closed",
       "stop": 57.4,
       "submitted": "2026-12-17T16:32:11+00:00",
       "symbol": "INTC",
@@ -2016,13 +2018,15 @@
     "B252_NVDA_202612171310": {
       "client_id": "B252_NVDA_202612171310",
       "entry_id": "60b3a160-494f-47aa-b46f-0925f6387ea7",
+      "eod_client_id": "B252_EOD_NVDA_202612171310",
+      "eod_order_id": "dc1e94c2-6e06-4e7d-8dbd-9d24c28781a8",
       "planned_risk": 4.751,
       "qty": 7,
       "reference_entry": 137.42,
       "result_logged": false,
       "side": "BUY",
       "signal_candle": "2026-12-17T13:10:00-05:00",
-      "status": "open",
+      "status": "eod_sent",
       "stop": 136.84,
       "submitted": "2026-12-17T18:16:58+00:00",
       "symbol": "NVDA",
