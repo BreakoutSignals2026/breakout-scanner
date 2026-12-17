@@ -1,7 +1,62 @@
 {
   "books": {
     "inverse": {
-      "positions": {},
+      "positions": {
+        "20261217105709240::019546df-5566-4c29-a153-089792c927ef": {
+          "day": "2026-12-17",
+          "eligible": "2026-12-17T15:58:00+00:00",
+          "entry": 12.63368,
+          "entry_time": "2026-12-17T15:57:09.240950+00:00",
+          "extreme": 12.645,
+          "key": "20261217105709240::019546df-5566-4c29-a153-089792c927ef",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 2.0,
+          "reference": 12.645,
+          "side": "sell",
+          "source_cid": "FAST31E_SOFI_12171550000000",
+          "source_entry": 12.65,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "SOFI"
+        },
+        "20261217105709912::a5891e94-1e10-4265-a6fd-18e3ac20d4c5": {
+          "day": "2026-12-17",
+          "eligible": "2026-12-17T15:58:00+00:00",
+          "entry": 12.63368,
+          "entry_time": "2026-12-17T15:57:09.912708+00:00",
+          "extreme": 12.645,
+          "key": "20261217105709912::a5891e94-1e10-4265-a6fd-18e3ac20d4c5",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 8.0,
+          "reference": 12.645,
+          "side": "sell",
+          "source_cid": "FAST31E_SOFI_12171550000000",
+          "source_entry": 12.65,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "SOFI"
+        },
+        "20261217105710580::55d1e40c-d268-4b2f-a769-1954dd58e46f": {
+          "day": "2026-12-17",
+          "eligible": "2026-12-17T15:58:00+00:00",
+          "entry": 12.623685,
+          "entry_time": "2026-12-17T15:57:10.580729+00:00",
+          "extreme": 12.635,
+          "key": "20261217105710580::55d1e40c-d268-4b2f-a769-1954dd58e46f",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 1.0,
+          "reference": 12.635,
+          "side": "sell",
+          "source_cid": "FAST31E_SOFI_12171550000000",
+          "source_entry": 12.64,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "SOFI"
+        }
+      },
       "results": [
         {
           "cost_fees": 0.24,
@@ -2106,7 +2161,62 @@
       ]
     },
     "original": {
-      "positions": {},
+      "positions": {
+        "20261217105709240::019546df-5566-4c29-a153-089792c927ef": {
+          "day": "2026-12-17",
+          "eligible": "2026-12-17T15:58:00+00:00",
+          "entry": 12.656324999999999,
+          "entry_time": "2026-12-17T15:57:09.240950+00:00",
+          "extreme": 12.645,
+          "key": "20261217105709240::019546df-5566-4c29-a153-089792c927ef",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 2.0,
+          "reference": 12.645,
+          "side": "buy",
+          "source_cid": "FAST31E_SOFI_12171550000000",
+          "source_entry": 12.65,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "SOFI"
+        },
+        "20261217105709912::a5891e94-1e10-4265-a6fd-18e3ac20d4c5": {
+          "day": "2026-12-17",
+          "eligible": "2026-12-17T15:58:00+00:00",
+          "entry": 12.656324999999999,
+          "entry_time": "2026-12-17T15:57:09.912708+00:00",
+          "extreme": 12.645,
+          "key": "20261217105709912::a5891e94-1e10-4265-a6fd-18e3ac20d4c5",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 8.0,
+          "reference": 12.645,
+          "side": "buy",
+          "source_cid": "FAST31E_SOFI_12171550000000",
+          "source_entry": 12.65,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "SOFI"
+        },
+        "20261217105710580::55d1e40c-d268-4b2f-a769-1954dd58e46f": {
+          "day": "2026-12-17",
+          "eligible": "2026-12-17T15:58:00+00:00",
+          "entry": 12.64632,
+          "entry_time": "2026-12-17T15:57:10.580729+00:00",
+          "extreme": 12.635,
+          "key": "20261217105710580::55d1e40c-d268-4b2f-a769-1954dd58e46f",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 1.0,
+          "reference": 12.635,
+          "side": "buy",
+          "source_cid": "FAST31E_SOFI_12171550000000",
+          "source_entry": 12.64,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "SOFI"
+        }
+      },
       "results": [
         {
           "cost_fees": 0.24,
@@ -4241,10 +4351,10 @@
       "unresolved_at_close": 0
     },
     "2026-12-17": {
-      "at": "2026-12-17T15:52:34.760559+00:00",
+      "at": "2026-12-17T15:57:13.838897+00:00",
       "cutoff": "2026-12-17T20:45:00+00:00",
       "session_close": "2026-12-17T21:00:00+00:00",
-      "symbols_with_bars": 0,
+      "symbols_with_bars": 1,
       "unresolved_at_close": null
     }
   },
@@ -4430,6 +4540,11 @@
       "client_order_id": "FAST31X_PATH_12111545000000",
       "side": "sell",
       "symbol": "PATH"
+    },
+    "58efb396-e098-41a5-95f3-f0465b1601af": {
+      "client_order_id": "FAST31E_SOFI_12171550000000",
+      "side": "buy",
+      "symbol": "SOFI"
     },
     "5a9c5b98-422c-48da-b73e-e88fb5119629": null,
     "5aa137d0-718e-4bfe-b840-3866518449fe": {
@@ -5188,7 +5303,10 @@
     "20261216154616621::e0e69346-de3a-48dd-a24e-78ec52a85366",
     "20261217105049477::8041b49e-17eb-43ca-9390-69993e476c6c",
     "20261217105049981::868561e8-a594-458e-96f4-5c1aaef1b15c",
-    "20261217105051087::af6b3f35-39d7-4c34-9521-bbd547855605"
+    "20261217105051087::af6b3f35-39d7-4c34-9521-bbd547855605",
+    "20261217105709240::019546df-5566-4c29-a153-089792c927ef",
+    "20261217105709912::a5891e94-1e10-4265-a6fd-18e3ac20d4c5",
+    "20261217105710580::55d1e40c-d268-4b2f-a769-1954dd58e46f"
   ],
   "sources": {
     "FAST31E_AAL_12151800000000": {
@@ -6895,6 +7013,32 @@
       "side": "sell",
       "symbol": "SOFI"
     },
+    "FAST31E_SOFI_12171550000000": {
+      "day": "2026-12-17",
+      "entries": [
+        {
+          "id": "20261217105709240::019546df-5566-4c29-a153-089792c927ef",
+          "price": 12.65,
+          "qty": 2.0,
+          "time": "2026-12-17T15:57:09.240950+00:00"
+        },
+        {
+          "id": "20261217105709912::a5891e94-1e10-4265-a6fd-18e3ac20d4c5",
+          "price": 12.65,
+          "qty": 8.0,
+          "time": "2026-12-17T15:57:09.912708+00:00"
+        },
+        {
+          "id": "20261217105710580::55d1e40c-d268-4b2f-a769-1954dd58e46f",
+          "price": 12.64,
+          "qty": 1.0,
+          "time": "2026-12-17T15:57:10.580729+00:00"
+        }
+      ],
+      "exits": [],
+      "side": "buy",
+      "symbol": "SOFI"
+    },
     "FAST31E_VALE_12111830000000": {
       "day": "2026-12-11",
       "entries": [
@@ -6981,6 +7125,6 @@
     }
   },
   "started_at": "2026-12-11T13:32:30.499860+00:00",
-  "updated_at": "2026-12-17T15:52:34.760559+00:00",
+  "updated_at": "2026-12-17T15:57:13.838897+00:00",
   "version": 1
 }
