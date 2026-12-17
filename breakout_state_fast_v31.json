@@ -38,7 +38,8 @@
     "2026-12-11": "2026-12-11T20:45:34+00:00",
     "2026-12-14": "2026-12-14T20:45:33+00:00",
     "2026-12-15": "2026-12-15T20:45:33+00:00",
-    "2026-12-16": "2026-12-16T20:45:33+00:00"
+    "2026-12-16": "2026-12-16T20:45:33+00:00",
+    "2026-12-17": "2026-12-17T20:45:33+00:00"
   },
   "guard_notice": {
     "2026-10-26": "2026-10-26:dosiahnuté 2 súčasné pozície",
@@ -175,6 +176,7 @@
     },
     "CHWY": {
       "bar_key": "2026-12-17T18:30:00+00:00",
+      "close_cid": "FAST31C_CHWY_12171830000000",
       "entry_cid": "FAST31E_CHWY_12171830000000",
       "entry_fill_price": 25.99,
       "entry_filled_at": "2026-12-17T18:38:03.618288807Z",
@@ -186,7 +188,7 @@
       "requested_qty": 9,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "eod_canceling_stop",
       "submitted_at": "2026-12-17T18:38:02+00:00",
       "symbol": "CHWY"
     },
@@ -246,6 +248,7 @@
     },
     "F": {
       "bar_key": "2026-12-17T16:10:00+00:00",
+      "close_cid": "FAST31C_F_12171610000000",
       "entry_cid": "FAST31E_F_12171610000000",
       "entry_fill_price": 11.7,
       "entry_filled_at": "2026-12-17T16:15:43.952558069Z",
@@ -257,7 +260,7 @@
       "requested_qty": 19,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "eod_canceling_stop",
       "submitted_at": "2026-12-17T16:15:41+00:00",
       "symbol": "F"
     },
@@ -299,6 +302,7 @@
     },
     "HIMS": {
       "bar_key": "2026-12-17T20:20:00+00:00",
+      "close_cid": "FAST31C_HIMS_12172020000000",
       "entry_cid": "FAST31E_HIMS_12172020000000",
       "entry_fill_price": 13.09,
       "entry_filled_at": "2026-12-17T20:28:55.226628801Z",
@@ -310,7 +314,7 @@
       "requested_qty": 17,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "eod_canceling_stop",
       "submitted_at": "2026-12-17T20:28:53+00:00",
       "symbol": "HIMS"
     },
@@ -334,6 +338,7 @@
     },
     "LUNR": {
       "bar_key": "2026-12-17T20:10:00+00:00",
+      "close_cid": "FAST31C_LUNR_12172010000000",
       "entry_cid": "FAST31E_LUNR_12172010000000",
       "entry_fill_price": 9.33,
       "entry_filled_at": "2026-12-17T20:19:40.393838254Z",
@@ -345,7 +350,7 @@
       "requested_qty": 24,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "eod_canceling_stop",
       "submitted_at": "2026-12-17T20:19:38+00:00",
       "symbol": "LUNR"
     },
@@ -535,6 +540,7 @@
     },
     "SOFI": {
       "bar_key": "2026-12-17T15:50:00+00:00",
+      "close_cid": "FAST31C_SOFI_12171550000000",
       "entry_cid": "FAST31E_SOFI_12171550000000",
       "entry_fill_price": 12.649091,
       "entry_filled_at": "2026-12-17T15:57:10.580728586Z",
@@ -546,7 +552,7 @@
       "requested_qty": 18,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "eod_canceling_stop",
       "submitted_at": "2026-12-17T15:57:08+00:00",
       "symbol": "SOFI"
     },
