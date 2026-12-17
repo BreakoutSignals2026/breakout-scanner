@@ -158,41 +158,41 @@
     },
     "2026-12-17": {
       "actual_fast": {
-        "closed_orders": 11,
+        "closed_orders": 16,
         "entry_qty": 225.0,
         "fees": "not allocated; gross only",
-        "realized_gross_pnl_closed_orders": -9.809999999999963
+        "realized_gross_pnl_closed_orders": -11.449999999999928
       },
       "inverse": {
-        "closed_fill_lots": 12,
-        "closed_orders": 7,
+        "closed_fill_lots": 30,
+        "closed_orders": 16,
         "flat": 0,
-        "losses": 4,
-        "open_fill_lots": 18,
-        "open_orders": 9,
-        "realized_net_pnl": 0.05065810000003984,
+        "losses": 7,
+        "open_fill_lots": 0,
+        "open_orders": 0,
+        "realized_net_pnl": 1.765300599999939,
         "results_with_assumed_spread": 0,
-        "results_with_data_gaps": 11,
+        "results_with_data_gaps": 26,
         "source_orders": 16,
-        "wins": 3
+        "wins": 9
       },
       "matched_closed_comparison": {
-        "inverse_net_pnl": 1.4771565400000475,
-        "orders": 6,
-        "original_net_pnl": -3.147166939999868
+        "inverse_net_pnl": 1.7653005999999394,
+        "orders": 16,
+        "original_net_pnl": -14.61005834999981
       },
       "original": {
-        "closed_fill_lots": 16,
-        "closed_orders": 10,
+        "closed_fill_lots": 30,
+        "closed_orders": 16,
         "flat": 0,
-        "losses": 8,
-        "open_fill_lots": 14,
-        "open_orders": 6,
-        "realized_net_pnl": -9.64568084999985,
+        "losses": 13,
+        "open_fill_lots": 0,
+        "open_orders": 0,
+        "realized_net_pnl": -14.61005834999981,
         "results_with_assumed_spread": 0,
-        "results_with_data_gaps": 14,
+        "results_with_data_gaps": 25,
         "source_orders": 16,
-        "wins": 2
+        "wins": 3
       }
     }
   },
@@ -206,5 +206,5 @@
     }
   ],
   "started_at": "2026-12-11T13:32:30.499860+00:00",
-  "updated_at": "2026-12-17T20:45:40.098581+00:00"
+  "updated_at": "2026-12-17T20:50:12.945591+00:00"
 }
