@@ -33,7 +33,11 @@
       "phase": "watching"
     },
     "NCLH": {
-      "phase": "pending",
+      "entry": 17.7611125,
+      "entry_bar": "2026-12-17T16:40:00+00:00",
+      "last_bar": "2026-12-17T16:40:00+00:00",
+      "phase": "open",
+      "qty": 8,
       "signal": {
         "bar_key": "2026-12-17T16:35:00+00:00",
         "breakout_level": 17.815,
@@ -62,7 +66,7 @@
     "XPEV": {
       "entry": 8.90945,
       "entry_bar": "2026-12-17T15:50:00+00:00",
-      "last_bar": "2026-12-17T16:35:00+00:00",
+      "last_bar": "2026-12-17T16:40:00+00:00",
       "phase": "open",
       "qty": 15,
       "signal": {
