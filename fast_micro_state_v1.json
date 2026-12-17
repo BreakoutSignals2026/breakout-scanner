@@ -1,8 +1,8 @@
 {
   "daily": {
     "attempts": 4,
-    "closed": 2,
-    "pnl_usd": -1.64
+    "closed": 3,
+    "pnl_usd": -2.52
   },
   "date": "2026-12-17",
   "seen": [
@@ -41,7 +41,7 @@
     "LYFT": {
       "entry": 14.682334999999998,
       "entry_bar": "2026-12-17T17:25:00+00:00",
-      "last_bar": "2026-12-17T19:00:00+00:00",
+      "last_bar": "2026-12-17T19:05:00+00:00",
       "phase": "open",
       "qty": 10,
       "signal": {
@@ -73,26 +73,7 @@
       "phase": "closed"
     },
     "XPEV": {
-      "entry": 8.90945,
-      "entry_bar": "2026-12-17T15:50:00+00:00",
-      "last_bar": "2026-12-17T19:00:00+00:00",
-      "phase": "open",
-      "qty": 15,
-      "signal": {
-        "bar_key": "2026-12-17T15:45:00+00:00",
-        "breakout_level": 8.875,
-        "breakout_percent": 0.16901408450704866,
-        "entry_close": 8.89,
-        "prior_avg_bar_notional_usd": 90514.62,
-        "quote_spread": 0.009999999999999787,
-        "quote_spread_pct": 0.11242270938729385,
-        "rel_volume": 2.1924776061116398,
-        "side": "buy",
-        "signal_bar_notional_usd": 199642.73,
-        "signal_bar_shares": 22457,
-        "signal_bar_trades": 40,
-        "symbol": "XPEV"
-      }
+      "phase": "closed"
     }
   }
 }
