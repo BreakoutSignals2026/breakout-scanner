@@ -1462,6 +1462,21 @@
       "symbol": "NCLH",
       "tp": 18.77
     },
+    "MICRO1_NCLH_202612171135": {
+      "client_id": "MICRO1_NCLH_202612171135",
+      "entry_id": "45a020c9-3b44-47ec-8ab1-8a3af1706f3d",
+      "planned_risk": 0.942,
+      "qty": 8,
+      "reference_entry": 17.78,
+      "result_logged": false,
+      "side": "SELL",
+      "signal_candle": "2026-12-17T16:35:00+00:00",
+      "status": "pending",
+      "stop": 17.87,
+      "submitted": "2026-12-17T16:40:49+00:00",
+      "symbol": "NCLH",
+      "tp": 17.55
+    },
     "MICRO1_PFE_202611091130": {
       "client_id": "MICRO1_PFE_202611091130",
       "entry_id": "5c0f0987-40c3-4fd4-854f-5c1044a81a97",

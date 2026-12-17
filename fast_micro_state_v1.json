@@ -1,11 +1,12 @@
 {
   "daily": {
-    "attempts": 2,
+    "attempts": 3,
     "closed": 1,
     "pnl_usd": -0.82
   },
   "date": "2026-12-17",
   "seen": [
+    "NCLH:2026-12-17T16:35:00+00:00:sell",
     "UPST:2026-12-17T15:45:00+00:00:buy",
     "XPEV:2026-12-17T15:45:00+00:00:buy"
   ],
@@ -32,7 +33,22 @@
       "phase": "watching"
     },
     "NCLH": {
-      "phase": "watching"
+      "phase": "pending",
+      "signal": {
+        "bar_key": "2026-12-17T16:35:00+00:00",
+        "breakout_level": 17.815,
+        "breakout_percent": 0.2525961268593977,
+        "entry_close": 17.77,
+        "prior_avg_bar_notional_usd": 133923.94,
+        "quote_spread": 0.00999999999999801,
+        "quote_spread_pct": 0.05622715771716621,
+        "rel_volume": 1.597822101227846,
+        "side": "sell",
+        "signal_bar_notional_usd": 212937.91,
+        "signal_bar_shares": 11983,
+        "signal_bar_trades": 51,
+        "symbol": "NCLH"
+      }
     },
     "PFE": {
       "phase": "watching"
@@ -46,7 +62,7 @@
     "XPEV": {
       "entry": 8.90945,
       "entry_bar": "2026-12-17T15:50:00+00:00",
-      "last_bar": "2026-12-17T16:30:00+00:00",
+      "last_bar": "2026-12-17T16:35:00+00:00",
       "phase": "open",
       "qty": 15,
       "signal": {
