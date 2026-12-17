@@ -1592,3 +1592,4 @@
 {"timestamp": "2026-12-17T16:15:48+00:00", "action": "exit_accepted", "symbol": "F", "order_id": "74a35825-7857-47d2-b853-f62315bc28aa", "qty": 17}
 {"timestamp": "2026-12-17T16:38:40+00:00", "action": "entry_submitted", "symbol": "FSLY", "order_id": "675182bf-2042-4589-9a71-dc91163cd040", "requested_qty": 11, "reference": 19.96, "side": "buy", "estimated_risk": 2.96, "spread_percent": 0.15, "rel_volume": 3.9196965537893345, "breakout_percent": 0.4524886877828047, "bar_notional_usd": 523056.42, "quote_age_seconds": 0.893903, "chase_percent": 0.10010010010009797, "signal_age_seconds": 220}
 {"timestamp": "2026-12-17T16:38:43+00:00", "action": "exit_accepted", "symbol": "FSLY", "order_id": "e65d134f-80ec-4baf-abb9-58cf51f37faa", "qty": 11}
+{"timestamp": "2026-12-17T17:01:44+00:00", "action": "closed", "symbol": "FSLY", "entry": 19.96, "exit": 19.78, "qty": 11.0, "side": "buy", "pnl": -1.98, "pnl_pct": -0.902, "reason": "trailing stop", "holding_seconds": 1128}
