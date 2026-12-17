@@ -1,12 +1,14 @@
 {
   "daily": {
-    "attempts": 3,
+    "attempts": 4,
     "closed": 2,
     "pnl_usd": -1.64
   },
   "date": "2026-12-17",
   "seen": [
+    "CDE:2026-12-17T17:20:00+00:00:buy",
     "LYFT:2026-12-17T17:05:00+00:00:buy",
+    "LYFT:2026-12-17T17:20:00+00:00:buy",
     "NCLH:2026-12-17T16:35:00+00:00:sell",
     "UPST:2026-12-17T15:45:00+00:00:buy",
     "XPEV:2026-12-17T15:45:00+00:00:buy"
@@ -31,7 +33,22 @@
       "phase": "watching"
     },
     "LYFT": {
-      "phase": "watching"
+      "phase": "pending",
+      "signal": {
+        "bar_key": "2026-12-17T17:20:00+00:00",
+        "breakout_level": 14.65,
+        "breakout_percent": 0.17064846416382495,
+        "entry_close": 14.675,
+        "prior_avg_bar_notional_usd": 75273.76,
+        "quote_spread": 0.009999999999999787,
+        "quote_spread_pct": 0.0681431005110718,
+        "rel_volume": 1.7706759635870617,
+        "side": "buy",
+        "signal_bar_notional_usd": 134158.85,
+        "signal_bar_shares": 9142,
+        "signal_bar_trades": 49,
+        "symbol": "LYFT"
+      }
     },
     "NCLH": {
       "phase": "closed"
@@ -48,7 +65,7 @@
     "XPEV": {
       "entry": 8.90945,
       "entry_bar": "2026-12-17T15:50:00+00:00",
-      "last_bar": "2026-12-17T17:15:00+00:00",
+      "last_bar": "2026-12-17T17:20:00+00:00",
       "phase": "open",
       "qty": 15,
       "signal": {
