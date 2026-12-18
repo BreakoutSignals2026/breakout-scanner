@@ -218,6 +218,21 @@
       "symbol": "AG",
       "tp": 12.14
     },
+    "MICRO1_AG_202612181100": {
+      "client_id": "MICRO1_AG_202612181100",
+      "entry_id": "c946c660-f55d-4bfc-8686-5e83ad87fd8c",
+      "planned_risk": 0.974,
+      "qty": 12,
+      "reference_entry": 11.17,
+      "result_logged": false,
+      "side": "BUY",
+      "signal_candle": "2026-12-18T16:00:00+00:00",
+      "status": "pending",
+      "stop": 11.11,
+      "submitted": "2026-12-18T16:05:48+00:00",
+      "symbol": "AG",
+      "tp": 11.32
+    },
     "MICRO1_CDE_202611021405": {
       "client_id": "MICRO1_CDE_202611021405",
       "entry_id": "1be2ce1c-5a96-4f49-b0f2-737087fad179",
