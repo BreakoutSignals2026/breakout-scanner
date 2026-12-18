@@ -2157,6 +2157,21 @@
       "submitted": "2026-12-17T15:50:49+00:00",
       "symbol": "XPEV",
       "tp": 9.03
+    },
+    "MICRO1_XPEV_202612181110": {
+      "client_id": "MICRO1_XPEV_202612181110",
+      "entry_id": "2be9eb53-b3dc-4464-84f2-050194e82933",
+      "planned_risk": 0.97,
+      "qty": 14,
+      "reference_entry": 9.27,
+      "result_logged": false,
+      "side": "BUY",
+      "signal_candle": "2026-12-18T16:10:00+00:00",
+      "status": "pending",
+      "stop": 9.22,
+      "submitted": "2026-12-18T16:15:49+00:00",
+      "symbol": "XPEV",
+      "tp": 9.4
     }
   },
   "version": "MICRO_PAPER_1"
