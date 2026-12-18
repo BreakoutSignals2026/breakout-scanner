@@ -1667,3 +1667,4 @@
 {"timestamp": "2026-12-18T17:59:00+00:00", "action": "exit_accepted", "symbol": "BB", "order_id": "46f4e361-122a-4488-a7f1-35d7f025d0e6", "qty": 18}
 {"timestamp": "2026-12-18T18:03:44+00:00", "action": "entry_submitted", "symbol": "PATH", "order_id": "7407c661-2bda-4be5-8df6-ce05436d1463", "requested_qty": 25, "reference": 9.01, "side": "sell", "estimated_risk": 2.95, "spread_percent": 0.111, "rel_volume": 2.947100617418014, "breakout_percent": 0.16620498614959078, "bar_notional_usd": 213960.47, "quote_age_seconds": 3.186507, "chase_percent": 0.0, "signal_age_seconds": 225}
 {"timestamp": "2026-12-18T18:03:51+00:00", "action": "exit_accepted", "symbol": "PATH", "order_id": "6e19f315-8591-45c9-9b6e-bcf50ca92ede", "qty": 13}
+{"timestamp": "2026-12-18T18:55:27+00:00", "action": "closed", "symbol": "BB", "entry": 12.79, "exit": 12.449444, "qty": 18.0, "side": "sell", "pnl": 6.13, "pnl_pct": 2.663, "reason": "trailing stop", "holding_seconds": 3217}
