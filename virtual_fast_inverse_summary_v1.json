@@ -203,22 +203,22 @@
         "realized_gross_pnl_closed_orders": 0.2500000000000284
       },
       "inverse": {
-        "closed_fill_lots": 8,
-        "closed_orders": 4,
+        "closed_fill_lots": 12,
+        "closed_orders": 6,
         "flat": 0,
-        "losses": 4,
-        "open_fill_lots": 12,
-        "open_orders": 7,
-        "realized_net_pnl": -7.688162850000033,
+        "losses": 6,
+        "open_fill_lots": 8,
+        "open_orders": 5,
+        "realized_net_pnl": -12.541683520000058,
         "results_with_assumed_spread": 0,
         "results_with_data_gaps": 5,
         "source_orders": 11,
         "wins": 0
       },
       "matched_closed_comparison": {
-        "inverse_net_pnl": -3.23324002999998,
-        "orders": 2,
-        "original_net_pnl": 2.51446500000003
+        "inverse_net_pnl": -4.707845700000005,
+        "orders": 3,
+        "original_net_pnl": 0.32439903000006476
       },
       "original": {
         "closed_fill_lots": 7,
@@ -245,5 +245,5 @@
     }
   ],
   "started_at": "2026-12-11T13:32:30.499860+00:00",
-  "updated_at": "2026-12-18T18:03:52.108508+00:00"
+  "updated_at": "2026-12-18T18:08:32.386035+00:00"
 }
