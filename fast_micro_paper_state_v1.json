@@ -693,6 +693,21 @@
       "symbol": "HPQ",
       "tp": 27.75
     },
+    "MICRO1_HPQ_202612181335": {
+      "client_id": "MICRO1_HPQ_202612181335",
+      "entry_id": "b7b4f791-a265-492d-b914-3b8caf77b2b6",
+      "planned_risk": 0.949,
+      "qty": 5,
+      "reference_entry": 29.88,
+      "result_logged": false,
+      "side": "BUY",
+      "signal_candle": "2026-12-18T18:35:00+00:00",
+      "status": "pending",
+      "stop": 29.73,
+      "submitted": "2026-12-18T18:40:47+00:00",
+      "symbol": "HPQ",
+      "tp": 30.26
+    },
     "MICRO1_KEY_202611031315": {
       "client_id": "MICRO1_KEY_202611031315",
       "entry_id": "b671aea0-28be-419b-972b-b9a27afe8d6f",
