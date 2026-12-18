@@ -470,11 +470,12 @@
       "exit_cid": "FAST31X_RGTI_12181855000000",
       "exit_order_id": "8f679273-fd3d-4bea-a1fb-4f956a7b6566",
       "filled_qty": 18,
+      "realized_pnl": -2.52,
       "reference_price": 12.87,
       "requested_qty": 18,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "closed",
       "submitted_at": "2026-12-18T19:00:21+00:00",
       "symbol": "RGTI"
     },
