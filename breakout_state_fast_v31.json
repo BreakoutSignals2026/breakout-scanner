@@ -139,11 +139,12 @@
       "exit_cid": "FAST31X_CCL_12211940000000",
       "exit_order_id": "f00a95a7-2a47-48fa-bcf0-0919fc3b40c9",
       "filled_qty": 2,
+      "realized_pnl": -0.76,
       "reference_price": 31.68,
       "requested_qty": 7,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "closed",
       "submitted_at": "2026-12-21T19:45:51+00:00",
       "symbol": "CCL"
     },
