@@ -1740,3 +1740,13 @@
 {"timestamp": "2026-12-21T20:46:32+00:00", "action": "eod_close_submitted", "symbol": "PTON", "qty": 37, "order_id": "462c8087-16de-40bd-93f5-fc663bdc6a3a"}
 {"timestamp": "2026-12-21T20:46:34+00:00", "action": "eod_close_submitted", "symbol": "RIVN", "qty": 17, "order_id": "dfb0de75-0ef1-4136-b770-8b164fa996df"}
 {"timestamp": "2026-12-21T20:46:37+00:00", "action": "eod_close_submitted", "symbol": "VALE", "qty": 18, "order_id": "e3608731-0fda-4f0f-946e-ab3022543ccd"}
+{"timestamp": "2026-12-21T20:47:17+00:00", "action": "closed", "symbol": "AA", "entry": 36.82, "exit": 36.44, "qty": 6.0, "side": "buy", "pnl": -2.28, "pnl_pct": -1.032, "reason": "koniec seansy", "holding_seconds": 6207}
+{"timestamp": "2026-12-21T20:47:19+00:00", "action": "closed", "symbol": "BB", "entry": 13.26, "exit": 13.371, "qty": 10.0, "side": "buy", "pnl": 1.11, "pnl_pct": 0.837, "reason": "koniec seansy", "holding_seconds": 10459}
+{"timestamp": "2026-12-21T20:47:20+00:00", "action": "closed", "symbol": "F", "entry": 12.3, "exit": 12.47, "qty": 16.0, "side": "buy", "pnl": 2.72, "pnl_pct": 1.382, "reason": "koniec seansy", "holding_seconds": 14994}
+{"timestamp": "2026-12-21T20:47:22+00:00", "action": "closed", "symbol": "GME", "entry": 20.54, "exit": 20.33, "qty": 9.0, "side": "sell", "pnl": 1.89, "pnl_pct": 1.022, "reason": "koniec seansy", "holding_seconds": 3333}
+{"timestamp": "2026-12-21T20:47:24+00:00", "action": "closed", "symbol": "HIMS", "entry": 13.46, "exit": 13.456875, "qty": 16.0, "side": "buy", "pnl": -0.05, "pnl_pct": -0.023, "reason": "koniec seansy", "holding_seconds": 1604}
+{"timestamp": "2026-12-21T20:47:25+00:00", "action": "closed", "symbol": "NOK", "entry": 8.34, "exit": 8.3, "qty": 27.0, "side": "buy", "pnl": -1.08, "pnl_pct": -0.48, "reason": "koniec seansy", "holding_seconds": 8206}
+{"timestamp": "2026-12-21T20:47:27+00:00", "action": "closed", "symbol": "NU", "entry": 12.93, "exit": 12.89, "qty": 18.0, "side": "buy", "pnl": -0.72, "pnl_pct": -0.309, "reason": "koniec seansy", "holding_seconds": 12159}
+{"timestamp": "2026-12-21T20:47:29+00:00", "action": "closed", "symbol": "PTON", "entry": 5.9, "exit": 5.92, "qty": 37.0, "side": "buy", "pnl": 0.74, "pnl_pct": 0.339, "reason": "koniec seansy", "holding_seconds": 4809}
+{"timestamp": "2026-12-21T20:47:30+00:00", "action": "closed", "symbol": "RIVN", "entry": 13.58, "exit": 13.87, "qty": 17.0, "side": "buy", "pnl": 4.93, "pnl_pct": 2.135, "reason": "koniec seansy", "holding_seconds": 15297}
+{"timestamp": "2026-12-21T20:47:32+00:00", "action": "closed", "symbol": "VALE", "entry": 9.7, "exit": 9.8, "qty": 18.0, "side": "buy", "pnl": 1.8, "pnl_pct": 1.031, "reason": "koniec seansy", "holding_seconds": 16984}
