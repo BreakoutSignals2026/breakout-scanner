@@ -4,7 +4,7 @@
     "AMD": "2026-12-16T13:20:00-05:00",
     "AMZN": "2026-12-17T12:45:00-05:00",
     "GOOGL": "2026-12-10T14:55:00-05:00",
-    "INTC": "2026-12-18T12:00:00-05:00",
+    "INTC": "2026-12-21T12:35:00-05:00",
     "META": "2026-12-11T13:35:00-05:00",
     "MRVL": "2026-12-02T12:35:00-05:00",
     "MSFT": "2026-12-21T11:50:00-05:00",
@@ -13,16 +13,16 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-21",
-    "scans": 32,
+    "scans": 33,
     "totals": {
       "bez_potvrdeneho_breakoutu": 14,
-      "blocked_positions": 7,
+      "blocked_positions": 8,
       "exceptions": 0,
       "malo_5min_sviecok": 175,
-      "nizky_relativny_objem": 123,
-      "submitted": 1,
-      "symbols_checked": 313,
-      "technical_signals": 1
+      "nizky_relativny_objem": 131,
+      "submitted": 2,
+      "symbols_checked": 322,
+      "technical_signals": 2
     }
   },
   "daily_diagnostics_notice": "2026-12-18",
@@ -31,12 +31,12 @@
     "counts": {
       "blocked_positions": 1,
       "exceptions": 0,
-      "nizky_relativny_objem": 9,
-      "scan_seconds": 72.8,
-      "submitted": 0,
+      "nizky_relativny_objem": 8,
+      "scan_seconds": 73.8,
+      "submitted": 1,
       "symbols_checked": 9,
-      "technical_signals": 0,
-      "time_ny": "2026-12-21T12:37:35-05:00"
+      "technical_signals": 1,
+      "time_ny": "2026-12-21T12:43:22-05:00"
     },
     "date": "2026-12-21",
     "symbols": {
@@ -44,7 +44,7 @@
       "AMD": "nizky_relativny_objem",
       "AMZN": "nizky_relativny_objem",
       "GOOGL": "nizky_relativny_objem",
-      "INTC": "nizky_relativny_objem",
+      "INTC": "order_submitted",
       "META": "nizky_relativny_objem",
       "MRVL": "nizky_relativny_objem",
       "MSFT": "position_or_order_blocked",
@@ -1262,6 +1262,21 @@
       "submitted": "2026-12-18T17:07:51+00:00",
       "symbol": "INTC",
       "tp": 58.8
+    },
+    "B252_INTC_202612211235": {
+      "client_id": "B252_INTC_202612211235",
+      "entry_id": "922d3316-05af-4872-be89-7871321f3ede",
+      "planned_risk": 4.745,
+      "qty": 17,
+      "reference_entry": 58.22,
+      "result_logged": false,
+      "side": "BUY",
+      "signal_candle": "2026-12-21T12:35:00-05:00",
+      "status": "pending",
+      "stop": 57.98,
+      "submitted": "2026-12-21T17:42:17+00:00",
+      "symbol": "INTC",
+      "tp": 58.7
     },
     "B252_META_202610291230": {
       "client_id": "B252_META_202610291230",
