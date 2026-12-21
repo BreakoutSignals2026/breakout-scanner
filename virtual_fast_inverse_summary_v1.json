@@ -236,41 +236,41 @@
     },
     "2026-12-21": {
       "actual_fast": {
-        "closed_orders": 7,
+        "closed_orders": 17,
         "entry_qty": 278.0,
         "fees": "not allocated; gross only",
-        "realized_gross_pnl_closed_orders": -9.540000000000031
+        "realized_gross_pnl_closed_orders": -0.48000000000002885
       },
       "inverse": {
-        "closed_fill_lots": 17,
-        "closed_orders": 8,
+        "closed_fill_lots": 29,
+        "closed_orders": 17,
         "flat": 0,
-        "losses": 6,
-        "open_fill_lots": 12,
-        "open_orders": 9,
-        "realized_net_pnl": -9.490679839999729,
+        "losses": 10,
+        "open_fill_lots": 0,
+        "open_orders": 0,
+        "realized_net_pnl": -10.561599839999612,
         "results_with_assumed_spread": 0,
-        "results_with_data_gaps": 10,
+        "results_with_data_gaps": 21,
         "source_orders": 17,
-        "wins": 2
+        "wins": 7
       },
       "matched_closed_comparison": {
-        "inverse_net_pnl": -1.2026395499997973,
-        "orders": 4,
-        "original_net_pnl": -6.638688749999968
+        "inverse_net_pnl": -10.56159983999961,
+        "orders": 17,
+        "original_net_pnl": -6.8153712499998065
       },
       "original": {
-        "closed_fill_lots": 8,
-        "closed_orders": 6,
+        "closed_fill_lots": 29,
+        "closed_orders": 17,
         "flat": 0,
-        "losses": 6,
-        "open_fill_lots": 21,
-        "open_orders": 11,
-        "realized_net_pnl": -11.472198749999963,
+        "losses": 11,
+        "open_fill_lots": 0,
+        "open_orders": 0,
+        "realized_net_pnl": -6.8153712499998065,
         "results_with_assumed_spread": 0,
-        "results_with_data_gaps": 5,
+        "results_with_data_gaps": 25,
         "source_orders": 17,
-        "wins": 0
+        "wins": 6
       }
     }
   },
@@ -284,5 +284,5 @@
     }
   ],
   "started_at": "2026-12-11T13:32:30.499860+00:00",
-  "updated_at": "2026-12-21T20:45:35.500575+00:00"
+  "updated_at": "2026-12-21T20:50:30.298519+00:00"
 }
