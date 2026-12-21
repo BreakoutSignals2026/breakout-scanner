@@ -1,8 +1,8 @@
 {
   "daily": {
     "attempts": 3,
-    "closed": 2,
-    "pnl_usd": -1.71
+    "closed": 3,
+    "pnl_usd": 0.09
   },
   "date": "2026-12-21",
   "seen": [
@@ -23,26 +23,7 @@
       "phase": "watching"
     },
     "HPQ": {
-      "entry": 30.355167499999997,
-      "entry_bar": "2026-12-21T16:00:00+00:00",
-      "last_bar": "2026-12-21T18:15:00+00:00",
-      "phase": "open",
-      "qty": 5,
-      "signal": {
-        "bar_key": "2026-12-21T15:55:00+00:00",
-        "breakout_level": 30.25,
-        "breakout_percent": 0.33057851239669894,
-        "entry_close": 30.35,
-        "prior_avg_bar_notional_usd": 213909.03,
-        "quote_spread": 0.00999999999999801,
-        "quote_spread_pct": 0.03299785513940937,
-        "rel_volume": 2.025906675232144,
-        "side": "buy",
-        "signal_bar_notional_usd": 438678.9,
-        "signal_bar_shares": 14454,
-        "signal_bar_trades": 126,
-        "symbol": "HPQ"
-      }
+      "phase": "closed"
     },
     "KEY": {
       "phase": "watching"
