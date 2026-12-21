@@ -7,8 +7,9 @@
           "eligible": "2026-12-21T15:50:00+00:00",
           "entry": 5.907045,
           "entry_time": "2026-12-21T15:49:23.508308+00:00",
-          "extreme": 5.915,
+          "extreme": 5.885,
           "key": "20261221104923508::23c545fb-9133-4f63-8752-ebd2244c0654",
+          "last": "2026-12-21T15:52:00Z",
           "missing_minutes": 0,
           "partial_entry_minute_excluded": true,
           "qty": 31.0,
@@ -25,8 +26,9 @@
           "eligible": "2026-12-21T15:50:00+00:00",
           "entry": 5.907045,
           "entry_time": "2026-12-21T15:49:24.225413+00:00",
-          "extreme": 5.915,
+          "extreme": 5.885,
           "key": "20261221104924225::978f80a9-5b9b-415c-bc34-efb72638a7b0",
+          "last": "2026-12-21T15:52:00Z",
           "missing_minutes": 0,
           "partial_entry_minute_excluded": true,
           "qty": 6.0,
@@ -3451,6 +3453,7 @@
           "entry_time": "2026-12-21T15:49:23.508308+00:00",
           "extreme": 5.915,
           "key": "20261221104923508::23c545fb-9133-4f63-8752-ebd2244c0654",
+          "last": "2026-12-21T15:52:00Z",
           "missing_minutes": 0,
           "partial_entry_minute_excluded": true,
           "qty": 31.0,
@@ -3469,6 +3472,7 @@
           "entry_time": "2026-12-21T15:49:24.225413+00:00",
           "extreme": 5.915,
           "key": "20261221104924225::978f80a9-5b9b-415c-bc34-efb72638a7b0",
+          "last": "2026-12-21T15:52:00Z",
           "missing_minutes": 0,
           "partial_entry_minute_excluded": true,
           "qty": 6.0,
@@ -6929,7 +6933,7 @@
       "unresolved_at_close": 0
     },
     "2026-12-21": {
-      "at": "2026-12-21T15:49:27.607870+00:00",
+      "at": "2026-12-21T15:54:05.182209+00:00",
       "cutoff": "2026-12-21T20:45:00+00:00",
       "session_close": "2026-12-21T21:00:00+00:00",
       "symbols_with_bars": 1,
@@ -11188,6 +11192,6 @@
     }
   },
   "started_at": "2026-12-11T13:32:30.499860+00:00",
-  "updated_at": "2026-12-21T15:49:27.607870+00:00",
+  "updated_at": "2026-12-21T15:54:05.182209+00:00",
   "version": 1
 }
