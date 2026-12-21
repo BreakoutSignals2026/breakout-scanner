@@ -1685,3 +1685,4 @@
 {"timestamp": "2026-12-21T15:58:51+00:00", "action": "exit_accepted", "symbol": "PATH", "order_id": "3947c91c-bc19-4856-8164-1d5781e3f0cb", "qty": 22}
 {"timestamp": "2026-12-21T16:03:32+00:00", "action": "entry_submitted", "symbol": "VALE", "order_id": "6982fbc0-58f5-4fc8-b1ae-f22080dc388d", "requested_qty": 23, "reference": 9.7, "side": "buy", "estimated_risk": 2.91, "spread_percent": 0.103, "rel_volume": 1.7785276110193693, "breakout_percent": 0.15503875968991, "bar_notional_usd": 240903.09, "quote_age_seconds": 0.996023, "chase_percent": 0.10319917440660255, "signal_age_seconds": 213}
 {"timestamp": "2026-12-21T16:03:41+00:00", "action": "exit_accepted", "symbol": "VALE", "order_id": "ab1cf4aa-6e81-4a77-8d92-6f50e9d07641", "qty": 18}
+{"timestamp": "2026-12-21T16:17:34+00:00", "action": "closed", "symbol": "SNAP", "entry": 5.92, "exit": 5.84, "qty": 37.0, "side": "buy", "pnl": -2.96, "pnl_pct": -1.351, "reason": "trailing stop", "holding_seconds": 1417}
