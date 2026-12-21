@@ -7,9 +7,9 @@
           "eligible": "2026-12-21T15:50:00+00:00",
           "entry": 5.907045,
           "entry_time": "2026-12-21T15:49:23.508308+00:00",
-          "extreme": 5.885,
+          "extreme": 5.875,
           "key": "20261221104923508::23c545fb-9133-4f63-8752-ebd2244c0654",
-          "last": "2026-12-21T15:52:00Z",
+          "last": "2026-12-21T15:55:00Z",
           "missing_minutes": 0,
           "partial_entry_minute_excluded": true,
           "qty": 31.0,
@@ -26,9 +26,9 @@
           "eligible": "2026-12-21T15:50:00+00:00",
           "entry": 5.907045,
           "entry_time": "2026-12-21T15:49:24.225413+00:00",
-          "extreme": 5.885,
+          "extreme": 5.875,
           "key": "20261221104924225::978f80a9-5b9b-415c-bc34-efb72638a7b0",
-          "last": "2026-12-21T15:52:00Z",
+          "last": "2026-12-21T15:55:00Z",
           "missing_minutes": 0,
           "partial_entry_minute_excluded": true,
           "qty": 6.0,
@@ -39,6 +39,24 @@
           "spread": 0.01,
           "spread_source": "FAST observed entry spread",
           "symbol": "SNAP"
+        },
+        "20261221105846120::9752102b-c3cd-4b83-8c37-d65f90c43e7e": {
+          "day": "2026-12-21",
+          "eligible": "2026-12-21T15:59:00+00:00",
+          "entry": 9.165415,
+          "entry_time": "2026-12-21T15:58:46.120170+00:00",
+          "extreme": 9.174999999999999,
+          "key": "20261221105846120::9752102b-c3cd-4b83-8c37-d65f90c43e7e",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 22.0,
+          "reference": 9.174999999999999,
+          "side": "sell",
+          "source_cid": "FAST31E_PATH_12211550000000",
+          "source_entry": 9.18,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "PATH"
         }
       },
       "results": [
@@ -3453,7 +3471,7 @@
           "entry_time": "2026-12-21T15:49:23.508308+00:00",
           "extreme": 5.915,
           "key": "20261221104923508::23c545fb-9133-4f63-8752-ebd2244c0654",
-          "last": "2026-12-21T15:52:00Z",
+          "last": "2026-12-21T15:55:00Z",
           "missing_minutes": 0,
           "partial_entry_minute_excluded": true,
           "qty": 31.0,
@@ -3472,7 +3490,7 @@
           "entry_time": "2026-12-21T15:49:24.225413+00:00",
           "extreme": 5.915,
           "key": "20261221104924225::978f80a9-5b9b-415c-bc34-efb72638a7b0",
-          "last": "2026-12-21T15:52:00Z",
+          "last": "2026-12-21T15:55:00Z",
           "missing_minutes": 0,
           "partial_entry_minute_excluded": true,
           "qty": 6.0,
@@ -3483,6 +3501,24 @@
           "spread": 0.01,
           "spread_source": "FAST observed entry spread",
           "symbol": "SNAP"
+        },
+        "20261221105846120::9752102b-c3cd-4b83-8c37-d65f90c43e7e": {
+          "day": "2026-12-21",
+          "eligible": "2026-12-21T15:59:00+00:00",
+          "entry": 9.18459,
+          "entry_time": "2026-12-21T15:58:46.120170+00:00",
+          "extreme": 9.174999999999999,
+          "key": "20261221105846120::9752102b-c3cd-4b83-8c37-d65f90c43e7e",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 22.0,
+          "reference": 9.174999999999999,
+          "side": "buy",
+          "source_cid": "FAST31E_PATH_12211550000000",
+          "source_entry": 9.18,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "PATH"
         }
       },
       "results": [
@@ -6933,10 +6969,10 @@
       "unresolved_at_close": 0
     },
     "2026-12-21": {
-      "at": "2026-12-21T15:54:05.182209+00:00",
+      "at": "2026-12-21T15:58:51.511730+00:00",
       "cutoff": "2026-12-21T20:45:00+00:00",
       "session_close": "2026-12-21T21:00:00+00:00",
-      "symbols_with_bars": 1,
+      "symbols_with_bars": 2,
       "unresolved_at_close": null
     }
   },
@@ -7046,6 +7082,11 @@
       "client_order_id": "FAST31X_CHWY_12141555000000",
       "side": "sell",
       "symbol": "CHWY"
+    },
+    "2f31deae-b88b-46df-9444-074c44e376bd": {
+      "client_order_id": "FAST31E_PATH_12211550000000",
+      "side": "buy",
+      "symbol": "PATH"
     },
     "2febd7ea-ee83-4e0c-b7fd-d046363932c5": null,
     "300655aa-2127-4661-87c4-e9d3e1a34089": null,
@@ -8386,7 +8427,8 @@
     "20261221094734178::09815960-b341-40b8-86dd-7987ba3f20b4",
     "20261221100317133::6eae44e5-ac04-40f8-af6a-090f6105b481",
     "20261221104923508::23c545fb-9133-4f63-8752-ebd2244c0654",
-    "20261221104924225::978f80a9-5b9b-415c-bc34-efb72638a7b0"
+    "20261221104924225::978f80a9-5b9b-415c-bc34-efb72638a7b0",
+    "20261221105846120::9752102b-c3cd-4b83-8c37-d65f90c43e7e"
   ],
   "sources": {
     "FAST31E_AAL_12151800000000": {
@@ -10177,6 +10219,20 @@
       "side": "sell",
       "symbol": "PATH"
     },
+    "FAST31E_PATH_12211550000000": {
+      "day": "2026-12-21",
+      "entries": [
+        {
+          "id": "20261221105846120::9752102b-c3cd-4b83-8c37-d65f90c43e7e",
+          "price": 9.18,
+          "qty": 22.0,
+          "time": "2026-12-21T15:58:46.120170+00:00"
+        }
+      ],
+      "exits": [],
+      "side": "buy",
+      "symbol": "PATH"
+    },
     "FAST31E_PTON_12141705000000": {
       "day": "2026-12-14",
       "entries": [
@@ -11192,6 +11248,6 @@
     }
   },
   "started_at": "2026-12-11T13:32:30.499860+00:00",
-  "updated_at": "2026-12-21T15:54:05.182209+00:00",
+  "updated_at": "2026-12-21T15:58:51.511730+00:00",
   "version": 1
 }
