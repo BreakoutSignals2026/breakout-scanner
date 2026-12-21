@@ -1,28 +1,14 @@
 {
   "daily": {
-    "attempts": 3,
-    "closed": 1,
-    "pnl_usd": 1.55
+    "attempts": 0,
+    "closed": 0,
+    "pnl_usd": 0.0
   },
-  "date": "2026-12-18",
-  "seen": [
-    "AG:2026-12-18T16:00:00+00:00:buy",
-    "CDE:2026-12-18T16:20:00+00:00:buy",
-    "HPQ:2026-12-18T16:00:00+00:00:buy",
-    "HPQ:2026-12-18T18:35:00+00:00:buy",
-    "KGC:2026-12-18T16:25:00+00:00:buy",
-    "T:2026-12-18T19:00:00+00:00:buy",
-    "UPST:2026-12-18T17:10:00+00:00:buy",
-    "UPST:2026-12-18T19:05:00+00:00:buy",
-    "UPST:2026-12-18T19:10:00+00:00:buy",
-    "XPEV:2026-12-18T16:10:00+00:00:buy",
-    "XPEV:2026-12-18T16:20:00+00:00:buy",
-    "XPEV:2026-12-18T16:30:00+00:00:buy",
-    "XPEV:2026-12-18T18:55:00+00:00:sell"
-  ],
+  "date": "2026-12-21",
+  "seen": [],
   "symbols": {
     "AG": {
-      "phase": "closed"
+      "phase": "watching"
     },
     "CDE": {
       "phase": "watching"
@@ -31,51 +17,13 @@
       "phase": "watching"
     },
     "HPQ": {
-      "entry": 29.71985,
-      "entry_bar": "2026-12-18T16:05:00+00:00",
-      "last_bar": "2026-12-18T19:45:00+00:00",
-      "phase": "open",
-      "qty": 5,
-      "signal": {
-        "bar_key": "2026-12-18T16:00:00+00:00",
-        "breakout_level": 29.62,
-        "breakout_percent": 0.27008777852801585,
-        "entry_close": 29.7,
-        "prior_avg_bar_notional_usd": 165220.28,
-        "quote_spread": 0.010000000000001563,
-        "quote_spread_pct": 0.03368704733030676,
-        "rel_volume": 2.0557740542305467,
-        "side": "buy",
-        "signal_bar_notional_usd": 342827.1,
-        "signal_bar_shares": 11543,
-        "signal_bar_trades": 168,
-        "symbol": "HPQ"
-      }
+      "phase": "watching"
     },
     "KEY": {
       "phase": "watching"
     },
     "KGC": {
-      "entry": 18.4892375,
-      "entry_bar": "2026-12-18T16:30:00+00:00",
-      "last_bar": "2026-12-18T19:45:00+00:00",
-      "phase": "open",
-      "qty": 8,
-      "signal": {
-        "bar_key": "2026-12-18T16:25:00+00:00",
-        "breakout_level": 18.435,
-        "breakout_percent": 0.2441008950366244,
-        "entry_close": 18.48,
-        "prior_avg_bar_notional_usd": 102550.43,
-        "quote_spread": 0.010000000000001563,
-        "quote_spread_pct": 0.05412719891746448,
-        "rel_volume": 2.5934685520127005,
-        "side": "buy",
-        "signal_bar_notional_usd": 269179.68,
-        "signal_bar_shares": 14566,
-        "signal_bar_trades": 43,
-        "symbol": "KGC"
-      }
+      "phase": "watching"
     },
     "LYFT": {
       "phase": "watching"
