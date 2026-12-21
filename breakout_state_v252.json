@@ -7,37 +7,37 @@
     "INTC": "2026-12-18T12:00:00-05:00",
     "META": "2026-12-11T13:35:00-05:00",
     "MRVL": "2026-12-02T12:35:00-05:00",
-    "MSFT": "2026-12-14T15:10:00-05:00",
+    "MSFT": "2026-12-21T11:50:00-05:00",
     "NVDA": "2026-12-18T14:55:00-05:00",
     "TSLA": "2026-12-16T13:35:00-05:00"
   },
   "daily_diagnostics": {
     "date": "2026-12-21",
-    "scans": 24,
+    "scans": 25,
     "totals": {
-      "bez_potvrdeneho_breakoutu": 7,
+      "bez_potvrdeneho_breakoutu": 8,
       "blocked_positions": 0,
       "exceptions": 0,
       "malo_5min_sviecok": 175,
-      "nizky_relativny_objem": 58,
-      "submitted": 0,
-      "symbols_checked": 240,
-      "technical_signals": 0
+      "nizky_relativny_objem": 66,
+      "submitted": 1,
+      "symbols_checked": 250,
+      "technical_signals": 1
     }
   },
   "daily_diagnostics_notice": "2026-12-18",
   "daily_start_notice": "2026-12-21",
   "last_scan_diagnostics": {
     "counts": {
-      "bez_potvrdeneho_breakoutu": 2,
+      "bez_potvrdeneho_breakoutu": 1,
       "blocked_positions": 0,
       "exceptions": 0,
       "nizky_relativny_objem": 8,
-      "scan_seconds": 80.4,
-      "submitted": 0,
+      "scan_seconds": 81.1,
+      "submitted": 1,
       "symbols_checked": 10,
-      "technical_signals": 0,
-      "time_ny": "2026-12-21T11:50:56-05:00"
+      "technical_signals": 1,
+      "time_ny": "2026-12-21T11:56:49-05:00"
     },
     "date": "2026-12-21",
     "symbols": {
@@ -48,9 +48,9 @@
       "INTC": "nizky_relativny_objem",
       "META": "nizky_relativny_objem",
       "MRVL": "nizky_relativny_objem",
-      "MSFT": "nizky_relativny_objem",
+      "MSFT": "order_submitted",
       "NVDA": "nizky_relativny_objem",
-      "TSLA": "bez_potvrdeneho_breakoutu"
+      "TSLA": "nizky_relativny_objem"
     }
   },
   "trades": {
@@ -1753,6 +1753,21 @@
       "submitted": "2026-12-14T20:17:06+00:00",
       "symbol": "MSFT",
       "tp": 426.68
+    },
+    "B252_MSFT_202612211150": {
+      "client_id": "B252_MSFT_202612211150",
+      "entry_id": "b00166b7-15a2-439a-9516-e224518dc559",
+      "planned_risk": 3.961,
+      "qty": 2,
+      "reference_entry": 461.44,
+      "result_logged": false,
+      "side": "SELL",
+      "signal_candle": "2026-12-21T11:50:00-05:00",
+      "status": "pending",
+      "stop": 462.83,
+      "submitted": "2026-12-21T16:56:41+00:00",
+      "symbol": "MSFT",
+      "tp": 458.66
     },
     "B252_NVDA_202610221455": {
       "client_id": "B252_NVDA_202610221455",
