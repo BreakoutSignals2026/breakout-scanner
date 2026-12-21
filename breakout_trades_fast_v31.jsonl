@@ -1676,3 +1676,5 @@
 {"timestamp": "2026-12-18T19:56:42+00:00", "action": "exit_accepted", "symbol": "CCL", "order_id": "c3df2156-62f9-4c00-855c-93d9feeb2f1a", "qty": 7}
 {"timestamp": "2026-12-21T14:30:10+00:00", "action": "closed", "symbol": "CCL", "entry": 31.68, "exit": 31.381429, "qty": 7.0, "side": "buy", "pnl": -2.09, "pnl_pct": -0.942, "reason": "trailing stop", "holding_seconds": 3320}
 {"timestamp": "2026-12-21T14:39:54+00:00", "action": "closed", "symbol": "CHWY", "entry": 26.52, "exit": 27.008889, "qty": 9.0, "side": "sell", "pnl": -4.4, "pnl_pct": -1.843, "reason": "trailing stop", "holding_seconds": 250771}
+{"timestamp": "2026-12-21T14:49:11+00:00", "action": "closed", "symbol": "NOK", "entry": 8.27, "exit": 8.32, "qty": 26.0, "side": "buy", "pnl": 1.3, "pnl_pct": 0.605, "reason": "trailing stop", "holding_seconds": 252532}
+{"timestamp": "2026-12-21T14:49:12+00:00", "action": "closed", "symbol": "SOFI", "entry": 12.98, "exit": 13.218, "qty": 10.0, "side": "buy", "pnl": 2.38, "pnl_pct": 1.834, "reason": "trailing stop", "holding_seconds": 254288}
