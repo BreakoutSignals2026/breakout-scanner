@@ -1,8 +1,8 @@
 {
   "daily": {
     "attempts": 5,
-    "closed": 4,
-    "pnl_usd": -0.82
+    "closed": 5,
+    "pnl_usd": -0.24
   },
   "date": "2026-12-21",
   "seen": [
@@ -16,26 +16,7 @@
   ],
   "symbols": {
     "AG": {
-      "entry": 11.489250000000002,
-      "entry_bar": "2026-12-21T20:20:00+00:00",
-      "last_bar": "2026-12-21T20:35:00+00:00",
-      "phase": "open",
-      "qty": 12,
-      "signal": {
-        "bar_key": "2026-12-21T20:15:00+00:00",
-        "breakout_level": 11.53,
-        "breakout_percent": 0.21682567215957135,
-        "entry_close": 11.505,
-        "prior_avg_bar_notional_usd": 50340.72,
-        "quote_spread": 0.009999999999999787,
-        "quote_spread_pct": 0.08691873098652575,
-        "rel_volume": 2.2904793928331255,
-        "side": "sell",
-        "signal_bar_notional_usd": 114290.67,
-        "signal_bar_shares": 9934,
-        "signal_bar_trades": 19,
-        "symbol": "AG"
-      }
+      "phase": "closed"
     },
     "CDE": {
       "phase": "watching"
