@@ -197,41 +197,41 @@
     },
     "2026-12-18": {
       "actual_fast": {
-        "closed_orders": 8,
+        "closed_orders": 9,
         "entry_qty": 215.0,
         "fees": "not allocated; gross only",
-        "realized_gross_pnl_closed_orders": 2.6900000000000404
+        "realized_gross_pnl_closed_orders": 0.6000000000000654
       },
       "inverse": {
-        "closed_fill_lots": 14,
-        "closed_orders": 7,
+        "closed_fill_lots": 22,
+        "closed_orders": 13,
         "flat": 0,
-        "losses": 7,
-        "open_fill_lots": 8,
-        "open_orders": 6,
-        "realized_net_pnl": -13.545116019999986,
+        "losses": 12,
+        "open_fill_lots": 0,
+        "open_orders": 0,
+        "realized_net_pnl": -15.915867320000002,
         "results_with_assumed_spread": 0,
-        "results_with_data_gaps": 7,
+        "results_with_data_gaps": 13,
         "source_orders": 13,
-        "wins": 0
+        "wins": 1
       },
       "matched_closed_comparison": {
-        "inverse_net_pnl": -11.160408020000038,
-        "orders": 5,
-        "original_net_pnl": 8.816162969999997
+        "inverse_net_pnl": -15.915867320000002,
+        "orders": 13,
+        "original_net_pnl": 2.2719587400001395
       },
       "original": {
-        "closed_fill_lots": 12,
-        "closed_orders": 7,
+        "closed_fill_lots": 22,
+        "closed_orders": 13,
         "flat": 0,
-        "losses": 4,
-        "open_fill_lots": 10,
-        "open_orders": 6,
-        "realized_net_pnl": 3.7699932400000193,
+        "losses": 8,
+        "open_fill_lots": 0,
+        "open_orders": 0,
+        "realized_net_pnl": 2.27195874000014,
         "results_with_assumed_spread": 0,
-        "results_with_data_gaps": 11,
+        "results_with_data_gaps": 19,
         "source_orders": 13,
-        "wins": 3
+        "wins": 5
       }
     }
   },
@@ -245,5 +245,5 @@
     }
   ],
   "started_at": "2026-12-11T13:32:30.499860+00:00",
-  "updated_at": "2026-12-18T19:56:43.689348+00:00"
+  "updated_at": "2026-12-21T14:30:19.929661+00:00"
 }
