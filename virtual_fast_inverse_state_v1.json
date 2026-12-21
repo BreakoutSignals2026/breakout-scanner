@@ -1,7 +1,44 @@
 {
   "books": {
     "inverse": {
-      "positions": {},
+      "positions": {
+        "20261221104923508::23c545fb-9133-4f63-8752-ebd2244c0654": {
+          "day": "2026-12-21",
+          "eligible": "2026-12-21T15:50:00+00:00",
+          "entry": 5.907045,
+          "entry_time": "2026-12-21T15:49:23.508308+00:00",
+          "extreme": 5.915,
+          "key": "20261221104923508::23c545fb-9133-4f63-8752-ebd2244c0654",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 31.0,
+          "reference": 5.915,
+          "side": "sell",
+          "source_cid": "FAST31E_SNAP_12211540000000",
+          "source_entry": 5.92,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "SNAP"
+        },
+        "20261221104924225::978f80a9-5b9b-415c-bc34-efb72638a7b0": {
+          "day": "2026-12-21",
+          "eligible": "2026-12-21T15:50:00+00:00",
+          "entry": 5.907045,
+          "entry_time": "2026-12-21T15:49:24.225413+00:00",
+          "extreme": 5.915,
+          "key": "20261221104924225::978f80a9-5b9b-415c-bc34-efb72638a7b0",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 6.0,
+          "reference": 5.915,
+          "side": "sell",
+          "source_cid": "FAST31E_SNAP_12211540000000",
+          "source_entry": 5.92,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "SNAP"
+        }
+      },
       "results": [
         {
           "cost_fees": 0.24,
@@ -3406,7 +3443,44 @@
       ]
     },
     "original": {
-      "positions": {},
+      "positions": {
+        "20261221104923508::23c545fb-9133-4f63-8752-ebd2244c0654": {
+          "day": "2026-12-21",
+          "eligible": "2026-12-21T15:50:00+00:00",
+          "entry": 5.92296,
+          "entry_time": "2026-12-21T15:49:23.508308+00:00",
+          "extreme": 5.915,
+          "key": "20261221104923508::23c545fb-9133-4f63-8752-ebd2244c0654",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 31.0,
+          "reference": 5.915,
+          "side": "buy",
+          "source_cid": "FAST31E_SNAP_12211540000000",
+          "source_entry": 5.92,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "SNAP"
+        },
+        "20261221104924225::978f80a9-5b9b-415c-bc34-efb72638a7b0": {
+          "day": "2026-12-21",
+          "eligible": "2026-12-21T15:50:00+00:00",
+          "entry": 5.92296,
+          "entry_time": "2026-12-21T15:49:24.225413+00:00",
+          "extreme": 5.915,
+          "key": "20261221104924225::978f80a9-5b9b-415c-bc34-efb72638a7b0",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 6.0,
+          "reference": 5.915,
+          "side": "buy",
+          "source_cid": "FAST31E_SNAP_12211540000000",
+          "source_entry": 5.92,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "SNAP"
+        }
+      },
       "results": [
         {
           "cost_fees": 0.24,
@@ -6855,10 +6929,10 @@
       "unresolved_at_close": 0
     },
     "2026-12-21": {
-      "at": "2026-12-21T15:44:42.307548+00:00",
+      "at": "2026-12-21T15:49:27.607870+00:00",
       "cutoff": "2026-12-21T20:45:00+00:00",
       "session_close": "2026-12-21T21:00:00+00:00",
-      "symbols_with_bars": 0,
+      "symbols_with_bars": 1,
       "unresolved_at_close": null
     }
   },
@@ -6898,6 +6972,11 @@
       "client_order_id": "FAST31C_NOK_12161850000000",
       "side": "sell",
       "symbol": "NOK"
+    },
+    "1637b5d7-2f06-4047-b537-ee198f6d553e": {
+      "client_order_id": "FAST31E_SNAP_12211540000000",
+      "side": "buy",
+      "symbol": "SNAP"
     },
     "1794290c-2135-464a-9831-55de3732f53c": null,
     "17d63533-e230-4fd6-a27b-1ba08e1bd6b2": null,
@@ -8301,7 +8380,9 @@
     "20261221094433122::20d4ee4f-8d97-4f96-b1ac-d340b1a80a89",
     "20261221094733471::3dc85286-e13b-4968-a0d2-044c82fb8188",
     "20261221094734178::09815960-b341-40b8-86dd-7987ba3f20b4",
-    "20261221100317133::6eae44e5-ac04-40f8-af6a-090f6105b481"
+    "20261221100317133::6eae44e5-ac04-40f8-af6a-090f6105b481",
+    "20261221104923508::23c545fb-9133-4f63-8752-ebd2244c0654",
+    "20261221104924225::978f80a9-5b9b-415c-bc34-efb72638a7b0"
   ],
   "sources": {
     "FAST31E_AAL_12151800000000": {
@@ -10902,6 +10983,26 @@
       "side": "sell",
       "symbol": "SNAP"
     },
+    "FAST31E_SNAP_12211540000000": {
+      "day": "2026-12-21",
+      "entries": [
+        {
+          "id": "20261221104923508::23c545fb-9133-4f63-8752-ebd2244c0654",
+          "price": 5.92,
+          "qty": 31.0,
+          "time": "2026-12-21T15:49:23.508308+00:00"
+        },
+        {
+          "id": "20261221104924225::978f80a9-5b9b-415c-bc34-efb72638a7b0",
+          "price": 5.92,
+          "qty": 6.0,
+          "time": "2026-12-21T15:49:24.225413+00:00"
+        }
+      ],
+      "exits": [],
+      "side": "buy",
+      "symbol": "SNAP"
+    },
     "FAST31E_SOFI_12141645000000": {
       "day": "2026-12-14",
       "entries": [
@@ -11087,6 +11188,6 @@
     }
   },
   "started_at": "2026-12-11T13:32:30.499860+00:00",
-  "updated_at": "2026-12-21T15:44:42.307548+00:00",
+  "updated_at": "2026-12-21T15:49:27.607870+00:00",
   "version": 1
 }
