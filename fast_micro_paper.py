@@ -126,6 +126,84 @@ def daily_guard(engine, state, session, positions):
     return allowed, {t["symbol"] for t in attempts}
 
 
+def recover_verified_external_exits(engine, state, positions):
+    """Recognize only an unambiguous, fully filled manual market close.
+
+    Read-only broker reconciliation; never submit or cancel an order here.
+    Ambiguous history remains blocked for human review.
+    """
+    for t in state["trades"].values():
+        symbol = t["symbol"]
+        if (symbol not in SYMBOLS or symbol in positions or t.get("status") != "open"
+                or t.get("eod_order_id") or t.get("eod_client_id")
+                or t.get("external_exit_order_id")
+                or not t["client_id"].startswith(ENTRY_PREFIX)):
+            continue
+        if sum(engine.active_record(x) and x["symbol"] == symbol
+               for x in state["trades"].values()) != 1:
+            continue
+        try:
+            parent = engine.get_tracked_order(t)
+            if (not parent or parent.get("status") != "filled"
+                    or parent.get("symbol") != symbol
+                    or parent.get("side") != t["side"].lower()
+                    or parent.get("order_class") != "bracket"):
+                continue
+            qty = engine.qty_of(parent)
+            legs = engine.verified_legs(parent)
+            if (qty <= 0 or len(legs) != 2 or any(
+                    leg.get("status") not in {"canceled", "expired", "rejected"}
+                    or engine.qty_of(leg) != 0 for leg in legs)):
+                continue
+            submitted = engine.dt_parse(t["submitted"])
+            entered = engine.dt_parse(parent.get("filled_at"))
+            if not submitted or not entered or engine.symbol_open_orders(symbol):
+                continue
+            orders = engine.api("GET", "/orders", params={
+                "status": "all", "limit": 500, "nested": "false",
+                "symbols": symbol,
+                "after": (submitted - timedelta(minutes=1)).isoformat()})
+            if not isinstance(orders, list) or len(orders) >= 500:
+                continue
+            known = {parent["id"]} | {leg["id"] for leg in legs}
+            ids = {o.get("id") for o in orders}
+            if len(ids) != len(orders) or not known.issubset(ids):
+                continue
+            # Any additional order makes ownership ambiguous, even if unfilled.
+            others = [o for o in orders if o.get("id") not in known]
+            if len(others) != 1:
+                continue
+            o = engine.order_by_id(others[0]["id"])
+            opposite = "sell" if t["side"] == "BUY" else "buy"
+            if (not o or o.get("id") != others[0]["id"]
+                    or o.get("symbol") != symbol
+                    or not parent.get("asset_id") or o.get("asset_id") != parent["asset_id"]
+                    or o.get("status") != "filled" or o.get("side") != opposite
+                    or o.get("position_intent") != opposite + "_to_close"
+                    or o.get("type") != "market" or o.get("order_class") not in ("", "simple", None)
+                    or o.get("group_id") or o.get("group_role") or o.get("legs")
+                    or not engine.same_qty(engine.qty_of(o), qty)
+                    or not math.isfinite(float(o.get("filled_avg_price") or 0))
+                    or float(o.get("filled_avg_price") or 0) <= 0):
+                continue
+            import uuid
+            uuid.UUID(str(o.get("client_order_id") or ""))
+            exited = engine.dt_parse(o.get("filled_at"))
+            if not exited or exited < entered:
+                continue
+            if any(o["id"] in (x.get("external_exit_order_id"), x.get("eod_order_id"),
+                               x.get("entry_id")) for x in state["trades"].values()):
+                continue
+            # Recheck the broker immediately before adopting the verified fill.
+            if symbol in engine.all_positions() or engine.symbol_open_orders(symbol):
+                continue
+            t["external_exit_order_id"] = o["id"]
+            engine.save_state(state)
+            print(f"MICRO PAPER {symbol}: verified external closing fill {o['id']}", flush=True)
+        except Exception as exc:
+            print(f"MICRO PAPER {symbol}: external closing fill not verified: {exc}", flush=True)
+
+
 def process():
     if not configured():
         if STATE_FILE.exists():
@@ -143,6 +221,7 @@ def process():
     engine.save_state(state)
     session = engine.market_session_today()
     positions = engine.all_positions()
+    recover_verified_external_exits(engine, state, positions)
     safe = engine.reconcile(state, positions)
     engine.save_state(state)
     if session is None:
