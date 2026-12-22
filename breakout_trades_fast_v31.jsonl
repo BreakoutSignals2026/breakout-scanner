@@ -1790,3 +1790,11 @@
 {"timestamp": "2026-12-22T20:27:36+00:00", "action": "closed", "symbol": "RIOT", "entry": 17.16, "exit": 17.03, "qty": 5.0, "side": "buy", "pnl": -0.65, "pnl_pct": -0.758, "reason": "trailing stop", "holding_seconds": 4311}
 {"timestamp": "2026-12-22T20:27:42+00:00", "action": "entry_submitted", "symbol": "QBTS", "order_id": "8bee4ed8-d161-4db9-8363-de0d204019e1", "requested_qty": 22, "reference": 9.4, "side": "sell", "estimated_risk": 2.92, "spread_percent": 0.213, "rel_volume": 4.473901535203812, "breakout_percent": 0.8975712777191219, "bar_notional_usd": 99143.14, "quote_age_seconds": 0.110066, "chase_percent": 0.15982951518381, "signal_age_seconds": 162}
 {"timestamp": "2026-12-22T20:27:49+00:00", "action": "exit_accepted", "symbol": "QBTS", "order_id": "9c97c83b-092d-4dc4-b580-25e716016909", "qty": 4}
+{"timestamp": "2026-12-22T20:45:04+00:00", "action": "eod_stop_cancel_requested", "symbol": "AA", "id": "e98bab7c-5ade-4923-bd49-c1df54eefab1"}
+{"timestamp": "2026-12-22T20:45:08+00:00", "action": "eod_stop_cancel_requested", "symbol": "AAL", "id": "26f386dd-a671-4d83-a631-91203c427807"}
+{"timestamp": "2026-12-22T20:45:12+00:00", "action": "eod_stop_cancel_requested", "symbol": "CHWY", "id": "683c9e30-d683-4c17-9ed4-bc4be862ac66"}
+{"timestamp": "2026-12-22T20:45:15+00:00", "action": "eod_stop_cancel_requested", "symbol": "F", "id": "5bd32ad3-461d-4e69-9911-b4334e21d429"}
+{"timestamp": "2026-12-22T20:45:19+00:00", "action": "eod_stop_cancel_requested", "symbol": "GME", "id": "a4c70fc4-cbfa-483c-acfa-c637548f0a4a"}
+{"timestamp": "2026-12-22T20:45:23+00:00", "action": "eod_stop_cancel_requested", "symbol": "QBTS", "id": "9c97c83b-092d-4dc4-b580-25e716016909"}
+{"timestamp": "2026-12-22T20:45:26+00:00", "action": "eod_stop_cancel_requested", "symbol": "SNAP", "id": "4a054e17-4fda-4cf6-94c3-35641929a03c"}
+{"timestamp": "2026-12-22T20:45:29+00:00", "action": "eod_stop_cancel_requested", "symbol": "VALE", "id": "ac245ef0-23ac-4fd0-8930-88708c70374a"}

@@ -40,7 +40,8 @@
     "2026-12-15": "2026-12-15T20:45:33+00:00",
     "2026-12-16": "2026-12-16T20:45:33+00:00",
     "2026-12-17": "2026-12-17T20:45:33+00:00",
-    "2026-12-21": "2026-12-21T20:45:01+00:00"
+    "2026-12-21": "2026-12-21T20:45:01+00:00",
+    "2026-12-22": "2026-12-22T20:45:00+00:00"
   },
   "guard_notice": {
     "2026-10-26": "2026-10-26:dosiahnuté 2 súčasné pozície",
@@ -81,6 +82,7 @@
   "trades": {
     "AA": {
       "bar_key": "2026-12-22T18:45:00+00:00",
+      "close_cid": "FAST31C_AA_12221845000000",
       "entry_cid": "FAST31E_AA_12221845000000",
       "entry_fill_price": 36.3,
       "entry_filled_at": "2026-12-22T18:52:28.772741481Z",
@@ -92,12 +94,13 @@
       "requested_qty": 6,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "eod_canceling_stop",
       "submitted_at": "2026-12-22T18:52:27+00:00",
       "symbol": "AA"
     },
     "AAL": {
       "bar_key": "2026-12-22T18:40:00+00:00",
+      "close_cid": "FAST31C_AAL_12221840000000",
       "entry_cid": "FAST31E_AAL_12221840000000",
       "entry_fill_price": 12.0,
       "entry_filled_at": "2026-12-22T18:47:38.293301328Z",
@@ -109,7 +112,7 @@
       "requested_qty": 19,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "eod_canceling_stop",
       "submitted_at": "2026-12-22T18:47:37+00:00",
       "symbol": "AAL"
     },
@@ -169,6 +172,7 @@
     },
     "CHWY": {
       "bar_key": "2026-12-22T19:00:00+00:00",
+      "close_cid": "FAST31C_CHWY_12221900000000",
       "entry_cid": "FAST31E_CHWY_12221900000000",
       "entry_fill_price": 27.66,
       "entry_filled_at": "2026-12-22T19:06:40.542614349Z",
@@ -180,7 +184,7 @@
       "requested_qty": 8,
       "side": "sell",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "eod_canceling_stop",
       "submitted_at": "2026-12-22T19:06:38+00:00",
       "symbol": "CHWY"
     },
@@ -240,6 +244,7 @@
     },
     "F": {
       "bar_key": "2026-12-22T16:15:00+00:00",
+      "close_cid": "FAST31C_F_12221615000000",
       "entry_cid": "FAST31E_F_12221615000000",
       "entry_fill_price": 12.58,
       "entry_filled_at": "2026-12-22T16:21:32.672145414Z",
@@ -251,7 +256,7 @@
       "requested_qty": 18,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "eod_canceling_stop",
       "submitted_at": "2026-12-22T16:21:31+00:00",
       "symbol": "F"
     },
@@ -275,6 +280,7 @@
     },
     "GME": {
       "bar_key": "2026-12-22T19:50:00+00:00",
+      "close_cid": "FAST31C_GME_12221950000000",
       "entry_cid": "FAST31E_GME_12221950000000",
       "entry_fill_price": 20.49,
       "entry_filled_at": "2026-12-22T19:59:19.586055491Z",
@@ -286,7 +292,7 @@
       "requested_qty": 11,
       "side": "buy",
       "spread_at_entry": 0.02,
-      "status": "protected",
+      "status": "eod_canceling_stop",
       "submitted_at": "2026-12-22T19:59:18+00:00",
       "symbol": "GME"
     },
@@ -444,6 +450,7 @@
     },
     "QBTS": {
       "bar_key": "2026-12-22T20:20:00+00:00",
+      "close_cid": "FAST31C_QBTS_12222020000000",
       "entry_cid": "FAST31E_QBTS_12222020000000",
       "entry_fill_price": 9.4,
       "entry_filled_at": "2026-12-22T20:27:42.5758635Z",
@@ -455,7 +462,7 @@
       "requested_qty": 22,
       "side": "sell",
       "spread_at_entry": 0.02,
-      "status": "protected",
+      "status": "eod_canceling_stop",
       "submitted_at": "2026-12-22T20:27:41+00:00",
       "symbol": "QBTS"
     },
@@ -515,6 +522,7 @@
     },
     "SNAP": {
       "bar_key": "2026-12-22T19:30:00+00:00",
+      "close_cid": "FAST31C_SNAP_12221930000000",
       "entry_cid": "FAST31E_SNAP_12221930000000",
       "entry_fill_price": 5.86,
       "entry_filled_at": "2026-12-22T19:35:26.606749183Z",
@@ -526,7 +534,7 @@
       "requested_qty": 37,
       "side": "sell",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "eod_canceling_stop",
       "submitted_at": "2026-12-22T19:35:25+00:00",
       "symbol": "SNAP"
     },
@@ -568,6 +576,7 @@
     },
     "VALE": {
       "bar_key": "2026-12-22T18:10:00+00:00",
+      "close_cid": "FAST31C_VALE_12221810000000",
       "entry_cid": "FAST31E_VALE_12221810000000",
       "entry_fill_price": 9.65,
       "entry_filled_at": "2026-12-22T18:19:12.575830469Z",
@@ -579,7 +588,7 @@
       "requested_qty": 23,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "eod_canceling_stop",
       "submitted_at": "2026-12-22T18:19:10+00:00",
       "symbol": "VALE"
     }
