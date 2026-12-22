@@ -1761,3 +1761,4 @@
 {"timestamp": "2026-12-22T16:54:34+00:00", "action": "exit_accepted", "symbol": "HIMS", "order_id": "bdf03426-f219-44cb-8624-67bcf4f9c720", "qty": 17}
 {"timestamp": "2026-12-22T17:09:00+00:00", "action": "entry_submitted", "symbol": "BB", "order_id": "cb948384-40b0-4045-893b-33c855e1b241", "requested_qty": 17, "reference": 13.13, "side": "sell", "estimated_risk": 2.85, "spread_percent": 0.076, "rel_volume": 2.6520255863539446, "breakout_percent": 0.3041825095057104, "bar_notional_usd": 135885.15, "quote_age_seconds": 0.128304, "chase_percent": 0.15255530129673037, "signal_age_seconds": 241}
 {"timestamp": "2026-12-22T17:09:06+00:00", "action": "exit_accepted", "symbol": "BB", "order_id": "1214133f-628f-406c-acaa-3a324883db96", "qty": 17}
+{"timestamp": "2026-12-22T17:32:23+00:00", "action": "closed", "symbol": "LUNR", "entry": 10.29, "exit": 10.33, "qty": 22.0, "side": "sell", "pnl": -0.88, "pnl_pct": -0.389, "reason": "trailing stop", "holding_seconds": 3863}
