@@ -13,15 +13,15 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-22",
-    "scans": 55,
+    "scans": 56,
     "totals": {
       "bez_potvrdeneho_breakoutu": 53,
-      "blocked_positions": 23,
+      "blocked_positions": 24,
       "exceptions": 4,
       "malo_5min_sviecok": 170,
-      "nizky_relativny_objem": 296,
+      "nizky_relativny_objem": 305,
       "submitted": 4,
-      "symbols_checked": 527,
+      "symbols_checked": 536,
       "technical_signals": 8
     }
   },
@@ -29,26 +29,25 @@
   "daily_start_notice": "2026-12-22",
   "last_scan_diagnostics": {
     "counts": {
-      "bez_potvrdeneho_breakoutu": 1,
-      "blocked_positions": 2,
+      "blocked_positions": 1,
       "exceptions": 0,
-      "nizky_relativny_objem": 7,
-      "scan_seconds": 64.7,
+      "nizky_relativny_objem": 9,
+      "scan_seconds": 72.7,
       "submitted": 0,
-      "symbols_checked": 8,
+      "symbols_checked": 9,
       "technical_signals": 0,
-      "time_ny": "2026-12-22T14:52:40-05:00"
+      "time_ny": "2026-12-22T14:58:27-05:00"
     },
     "date": "2026-12-22",
     "symbols": {
       "AAPL": "nizky_relativny_objem",
-      "AMD": "position_or_order_blocked",
+      "AMD": "nizky_relativny_objem",
       "AMZN": "nizky_relativny_objem",
       "GOOGL": "nizky_relativny_objem",
       "INTC": "position_or_order_blocked",
       "META": "nizky_relativny_objem",
       "MRVL": "nizky_relativny_objem",
-      "MSFT": "bez_potvrdeneho_breakoutu",
+      "MSFT": "nizky_relativny_objem",
       "NVDA": "nizky_relativny_objem",
       "TSLA": "nizky_relativny_objem"
     }
@@ -439,10 +438,10 @@
       "planned_risk": 2.626,
       "qty": 1,
       "reference_entry": 472.66,
-      "result_logged": false,
+      "result_logged": true,
       "side": "BUY",
       "signal_candle": "2026-12-22T13:40:00-05:00",
-      "status": "open",
+      "status": "closed",
       "stop": 470.91,
       "submitted": "2026-12-22T18:49:19+00:00",
       "symbol": "AMD",
