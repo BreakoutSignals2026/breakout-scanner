@@ -4,7 +4,7 @@
     "AMD": "2026-12-16T13:20:00-05:00",
     "AMZN": "2026-12-17T12:45:00-05:00",
     "GOOGL": "2026-12-10T14:55:00-05:00",
-    "INTC": "2026-12-21T12:35:00-05:00",
+    "INTC": "2026-12-22T13:25:00-05:00",
     "META": "2026-12-11T13:35:00-05:00",
     "MRVL": "2026-12-02T12:35:00-05:00",
     "MSFT": "2026-12-21T11:50:00-05:00",
@@ -13,42 +13,42 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-22",
-    "scans": 40,
+    "scans": 41,
     "totals": {
-      "bez_potvrdeneho_breakoutu": 32,
+      "bez_potvrdeneho_breakoutu": 33,
       "blocked_positions": 0,
-      "exceptions": 3,
+      "exceptions": 4,
       "malo_5min_sviecok": 170,
-      "nizky_relativny_objem": 195,
-      "submitted": 0,
-      "symbols_checked": 400,
-      "technical_signals": 3
+      "nizky_relativny_objem": 202,
+      "submitted": 1,
+      "symbols_checked": 410,
+      "technical_signals": 5
     }
   },
   "daily_diagnostics_notice": "2026-12-21",
   "daily_start_notice": "2026-12-22",
   "last_scan_diagnostics": {
     "counts": {
-      "bez_potvrdeneho_breakoutu": 2,
+      "bez_potvrdeneho_breakoutu": 1,
       "blocked_positions": 0,
-      "exceptions": 0,
-      "nizky_relativny_objem": 8,
-      "scan_seconds": 80.8,
-      "submitted": 0,
+      "exceptions": 1,
+      "nizky_relativny_objem": 7,
+      "scan_seconds": 82.0,
+      "submitted": 1,
       "symbols_checked": 10,
-      "technical_signals": 0,
-      "time_ny": "2026-12-22T13:26:58-05:00"
+      "technical_signals": 2,
+      "time_ny": "2026-12-22T13:32:54-05:00"
     },
     "date": "2026-12-22",
     "symbols": {
       "AAPL": "nizky_relativny_objem",
       "AMD": "nizky_relativny_objem",
-      "AMZN": "bez_potvrdeneho_breakoutu",
+      "AMZN": "nizky_relativny_objem",
       "GOOGL": "nizky_relativny_objem",
-      "INTC": "nizky_relativny_objem",
-      "META": "bez_potvrdeneho_breakoutu",
-      "MRVL": "nizky_relativny_objem",
-      "MSFT": "nizky_relativny_objem",
+      "INTC": "order_submitted",
+      "META": "nizky_relativny_objem",
+      "MRVL": "MRVL: IEX spread 0.382% nad 0.3%",
+      "MSFT": "bez_potvrdeneho_breakoutu",
       "NVDA": "nizky_relativny_objem",
       "TSLA": "nizky_relativny_objem"
     }
@@ -1278,6 +1278,21 @@
       "submitted": "2026-12-21T17:42:17+00:00",
       "symbol": "INTC",
       "tp": 58.7
+    },
+    "B252_INTC_202612221325": {
+      "client_id": "B252_INTC_202612221325",
+      "entry_id": "ec273546-f5e8-4cd6-bdf5-2f696a119f15",
+      "planned_risk": 4.999,
+      "qty": 21,
+      "reference_entry": 56.07,
+      "result_logged": false,
+      "side": "BUY",
+      "signal_candle": "2026-12-22T13:25:00-05:00",
+      "status": "pending",
+      "stop": 55.87,
+      "submitted": "2026-12-22T18:31:41+00:00",
+      "symbol": "INTC",
+      "tp": 56.47
     },
     "B252_META_202610291230": {
       "client_id": "B252_META_202610291230",
