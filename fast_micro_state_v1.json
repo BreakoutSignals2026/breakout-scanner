@@ -1,16 +1,19 @@
 {
   "daily": {
-    "attempts": 2,
+    "attempts": 3,
     "closed": 1,
     "pnl_usd": -0.8
   },
   "date": "2026-12-22",
   "seen": [
     "AG:2026-12-22T18:35:00+00:00:buy",
+    "AG:2026-12-22T18:55:00+00:00:buy",
+    "CDE:2026-12-22T18:55:00+00:00:buy",
     "KGC:2026-12-22T16:15:00+00:00:sell",
     "LYFT:2026-12-22T16:35:00+00:00:sell",
     "LYFT:2026-12-22T18:40:00+00:00:buy",
     "LYFT:2026-12-22T18:50:00+00:00:buy",
+    "LYFT:2026-12-22T18:55:00+00:00:buy",
     "NCLH:2026-12-22T16:00:00+00:00:sell"
   ],
   "symbols": {
@@ -18,7 +21,22 @@
       "phase": "watching"
     },
     "CDE": {
-      "phase": "watching"
+      "phase": "pending",
+      "signal": {
+        "bar_key": "2026-12-22T18:55:00+00:00",
+        "breakout_level": 12.145,
+        "breakout_percent": 0.3705228489090155,
+        "entry_close": 12.19,
+        "prior_avg_bar_notional_usd": 130215.64,
+        "quote_spread": 0.009999999999999787,
+        "quote_spread_pct": 0.08200082000819833,
+        "rel_volume": 1.93486504228289,
+        "side": "buy",
+        "signal_bar_notional_usd": 254502.82,
+        "signal_bar_shares": 20878,
+        "signal_bar_trades": 69,
+        "symbol": "CDE"
+      }
     },
     "HBAN": {
       "phase": "watching"
@@ -32,7 +50,7 @@
     "KGC": {
       "entry": 18.3408225,
       "entry_bar": "2026-12-22T16:20:00+00:00",
-      "last_bar": "2026-12-22T18:50:00+00:00",
+      "last_bar": "2026-12-22T18:55:00+00:00",
       "phase": "open",
       "qty": 8,
       "signal": {
