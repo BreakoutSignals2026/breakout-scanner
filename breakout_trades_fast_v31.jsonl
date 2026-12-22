@@ -1798,3 +1798,19 @@
 {"timestamp": "2026-12-22T20:45:23+00:00", "action": "eod_stop_cancel_requested", "symbol": "QBTS", "id": "9c97c83b-092d-4dc4-b580-25e716016909"}
 {"timestamp": "2026-12-22T20:45:26+00:00", "action": "eod_stop_cancel_requested", "symbol": "SNAP", "id": "4a054e17-4fda-4cf6-94c3-35641929a03c"}
 {"timestamp": "2026-12-22T20:45:29+00:00", "action": "eod_stop_cancel_requested", "symbol": "VALE", "id": "ac245ef0-23ac-4fd0-8930-88708c70374a"}
+{"timestamp": "2026-12-22T20:46:08+00:00", "action": "eod_close_submitted", "symbol": "AA", "qty": 6, "order_id": "78d64fab-aa43-4467-aefb-fdc3b6548648"}
+{"timestamp": "2026-12-22T20:46:10+00:00", "action": "eod_close_submitted", "symbol": "AAL", "qty": 16, "order_id": "e447c342-3925-4e31-9616-0ac76ae3802a"}
+{"timestamp": "2026-12-22T20:46:13+00:00", "action": "eod_close_submitted", "symbol": "CHWY", "qty": 8, "order_id": "efd0d01c-e923-49ed-94a9-187f33f00d2f"}
+{"timestamp": "2026-12-22T20:46:16+00:00", "action": "eod_close_submitted", "symbol": "F", "qty": 9, "order_id": "5fd646e0-9e04-4d32-b9c6-9386bbac4777"}
+{"timestamp": "2026-12-22T20:46:18+00:00", "action": "eod_close_submitted", "symbol": "GME", "qty": 5, "order_id": "71760e1e-f81e-45c8-b221-2922a10b9f8d"}
+{"timestamp": "2026-12-22T20:46:21+00:00", "action": "eod_close_submitted", "symbol": "QBTS", "qty": 4, "order_id": "1eec547c-155f-42f1-8003-73f5858dc3a2"}
+{"timestamp": "2026-12-22T20:46:24+00:00", "action": "eod_close_submitted", "symbol": "SNAP", "qty": 37, "order_id": "e976fdb7-b883-458f-9142-ff4463583c52"}
+{"timestamp": "2026-12-22T20:46:27+00:00", "action": "eod_close_submitted", "symbol": "VALE", "qty": 23, "order_id": "4bb06e4b-354d-47c9-a82f-c19b1df9abce"}
+{"timestamp": "2026-12-22T20:47:07+00:00", "action": "closed", "symbol": "AA", "entry": 36.3, "exit": 36.18, "qty": 6.0, "side": "buy", "pnl": -0.72, "pnl_pct": -0.331, "reason": "koniec seansy", "holding_seconds": 6825}
+{"timestamp": "2026-12-22T20:47:08+00:00", "action": "closed", "symbol": "AAL", "entry": 12.0, "exit": 12.01, "qty": 16.0, "side": "buy", "pnl": 0.16, "pnl_pct": 0.083, "reason": "koniec seansy", "holding_seconds": 7118}
+{"timestamp": "2026-12-22T20:47:10+00:00", "action": "closed", "symbol": "CHWY", "entry": 27.66, "exit": 27.5, "qty": 8.0, "side": "sell", "pnl": 1.28, "pnl_pct": 0.578, "reason": "koniec seansy", "holding_seconds": 5976}
+{"timestamp": "2026-12-22T20:47:12+00:00", "action": "closed", "symbol": "F", "entry": 12.58, "exit": 12.55, "qty": 9.0, "side": "buy", "pnl": -0.27, "pnl_pct": -0.238, "reason": "koniec seansy", "holding_seconds": 15885}
+{"timestamp": "2026-12-22T20:47:13+00:00", "action": "closed", "symbol": "GME", "entry": 20.49, "exit": 20.52, "qty": 5.0, "side": "buy", "pnl": 0.15, "pnl_pct": 0.146, "reason": "koniec seansy", "holding_seconds": 2820}
+{"timestamp": "2026-12-22T20:47:15+00:00", "action": "closed", "symbol": "QBTS", "entry": 9.4, "exit": 9.39, "qty": 4.0, "side": "sell", "pnl": 0.04, "pnl_pct": 0.106, "reason": "koniec seansy", "holding_seconds": 1120}
+{"timestamp": "2026-12-22T20:47:17+00:00", "action": "closed", "symbol": "SNAP", "entry": 5.86, "exit": 5.84, "qty": 37.0, "side": "sell", "pnl": 0.74, "pnl_pct": 0.341, "reason": "koniec seansy", "holding_seconds": 4258}
+{"timestamp": "2026-12-22T20:47:18+00:00", "action": "closed", "symbol": "VALE", "entry": 9.65, "exit": 9.67, "qty": 23.0, "side": "buy", "pnl": 0.46, "pnl_pct": 0.207, "reason": "koniec seansy", "holding_seconds": 8836}
