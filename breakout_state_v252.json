@@ -13,15 +13,15 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-22",
-    "scans": 41,
+    "scans": 42,
     "totals": {
-      "bez_potvrdeneho_breakoutu": 33,
-      "blocked_positions": 0,
+      "bez_potvrdeneho_breakoutu": 36,
+      "blocked_positions": 1,
       "exceptions": 4,
       "malo_5min_sviecok": 170,
-      "nizky_relativny_objem": 202,
+      "nizky_relativny_objem": 208,
       "submitted": 1,
-      "symbols_checked": 410,
+      "symbols_checked": 419,
       "technical_signals": 5
     }
   },
@@ -29,25 +29,25 @@
   "daily_start_notice": "2026-12-22",
   "last_scan_diagnostics": {
     "counts": {
-      "bez_potvrdeneho_breakoutu": 1,
-      "blocked_positions": 0,
-      "exceptions": 1,
-      "nizky_relativny_objem": 7,
-      "scan_seconds": 82.0,
-      "submitted": 1,
-      "symbols_checked": 10,
-      "technical_signals": 2,
-      "time_ny": "2026-12-22T13:32:54-05:00"
+      "bez_potvrdeneho_breakoutu": 3,
+      "blocked_positions": 1,
+      "exceptions": 0,
+      "nizky_relativny_objem": 6,
+      "scan_seconds": 72.7,
+      "submitted": 0,
+      "symbols_checked": 9,
+      "technical_signals": 0,
+      "time_ny": "2026-12-22T13:38:41-05:00"
     },
     "date": "2026-12-22",
     "symbols": {
-      "AAPL": "nizky_relativny_objem",
+      "AAPL": "bez_potvrdeneho_breakoutu",
       "AMD": "nizky_relativny_objem",
       "AMZN": "nizky_relativny_objem",
       "GOOGL": "nizky_relativny_objem",
-      "INTC": "order_submitted",
+      "INTC": "position_or_order_blocked",
       "META": "nizky_relativny_objem",
-      "MRVL": "MRVL: IEX spread 0.382% nad 0.3%",
+      "MRVL": "bez_potvrdeneho_breakoutu",
       "MSFT": "bez_potvrdeneho_breakoutu",
       "NVDA": "nizky_relativny_objem",
       "TSLA": "nizky_relativny_objem"
@@ -1288,7 +1288,7 @@
       "result_logged": false,
       "side": "BUY",
       "signal_candle": "2026-12-22T13:25:00-05:00",
-      "status": "pending",
+      "status": "open",
       "stop": 55.87,
       "submitted": "2026-12-22T18:31:41+00:00",
       "symbol": "INTC",
