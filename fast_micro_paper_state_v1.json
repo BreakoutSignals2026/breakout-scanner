@@ -750,7 +750,7 @@
       "result_logged": false,
       "side": "BUY",
       "signal_candle": "2026-12-23T18:30:00+00:00",
-      "status": "pending",
+      "status": "open",
       "stop": 31.96,
       "submitted": "2026-12-23T18:35:46+00:00",
       "symbol": "HPQ",
