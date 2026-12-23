@@ -1822,3 +1822,4 @@
 {"timestamp": "2026-12-23T16:31:17+00:00", "action": "exit_accepted", "symbol": "NU", "order_id": "5d514a97-12f5-4af6-aac5-900b94be5cb1", "qty": 16}
 {"timestamp": "2026-12-23T16:59:20+00:00", "action": "entry_submitted", "symbol": "QBTS", "order_id": "4bc7eec1-c612-4b2c-8fcc-b46ecab941ff", "requested_qty": 25, "reference": 8.94, "side": "sell", "estimated_risk": 2.93, "spread_percent": 0.112, "rel_volume": 2.1054986020503264, "breakout_percent": 0.8301051466519013, "bar_notional_usd": 50606.08, "quote_age_seconds": 4.678096, "chase_percent": 0.22321428571430074, "signal_age_seconds": 260}
 {"timestamp": "2026-12-23T16:59:26+00:00", "action": "exit_accepted", "symbol": "QBTS", "order_id": "c1e2c224-910d-4156-bb3a-1cc4c79928d6", "qty": 1}
+{"timestamp": "2026-12-23T17:18:25+00:00", "action": "closed", "symbol": "BB", "entry": 13.34, "exit": 13.32, "qty": 1.0, "side": "buy", "pnl": -0.02, "pnl_pct": -0.15, "reason": "trailing stop", "holding_seconds": 2931}
