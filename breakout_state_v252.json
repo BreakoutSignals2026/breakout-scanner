@@ -13,16 +13,16 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-23",
-    "scans": 46,
+    "scans": 47,
     "totals": {
-      "bez_potvrdeneho_breakoutu": 35,
+      "bez_potvrdeneho_breakoutu": 38,
       "blocked_positions": 1,
       "cooldown": 1,
       "exceptions": 2,
       "malo_5min_sviecok": 174,
-      "nizky_relativny_objem": 246,
+      "nizky_relativny_objem": 253,
       "submitted": 1,
-      "symbols_checked": 459,
+      "symbols_checked": 469,
       "technical_signals": 4
     }
   },
@@ -34,11 +34,11 @@
       "blocked_positions": 0,
       "exceptions": 0,
       "nizky_relativny_objem": 7,
-      "scan_seconds": 81.1,
+      "scan_seconds": 81.0,
       "submitted": 0,
       "symbols_checked": 10,
       "technical_signals": 0,
-      "time_ny": "2026-12-23T14:01:38-05:00"
+      "time_ny": "2026-12-23T14:07:32-05:00"
     },
     "date": "2026-12-23",
     "symbols": {
