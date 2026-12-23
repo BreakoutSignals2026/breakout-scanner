@@ -9,8 +9,8 @@
           "entry_time": "2026-12-23T16:31:08.601607+00:00",
           "extreme": 13.194999999999999,
           "key": "20261223113108601::469a1c1a-e67c-40d3-a4dc-395cfc0f6770",
-          "last": "2026-12-23T20:01:00Z",
-          "missing_minutes": 41,
+          "last": "2026-12-23T20:06:00Z",
+          "missing_minutes": 42,
           "partial_entry_minute_excluded": true,
           "qty": 5.0,
           "reference": 13.194999999999999,
@@ -28,8 +28,8 @@
           "entry_time": "2026-12-23T16:31:09.145013+00:00",
           "extreme": 13.194999999999999,
           "key": "20261223113109145::d423ca88-fb7c-4d31-bee8-3ece33c92699",
-          "last": "2026-12-23T20:01:00Z",
-          "missing_minutes": 41,
+          "last": "2026-12-23T20:06:00Z",
+          "missing_minutes": 42,
           "partial_entry_minute_excluded": true,
           "qty": 7.0,
           "reference": 13.194999999999999,
@@ -47,8 +47,8 @@
           "entry_time": "2026-12-23T16:31:10.325952+00:00",
           "extreme": 13.194999999999999,
           "key": "20261223113110325::48cb9019-91bc-4af1-962c-56fdc7d71b08",
-          "last": "2026-12-23T20:01:00Z",
-          "missing_minutes": 41,
+          "last": "2026-12-23T20:06:00Z",
+          "missing_minutes": 42,
           "partial_entry_minute_excluded": true,
           "qty": 2.0,
           "reference": 13.194999999999999,
@@ -66,8 +66,8 @@
           "entry_time": "2026-12-23T16:31:10.777673+00:00",
           "extreme": 13.194999999999999,
           "key": "20261223113110777::51c5fd18-4dc1-40eb-a800-50ac6c7a45db",
-          "last": "2026-12-23T20:01:00Z",
-          "missing_minutes": 41,
+          "last": "2026-12-23T20:06:00Z",
+          "missing_minutes": 42,
           "partial_entry_minute_excluded": true,
           "qty": 1.0,
           "reference": 13.194999999999999,
@@ -85,8 +85,8 @@
           "entry_time": "2026-12-23T16:31:11.243870+00:00",
           "extreme": 13.194999999999999,
           "key": "20261223113111243::0fbe0b3c-71d2-429e-972e-cc8352c85fe5",
-          "last": "2026-12-23T20:01:00Z",
-          "missing_minutes": 41,
+          "last": "2026-12-23T20:06:00Z",
+          "missing_minutes": 42,
           "partial_entry_minute_excluded": true,
           "qty": 1.0,
           "reference": 13.194999999999999,
@@ -104,7 +104,7 @@
           "entry_time": "2026-12-23T18:52:21.830718+00:00",
           "extreme": 13.364999999999998,
           "key": "20261223135221830::5b693dc4-aa73-4cf2-9d73-ff044c276155",
-          "last": "2026-12-23T20:01:00Z",
+          "last": "2026-12-23T20:06:00Z",
           "missing_minutes": 13,
           "partial_entry_minute_excluded": true,
           "qty": 15.0,
@@ -123,8 +123,8 @@
           "entry_time": "2026-12-23T19:06:32.057758+00:00",
           "extreme": 20.635,
           "key": "20261223140632057::4b3413f0-8a13-4d83-8f0d-0771ef9ab7b5",
-          "last": "2026-12-23T20:01:00Z",
-          "missing_minutes": 18,
+          "last": "2026-12-23T20:06:00Z",
+          "missing_minutes": 20,
           "partial_entry_minute_excluded": true,
           "qty": 11.0,
           "reference": 20.665000000000003,
@@ -142,8 +142,8 @@
           "entry_time": "2026-12-23T19:11:21.845076+00:00",
           "extreme": 8.93,
           "key": "20261223141121845::b3e120ae-2d20-4061-b043-c0dc9c03f74f",
-          "last": "2026-12-23T20:01:00Z",
-          "missing_minutes": 15,
+          "last": "2026-12-23T20:06:00Z",
+          "missing_minutes": 17,
           "partial_entry_minute_excluded": true,
           "qty": 25.0,
           "reference": 8.944999999999999,
@@ -161,7 +161,7 @@
           "entry_time": "2026-12-23T19:30:25.879821+00:00",
           "extreme": 12.395,
           "key": "20261223143025879::bbd77a62-f49b-4c71-a6ea-ad2e1657a9e6",
-          "last": "2026-12-23T20:01:00Z",
+          "last": "2026-12-23T20:06:00Z",
           "missing_minutes": 0,
           "partial_entry_minute_excluded": true,
           "qty": 1.0,
@@ -180,7 +180,7 @@
           "entry_time": "2026-12-23T19:30:26.393115+00:00",
           "extreme": 12.395,
           "key": "20261223143026393::3c12c66b-a3f1-485c-8900-6990a8b1975d",
-          "last": "2026-12-23T20:01:00Z",
+          "last": "2026-12-23T20:06:00Z",
           "missing_minutes": 0,
           "partial_entry_minute_excluded": true,
           "qty": 16.0,
@@ -191,6 +191,24 @@
           "spread": 0.01,
           "spread_source": "FAST observed entry spread",
           "symbol": "IREN"
+        },
+        "20261223150813209::1bc4d354-82ff-44a4-a4b8-0503edfe50c6": {
+          "day": "2026-12-23",
+          "eligible": "2026-12-23T20:09:00+00:00",
+          "entry": 17.258624999999995,
+          "entry_time": "2026-12-23T20:08:13.209071+00:00",
+          "extreme": 17.244999999999997,
+          "key": "20261223150813209::1bc4d354-82ff-44a4-a4b8-0503edfe50c6",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 6.0,
+          "reference": 17.244999999999997,
+          "side": "buy",
+          "source_cid": "FAST31E_DKNG_12232000000000",
+          "source_entry": 17.24,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "DKNG"
         }
       },
       "results": [
@@ -5153,8 +5171,8 @@
           "entry_time": "2026-12-23T16:21:29.793297+00:00",
           "extreme": 17.715,
           "key": "20261223112129793::7f452795-c91c-45f9-bf0d-1eefc4665a1c",
-          "last": "2026-12-23T20:01:00Z",
-          "missing_minutes": 12,
+          "last": "2026-12-23T20:06:00Z",
+          "missing_minutes": 13,
           "partial_entry_minute_excluded": true,
           "qty": 8.0,
           "reference": 17.385,
@@ -5172,8 +5190,8 @@
           "entry_time": "2026-12-23T16:21:30.463390+00:00",
           "extreme": 17.715,
           "key": "20261223112130463::88941935-b01c-4573-af31-0928990cc3f8",
-          "last": "2026-12-23T20:01:00Z",
-          "missing_minutes": 12,
+          "last": "2026-12-23T20:06:00Z",
+          "missing_minutes": 13,
           "partial_entry_minute_excluded": true,
           "qty": 5.0,
           "reference": 17.385,
@@ -5191,8 +5209,8 @@
           "entry_time": "2026-12-23T16:31:08.601607+00:00",
           "extreme": 13.285,
           "key": "20261223113108601::469a1c1a-e67c-40d3-a4dc-395cfc0f6770",
-          "last": "2026-12-23T20:01:00Z",
-          "missing_minutes": 41,
+          "last": "2026-12-23T20:06:00Z",
+          "missing_minutes": 42,
           "partial_entry_minute_excluded": true,
           "qty": 5.0,
           "reference": 13.194999999999999,
@@ -5210,8 +5228,8 @@
           "entry_time": "2026-12-23T16:31:09.145013+00:00",
           "extreme": 13.285,
           "key": "20261223113109145::d423ca88-fb7c-4d31-bee8-3ece33c92699",
-          "last": "2026-12-23T20:01:00Z",
-          "missing_minutes": 41,
+          "last": "2026-12-23T20:06:00Z",
+          "missing_minutes": 42,
           "partial_entry_minute_excluded": true,
           "qty": 7.0,
           "reference": 13.194999999999999,
@@ -5229,8 +5247,8 @@
           "entry_time": "2026-12-23T16:31:10.325952+00:00",
           "extreme": 13.285,
           "key": "20261223113110325::48cb9019-91bc-4af1-962c-56fdc7d71b08",
-          "last": "2026-12-23T20:01:00Z",
-          "missing_minutes": 41,
+          "last": "2026-12-23T20:06:00Z",
+          "missing_minutes": 42,
           "partial_entry_minute_excluded": true,
           "qty": 2.0,
           "reference": 13.194999999999999,
@@ -5248,8 +5266,8 @@
           "entry_time": "2026-12-23T16:31:10.777673+00:00",
           "extreme": 13.285,
           "key": "20261223113110777::51c5fd18-4dc1-40eb-a800-50ac6c7a45db",
-          "last": "2026-12-23T20:01:00Z",
-          "missing_minutes": 41,
+          "last": "2026-12-23T20:06:00Z",
+          "missing_minutes": 42,
           "partial_entry_minute_excluded": true,
           "qty": 1.0,
           "reference": 13.194999999999999,
@@ -5267,8 +5285,8 @@
           "entry_time": "2026-12-23T16:31:11.243870+00:00",
           "extreme": 13.285,
           "key": "20261223113111243::0fbe0b3c-71d2-429e-972e-cc8352c85fe5",
-          "last": "2026-12-23T20:01:00Z",
-          "missing_minutes": 41,
+          "last": "2026-12-23T20:06:00Z",
+          "missing_minutes": 42,
           "partial_entry_minute_excluded": true,
           "qty": 1.0,
           "reference": 13.194999999999999,
@@ -5286,7 +5304,7 @@
           "entry_time": "2026-12-23T17:37:07.229165+00:00",
           "extreme": 13.325,
           "key": "20261223123707229::233107eb-e235-43c8-9fae-cc1e9c12231f",
-          "last": "2026-12-23T20:01:00Z",
+          "last": "2026-12-23T20:06:00Z",
           "missing_minutes": 30,
           "partial_entry_minute_excluded": true,
           "qty": 17.0,
@@ -5305,8 +5323,8 @@
           "entry_time": "2026-12-23T17:41:54.093188+00:00",
           "extreme": 13.39,
           "key": "20261223124154093::a5dfa88e-cbaf-40f1-b6bd-ad9cc8fa9204",
-          "last": "2026-12-23T20:01:00Z",
-          "missing_minutes": 30,
+          "last": "2026-12-23T20:06:00Z",
+          "missing_minutes": 31,
           "partial_entry_minute_excluded": true,
           "qty": 4.0,
           "reference": 13.084999999999999,
@@ -5324,7 +5342,7 @@
           "entry_time": "2026-12-23T18:52:21.830718+00:00",
           "extreme": 13.525,
           "key": "20261223135221830::5b693dc4-aa73-4cf2-9d73-ff044c276155",
-          "last": "2026-12-23T20:01:00Z",
+          "last": "2026-12-23T20:06:00Z",
           "missing_minutes": 13,
           "partial_entry_minute_excluded": true,
           "qty": 15.0,
@@ -5343,8 +5361,8 @@
           "entry_time": "2026-12-23T19:06:32.057758+00:00",
           "extreme": 20.77,
           "key": "20261223140632057::4b3413f0-8a13-4d83-8f0d-0771ef9ab7b5",
-          "last": "2026-12-23T20:01:00Z",
-          "missing_minutes": 18,
+          "last": "2026-12-23T20:06:00Z",
+          "missing_minutes": 20,
           "partial_entry_minute_excluded": true,
           "qty": 11.0,
           "reference": 20.665000000000003,
@@ -5362,8 +5380,8 @@
           "entry_time": "2026-12-23T19:11:21.845076+00:00",
           "extreme": 8.96,
           "key": "20261223141121845::b3e120ae-2d20-4061-b043-c0dc9c03f74f",
-          "last": "2026-12-23T20:01:00Z",
-          "missing_minutes": 15,
+          "last": "2026-12-23T20:06:00Z",
+          "missing_minutes": 17,
           "partial_entry_minute_excluded": true,
           "qty": 25.0,
           "reference": 8.944999999999999,
@@ -5381,7 +5399,7 @@
           "entry_time": "2026-12-23T19:30:25.879821+00:00",
           "extreme": 12.525,
           "key": "20261223143025879::bbd77a62-f49b-4c71-a6ea-ad2e1657a9e6",
-          "last": "2026-12-23T20:01:00Z",
+          "last": "2026-12-23T20:06:00Z",
           "missing_minutes": 0,
           "partial_entry_minute_excluded": true,
           "qty": 1.0,
@@ -5400,7 +5418,7 @@
           "entry_time": "2026-12-23T19:30:26.393115+00:00",
           "extreme": 12.525,
           "key": "20261223143026393::3c12c66b-a3f1-485c-8900-6990a8b1975d",
-          "last": "2026-12-23T20:01:00Z",
+          "last": "2026-12-23T20:06:00Z",
           "missing_minutes": 0,
           "partial_entry_minute_excluded": true,
           "qty": 16.0,
@@ -5411,6 +5429,24 @@
           "spread": 0.01,
           "spread_source": "FAST observed entry spread",
           "symbol": "IREN"
+        },
+        "20261223150813209::1bc4d354-82ff-44a4-a4b8-0503edfe50c6": {
+          "day": "2026-12-23",
+          "eligible": "2026-12-23T20:09:00+00:00",
+          "entry": 17.231379999999998,
+          "entry_time": "2026-12-23T20:08:13.209071+00:00",
+          "extreme": 17.244999999999997,
+          "key": "20261223150813209::1bc4d354-82ff-44a4-a4b8-0503edfe50c6",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 6.0,
+          "reference": 17.244999999999997,
+          "side": "sell",
+          "source_cid": "FAST31E_DKNG_12232000000000",
+          "source_entry": 17.24,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "DKNG"
         }
       },
       "results": [
@@ -10325,7 +10361,7 @@
       "unresolved_at_close": 0
     },
     "2026-12-23": {
-      "at": "2026-12-23T20:03:28.868234+00:00",
+      "at": "2026-12-23T20:08:22.037618+00:00",
       "cutoff": "2026-12-23T20:45:00+00:00",
       "session_close": "2026-12-23T21:00:00+00:00",
       "symbols_with_bars": 9,
@@ -10440,6 +10476,11 @@
       "client_order_id": "FAST31C_QBTS_12222020000000",
       "side": "buy",
       "symbol": "QBTS"
+    },
+    "1fd72c83-0d01-468b-bd61-6b505ae2d013": {
+      "client_order_id": "FAST31X_HIMS_12231735000000",
+      "side": "sell",
+      "symbol": "HIMS"
     },
     "20f4b49f-58d2-485b-893e-5d7a756ea408": null,
     "22876c83-bdda-4782-8540-e2bc63207a36": {
@@ -11223,6 +11264,11 @@
       "symbol": "RGTI"
     },
     "bab1aa5b-319b-4cc4-83ac-b5648ea27b5a": null,
+    "bb36f167-ed3a-4bbe-9b7b-ee7bed57c6b1": {
+      "client_order_id": "FAST31E_DKNG_12232000000000",
+      "side": "sell",
+      "symbol": "DKNG"
+    },
     "bb8fcfe3-fafe-472e-8803-a4b08980bdaf": null,
     "bc6c12f6-8ed3-4029-bd1e-efe5ccff3859": null,
     "bddff804-a30b-43cc-a99d-b5117686842d": {
@@ -12413,7 +12459,11 @@
     "20261223142236171::5d7d5339-2d06-4a7b-8e24-a3a262134c2d",
     "20261223143025879::bbd77a62-f49b-4c71-a6ea-ad2e1657a9e6",
     "20261223143026393::3c12c66b-a3f1-485c-8900-6990a8b1975d",
-    "20261223145949879::ab022b61-fc76-4528-a95f-91602b2d812c"
+    "20261223145949879::ab022b61-fc76-4528-a95f-91602b2d812c",
+    "20261223150805686::a03db472-a4b3-4a98-8785-5c3a912bd95a",
+    "20261223150806222::c2f0ea7a-1a62-4db0-ab48-81202717446c",
+    "20261223150807042::fa1c2031-3900-4eff-a8dc-22c4fb66f878",
+    "20261223150813209::1bc4d354-82ff-44a4-a4b8-0503edfe50c6"
   ],
   "sources": {
     "FAST31E_AAL_12151800000000": {
@@ -13681,6 +13731,20 @@
       "side": "sell",
       "symbol": "DKNG"
     },
+    "FAST31E_DKNG_12232000000000": {
+      "day": "2026-12-23",
+      "entries": [
+        {
+          "id": "20261223150813209::1bc4d354-82ff-44a4-a4b8-0503edfe50c6",
+          "price": 17.24,
+          "qty": 6.0,
+          "time": "2026-12-23T20:08:13.209071+00:00"
+        }
+      ],
+      "exits": [],
+      "side": "sell",
+      "symbol": "DKNG"
+    },
     "FAST31E_FSLY_12161910000000": {
       "day": "2026-12-16",
       "entries": [
@@ -14323,7 +14387,26 @@
           "time": "2026-12-23T17:41:54.093188+00:00"
         }
       ],
-      "exits": [],
+      "exits": [
+        {
+          "id": "20261223150805686::a03db472-a4b3-4a98-8785-5c3a912bd95a",
+          "price": 13.21,
+          "qty": 2.0,
+          "time": "2026-12-23T20:08:05.686647+00:00"
+        },
+        {
+          "id": "20261223150806222::c2f0ea7a-1a62-4db0-ab48-81202717446c",
+          "price": 13.21,
+          "qty": 1.0,
+          "time": "2026-12-23T20:08:06.222551+00:00"
+        },
+        {
+          "id": "20261223150807042::fa1c2031-3900-4eff-a8dc-22c4fb66f878",
+          "price": 13.21,
+          "qty": 1.0,
+          "time": "2026-12-23T20:08:07.042092+00:00"
+        }
+      ],
       "side": "buy",
       "symbol": "HIMS"
     },
@@ -16517,6 +16600,6 @@
     }
   },
   "started_at": "2026-12-11T13:32:30.499860+00:00",
-  "updated_at": "2026-12-23T20:03:28.868234+00:00",
+  "updated_at": "2026-12-23T20:08:22.037618+00:00",
   "version": 1
 }
