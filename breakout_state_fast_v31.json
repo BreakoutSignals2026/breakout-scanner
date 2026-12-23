@@ -198,6 +198,7 @@
     "CLF": {
       "bar_key": "2026-12-23T18:45:00+00:00",
       "close_cid": "FAST31C_CLF_12231845000000",
+      "close_order_id": "ac4d0b9a-e13e-4efa-936e-362da83187b2",
       "entry_cid": "FAST31E_CLF_12231845000000",
       "entry_fill_price": 13.37,
       "entry_filled_at": "2026-12-23T18:52:21.830717565Z",
@@ -209,7 +210,7 @@
       "requested_qty": 17,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "eod_canceling_stop",
+      "status": "eod_closing",
       "submitted_at": "2026-12-23T18:52:20+00:00",
       "symbol": "CLF"
     },
@@ -234,6 +235,7 @@
     "DKNG": {
       "bar_key": "2026-12-23T20:00:00+00:00",
       "close_cid": "FAST31C_DKNG_12232000000000",
+      "close_order_id": "59febfc4-9d7a-4a70-af1f-662d5e450166",
       "entry_cid": "FAST31E_DKNG_12232000000000",
       "entry_fill_price": 17.24,
       "entry_filled_at": "2026-12-23T20:08:13.209070584Z",
@@ -245,7 +247,7 @@
       "requested_qty": 13,
       "side": "sell",
       "spread_at_entry": 0.01,
-      "status": "eod_canceling_stop",
+      "status": "eod_closing",
       "submitted_at": "2026-12-23T20:08:12+00:00",
       "symbol": "DKNG"
     },
@@ -272,6 +274,7 @@
     "FSLY": {
       "bar_key": "2026-12-23T19:00:00+00:00",
       "close_cid": "FAST31C_FSLY_12231900000000",
+      "close_order_id": "748b69f4-2340-4a3a-a111-f32bf9ce3887",
       "entry_cid": "FAST31E_FSLY_12231900000000",
       "entry_fill_price": 20.67,
       "entry_filled_at": "2026-12-23T19:06:32.057758026Z",
@@ -283,7 +286,7 @@
       "requested_qty": 11,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "eod_canceling_stop",
+      "status": "eod_closing",
       "submitted_at": "2026-12-23T19:06:30+00:00",
       "symbol": "FSLY"
     },
@@ -404,6 +407,7 @@
     "NU": {
       "bar_key": "2026-12-23T16:25:00+00:00",
       "close_cid": "FAST31C_NU_12231625000000",
+      "close_order_id": "540e1fc2-7190-4394-8d99-e5405ec5890f",
       "entry_cid": "FAST31E_NU_12231625000000",
       "entry_fill_price": 13.2,
       "entry_filled_at": "2026-12-23T16:31:11.243869786Z",
@@ -415,13 +419,14 @@
       "requested_qty": 17,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "eod_canceling_stop",
+      "status": "eod_closing",
       "submitted_at": "2026-12-23T16:31:07+00:00",
       "symbol": "NU"
     },
     "PATH": {
       "bar_key": "2026-12-23T19:05:00+00:00",
       "close_cid": "FAST31C_PATH_12231905000000",
+      "close_order_id": "d8958421-4d2b-4f24-8dfc-36de335cf534",
       "entry_cid": "FAST31E_PATH_12231905000000",
       "entry_fill_price": 8.95,
       "entry_filled_at": "2026-12-23T19:11:21.84507558Z",
@@ -433,7 +438,7 @@
       "requested_qty": 25,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "eod_canceling_stop",
+      "status": "eod_closing",
       "submitted_at": "2026-12-23T19:11:20+00:00",
       "symbol": "PATH"
     },
@@ -478,6 +483,7 @@
     "RGTI": {
       "bar_key": "2026-12-23T20:10:00+00:00",
       "close_cid": "FAST31C_RGTI_12232010000000",
+      "close_order_id": "16ffae95-aea2-4899-8a63-f6b10c685935",
       "entry_cid": "FAST31E_RGTI_12232010000000",
       "entry_fill_price": 10.77,
       "entry_filled_at": "2026-12-23T20:17:49.330184886Z",
@@ -489,13 +495,14 @@
       "requested_qty": 21,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "eod_canceling_stop",
+      "status": "eod_closing",
       "submitted_at": "2026-12-23T20:17:47+00:00",
       "symbol": "RGTI"
     },
     "RIOT": {
       "bar_key": "2026-12-23T16:15:00+00:00",
       "close_cid": "FAST31C_RIOT_12231615000000",
+      "close_order_id": "6ecd6271-1cf7-4f8c-8371-8ceba44a6986",
       "entry_cid": "FAST31E_RIOT_12231615000000",
       "entry_fill_price": 17.39,
       "entry_filled_at": "2026-12-23T16:21:30.463390361Z",
@@ -507,7 +514,7 @@
       "requested_qty": 13,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "eod_canceling_stop",
+      "status": "eod_closing",
       "submitted_at": "2026-12-23T16:21:29+00:00",
       "symbol": "RIOT"
     },
