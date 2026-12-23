@@ -41,7 +41,8 @@
     "2026-12-16": "2026-12-16T20:45:33+00:00",
     "2026-12-17": "2026-12-17T20:45:33+00:00",
     "2026-12-21": "2026-12-21T20:45:01+00:00",
-    "2026-12-22": "2026-12-22T20:45:00+00:00"
+    "2026-12-22": "2026-12-22T20:45:00+00:00",
+    "2026-12-23": "2026-12-23T20:45:01+00:00"
   },
   "guard_notice": {
     "2026-10-26": "2026-10-26:dosiahnuté 2 súčasné pozície",
@@ -196,6 +197,7 @@
     },
     "CLF": {
       "bar_key": "2026-12-23T18:45:00+00:00",
+      "close_cid": "FAST31C_CLF_12231845000000",
       "entry_cid": "FAST31E_CLF_12231845000000",
       "entry_fill_price": 13.37,
       "entry_filled_at": "2026-12-23T18:52:21.830717565Z",
@@ -207,7 +209,7 @@
       "requested_qty": 17,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "eod_canceling_stop",
       "submitted_at": "2026-12-23T18:52:20+00:00",
       "symbol": "CLF"
     },
@@ -231,6 +233,7 @@
     },
     "DKNG": {
       "bar_key": "2026-12-23T20:00:00+00:00",
+      "close_cid": "FAST31C_DKNG_12232000000000",
       "entry_cid": "FAST31E_DKNG_12232000000000",
       "entry_fill_price": 17.24,
       "entry_filled_at": "2026-12-23T20:08:13.209070584Z",
@@ -242,7 +245,7 @@
       "requested_qty": 13,
       "side": "sell",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "eod_canceling_stop",
       "submitted_at": "2026-12-23T20:08:12+00:00",
       "symbol": "DKNG"
     },
@@ -268,6 +271,7 @@
     },
     "FSLY": {
       "bar_key": "2026-12-23T19:00:00+00:00",
+      "close_cid": "FAST31C_FSLY_12231900000000",
       "entry_cid": "FAST31E_FSLY_12231900000000",
       "entry_fill_price": 20.67,
       "entry_filled_at": "2026-12-23T19:06:32.057758026Z",
@@ -279,7 +283,7 @@
       "requested_qty": 11,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "eod_canceling_stop",
       "submitted_at": "2026-12-23T19:06:30+00:00",
       "symbol": "FSLY"
     },
@@ -399,6 +403,7 @@
     },
     "NU": {
       "bar_key": "2026-12-23T16:25:00+00:00",
+      "close_cid": "FAST31C_NU_12231625000000",
       "entry_cid": "FAST31E_NU_12231625000000",
       "entry_fill_price": 13.2,
       "entry_filled_at": "2026-12-23T16:31:11.243869786Z",
@@ -410,12 +415,13 @@
       "requested_qty": 17,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "eod_canceling_stop",
       "submitted_at": "2026-12-23T16:31:07+00:00",
       "symbol": "NU"
     },
     "PATH": {
       "bar_key": "2026-12-23T19:05:00+00:00",
+      "close_cid": "FAST31C_PATH_12231905000000",
       "entry_cid": "FAST31E_PATH_12231905000000",
       "entry_fill_price": 8.95,
       "entry_filled_at": "2026-12-23T19:11:21.84507558Z",
@@ -427,7 +433,7 @@
       "requested_qty": 25,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "eod_canceling_stop",
       "submitted_at": "2026-12-23T19:11:20+00:00",
       "symbol": "PATH"
     },
@@ -471,6 +477,7 @@
     },
     "RGTI": {
       "bar_key": "2026-12-23T20:10:00+00:00",
+      "close_cid": "FAST31C_RGTI_12232010000000",
       "entry_cid": "FAST31E_RGTI_12232010000000",
       "entry_fill_price": 10.77,
       "entry_filled_at": "2026-12-23T20:17:49.330184886Z",
@@ -482,12 +489,13 @@
       "requested_qty": 21,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "eod_canceling_stop",
       "submitted_at": "2026-12-23T20:17:47+00:00",
       "symbol": "RGTI"
     },
     "RIOT": {
       "bar_key": "2026-12-23T16:15:00+00:00",
+      "close_cid": "FAST31C_RIOT_12231615000000",
       "entry_cid": "FAST31E_RIOT_12231615000000",
       "entry_fill_price": 17.39,
       "entry_filled_at": "2026-12-23T16:21:30.463390361Z",
@@ -499,7 +507,7 @@
       "requested_qty": 13,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "eod_canceling_stop",
       "submitted_at": "2026-12-23T16:21:29+00:00",
       "symbol": "RIOT"
     },
