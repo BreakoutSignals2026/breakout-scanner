@@ -1860,3 +1860,10 @@
 {"timestamp": "2026-12-23T20:46:19+00:00", "action": "eod_close_submitted", "symbol": "PATH", "qty": 25, "order_id": "d8958421-4d2b-4f24-8dfc-36de335cf534"}
 {"timestamp": "2026-12-23T20:46:22+00:00", "action": "eod_close_submitted", "symbol": "RGTI", "qty": 21, "order_id": "16ffae95-aea2-4899-8a63-f6b10c685935"}
 {"timestamp": "2026-12-23T20:46:24+00:00", "action": "eod_close_submitted", "symbol": "RIOT", "qty": 13, "order_id": "6ecd6271-1cf7-4f8c-8371-8ceba44a6986"}
+{"timestamp": "2026-12-23T20:47:04+00:00", "action": "closed", "symbol": "CLF", "entry": 13.37, "exit": 13.51, "qty": 15.0, "side": "buy", "pnl": 2.1, "pnl_pct": 1.047, "reason": "koniec seansy", "holding_seconds": 6828}
+{"timestamp": "2026-12-23T20:47:06+00:00", "action": "closed", "symbol": "DKNG", "entry": 17.24, "exit": 17.22, "qty": 6.0, "side": "sell", "pnl": 0.12, "pnl_pct": 0.116, "reason": "koniec seansy", "holding_seconds": 2280}
+{"timestamp": "2026-12-23T20:47:08+00:00", "action": "closed", "symbol": "FSLY", "entry": 20.67, "exit": 20.57, "qty": 11.0, "side": "buy", "pnl": -1.1, "pnl_pct": -0.484, "reason": "koniec seansy", "holding_seconds": 5985}
+{"timestamp": "2026-12-23T20:47:09+00:00", "action": "closed", "symbol": "NU", "entry": 13.2, "exit": 13.24, "qty": 16.0, "side": "buy", "pnl": 0.64, "pnl_pct": 0.303, "reason": "koniec seansy", "holding_seconds": 15308}
+{"timestamp": "2026-12-23T20:47:11+00:00", "action": "closed", "symbol": "PATH", "entry": 8.95, "exit": 8.96, "qty": 25.0, "side": "buy", "pnl": 0.25, "pnl_pct": 0.112, "reason": "koniec seansy", "holding_seconds": 5698}
+{"timestamp": "2026-12-23T20:47:13+00:00", "action": "closed", "symbol": "RGTI", "entry": 10.77, "exit": 10.67, "qty": 21.0, "side": "buy", "pnl": -2.1, "pnl_pct": -0.929, "reason": "koniec seansy", "holding_seconds": 1713}
+{"timestamp": "2026-12-23T20:47:14+00:00", "action": "closed", "symbol": "RIOT", "entry": 17.39, "exit": 17.62, "qty": 13.0, "side": "buy", "pnl": 2.99, "pnl_pct": 1.323, "reason": "koniec seansy", "holding_seconds": 15895}
