@@ -1,12 +1,13 @@
 {
   "daily": {
-    "attempts": 1,
+    "attempts": 2,
     "closed": 0,
     "pnl_usd": 0.0
   },
   "date": "2026-12-23",
   "seen": [
-    "LYFT:2026-12-23T17:35:00+00:00:buy"
+    "LYFT:2026-12-23T17:35:00+00:00:buy",
+    "UPST:2026-12-23T18:20:00+00:00:buy"
   ],
   "symbols": {
     "AG": {
@@ -30,7 +31,7 @@
     "LYFT": {
       "entry": 15.577782499999998,
       "entry_bar": "2026-12-23T17:40:00+00:00",
-      "last_bar": "2026-12-23T18:15:00+00:00",
+      "last_bar": "2026-12-23T18:20:00+00:00",
       "phase": "open",
       "qty": 9,
       "signal": {
@@ -59,7 +60,22 @@
       "phase": "watching"
     },
     "UPST": {
-      "phase": "watching"
+      "phase": "pending",
+      "signal": {
+        "bar_key": "2026-12-23T18:20:00+00:00",
+        "breakout_level": 17.765,
+        "breakout_percent": 0.25330706445256485,
+        "entry_close": 17.81,
+        "prior_avg_bar_notional_usd": 15691.22,
+        "quote_spread": 0.019999999999999574,
+        "quote_spread_pct": 0.11229646266142376,
+        "rel_volume": 1.8634100516674494,
+        "side": "buy",
+        "signal_bar_notional_usd": 29439.93,
+        "signal_bar_shares": 1653,
+        "signal_bar_trades": 15,
+        "symbol": "UPST"
+      }
     },
     "XPEV": {
       "phase": "watching"
