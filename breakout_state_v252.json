@@ -13,32 +13,31 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-23",
-    "scans": 53,
+    "scans": 54,
     "totals": {
       "bez_potvrdeneho_breakoutu": 52,
       "blocked_positions": 1,
       "cooldown": 1,
-      "exceptions": 2,
+      "exceptions": 3,
       "malo_5min_sviecok": 174,
-      "nizky_relativny_objem": 299,
+      "nizky_relativny_objem": 308,
       "submitted": 1,
-      "symbols_checked": 529,
-      "technical_signals": 4
+      "symbols_checked": 539,
+      "technical_signals": 5
     }
   },
   "daily_diagnostics_notice": "2026-12-22",
   "daily_start_notice": "2026-12-23",
   "last_scan_diagnostics": {
     "counts": {
-      "bez_potvrdeneho_breakoutu": 3,
       "blocked_positions": 0,
-      "exceptions": 0,
-      "nizky_relativny_objem": 7,
-      "scan_seconds": 81.0,
+      "exceptions": 1,
+      "nizky_relativny_objem": 9,
+      "scan_seconds": 81.3,
       "submitted": 0,
       "symbols_checked": 10,
-      "technical_signals": 0,
-      "time_ny": "2026-12-23T14:43:01-05:00"
+      "technical_signals": 1,
+      "time_ny": "2026-12-23T14:48:55-05:00"
     },
     "date": "2026-12-23",
     "symbols": {
@@ -48,10 +47,10 @@
       "GOOGL": "nizky_relativny_objem",
       "INTC": "nizky_relativny_objem",
       "META": "nizky_relativny_objem",
-      "MRVL": "bez_potvrdeneho_breakoutu",
+      "MRVL": "MRVL: IEX spread 2.500% nad 0.3%",
       "MSFT": "nizky_relativny_objem",
-      "NVDA": "bez_potvrdeneho_breakoutu",
-      "TSLA": "bez_potvrdeneho_breakoutu"
+      "NVDA": "nizky_relativny_objem",
+      "TSLA": "nizky_relativny_objem"
     }
   },
   "trades": {
