@@ -1928,6 +1928,21 @@
       "symbol": "T",
       "tp": 22.53
     },
+    "MICRO1_T_202612231515": {
+      "client_id": "MICRO1_T_202612231515",
+      "entry_id": "89c37fbd-378c-4449-96c4-f5e8a4935bb4",
+      "planned_risk": 0.986,
+      "qty": 6,
+      "reference_entry": 24.25,
+      "result_logged": false,
+      "side": "BUY",
+      "signal_candle": "2026-12-23T20:15:00+00:00",
+      "status": "open",
+      "stop": 24.12,
+      "submitted": "2026-12-23T20:20:46+00:00",
+      "symbol": "T",
+      "tp": 24.58
+    },
     "MICRO1_UPST_202611041220": {
       "client_id": "MICRO1_UPST_202611041220",
       "entry_id": "ef5a1e8b-2203-48e7-8a81-fbf1c68db922",
