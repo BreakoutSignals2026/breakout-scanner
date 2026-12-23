@@ -13,16 +13,16 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-23",
-    "scans": 59,
+    "scans": 60,
     "totals": {
-      "bez_potvrdeneho_breakoutu": 67,
-      "blocked_positions": 4,
+      "bez_potvrdeneho_breakoutu": 72,
+      "blocked_positions": 7,
       "cooldown": 1,
       "exceptions": 3,
       "malo_5min_sviecok": 174,
-      "nizky_relativny_objem": 337,
+      "nizky_relativny_objem": 339,
       "submitted": 4,
-      "symbols_checked": 586,
+      "symbols_checked": 593,
       "technical_signals": 8
     }
   },
@@ -31,27 +31,27 @@
   "last_scan_diagnostics": {
     "counts": {
       "bez_potvrdeneho_breakoutu": 5,
-      "blocked_positions": 1,
+      "blocked_positions": 3,
       "exceptions": 0,
       "nizky_relativny_objem": 2,
-      "scan_seconds": 75.3,
-      "submitted": 2,
-      "symbols_checked": 9,
-      "technical_signals": 2,
-      "time_ny": "2026-12-23T15:18:10-05:00"
+      "scan_seconds": 56.8,
+      "submitted": 0,
+      "symbols_checked": 7,
+      "technical_signals": 0,
+      "time_ny": "2026-12-23T15:23:42-05:00"
     },
     "date": "2026-12-23",
     "symbols": {
-      "AAPL": "nizky_relativny_objem",
+      "AAPL": "bez_potvrdeneho_breakoutu",
       "AMD": "bez_potvrdeneho_breakoutu",
-      "AMZN": "nizky_relativny_objem",
+      "AMZN": "bez_potvrdeneho_breakoutu",
       "GOOGL": "bez_potvrdeneho_breakoutu",
-      "INTC": "order_submitted",
-      "META": "bez_potvrdeneho_breakoutu",
-      "MRVL": "order_submitted",
+      "INTC": "position_or_order_blocked",
+      "META": "nizky_relativny_objem",
+      "MRVL": "position_or_order_blocked",
       "MSFT": "bez_potvrdeneho_breakoutu",
       "NVDA": "position_or_order_blocked",
-      "TSLA": "bez_potvrdeneho_breakoutu"
+      "TSLA": "nizky_relativny_objem"
     }
   },
   "trades": {
@@ -1334,7 +1334,7 @@
       "result_logged": false,
       "side": "BUY",
       "signal_candle": "2026-12-23T15:10:00-05:00",
-      "status": "pending",
+      "status": "open",
       "stop": 57.16,
       "submitted": "2026-12-23T20:17:04+00:00",
       "symbol": "INTC",
@@ -1623,7 +1623,7 @@
       "result_logged": false,
       "side": "BUY",
       "signal_candle": "2026-12-23T15:10:00-05:00",
-      "status": "pending",
+      "status": "open",
       "stop": 162.03,
       "submitted": "2026-12-23T20:17:21+00:00",
       "symbol": "MRVL",
