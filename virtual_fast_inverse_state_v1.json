@@ -1,27 +1,7 @@
 {
   "books": {
     "inverse": {
-      "positions": {
-        "20261224120440282::be9d5f3b-cc6d-4539-9508-a345e99b3c3e": {
-          "day": "2026-12-24",
-          "eligible": "2026-12-24T17:05:00+00:00",
-          "entry": 13.49325,
-          "entry_time": "2026-12-24T17:04:40.282231+00:00",
-          "extreme": 13.41,
-          "key": "20261224120440282::be9d5f3b-cc6d-4539-9508-a345e99b3c3e",
-          "last": "2026-12-24T17:44:00Z",
-          "missing_minutes": 1,
-          "partial_entry_minute_excluded": true,
-          "qty": 14.0,
-          "reference": 13.504999999999999,
-          "side": "sell",
-          "source_cid": "FAST31E_NU_12241655000000",
-          "source_entry": 13.51,
-          "spread": 0.01,
-          "spread_source": "FAST observed entry spread",
-          "symbol": "NU"
-        }
-      },
+      "positions": {},
       "results": [
         {
           "cost_fees": 0.24,
@@ -5470,31 +5450,36 @@
           "spread": 0.01,
           "spread_source": "FAST observed entry spread",
           "symbol": "FSLY"
-        }
-      ]
-    },
-    "original": {
-      "positions": {
-        "20261224120440282::be9d5f3b-cc6d-4539-9508-a345e99b3c3e": {
+        },
+        {
+          "cost_fees": 0.14,
           "day": "2026-12-24",
           "eligible": "2026-12-24T17:05:00+00:00",
-          "entry": 13.516755,
+          "entry": 13.49325,
           "entry_time": "2026-12-24T17:04:40.282231+00:00",
-          "extreme": 13.535,
+          "exit": 13.436715000000001,
+          "exit_time": "2026-12-24T17:46:00Z",
+          "extreme": 13.41,
+          "gross_pnl": 0.7914899999999783,
           "key": "20261224120440282::be9d5f3b-cc6d-4539-9508-a345e99b3c3e",
           "last": "2026-12-24T17:44:00Z",
-          "missing_minutes": 1,
+          "missing_minutes": 2,
+          "net_pnl": 0.6514899999999783,
           "partial_entry_minute_excluded": true,
           "qty": 14.0,
+          "reason": "late_session_exit_data_gap",
           "reference": 13.504999999999999,
-          "side": "buy",
+          "side": "sell",
           "source_cid": "FAST31E_NU_12241655000000",
           "source_entry": 13.51,
           "spread": 0.01,
           "spread_source": "FAST observed entry spread",
           "symbol": "NU"
         }
-      },
+      ]
+    },
+    "original": {
+      "positions": {},
       "results": [
         {
           "cost_fees": 0.24,
@@ -10945,6 +10930,31 @@
           "spread": 0.01,
           "spread_source": "FAST observed entry spread",
           "symbol": "FSLY"
+        },
+        {
+          "cost_fees": 0.14,
+          "day": "2026-12-24",
+          "eligible": "2026-12-24T17:05:00+00:00",
+          "entry": 13.516755,
+          "entry_time": "2026-12-24T17:04:40.282231+00:00",
+          "exit": 13.41329,
+          "exit_time": "2026-12-24T17:46:00Z",
+          "extreme": 13.535,
+          "gross_pnl": -1.4485099999999989,
+          "key": "20261224120440282::be9d5f3b-cc6d-4539-9508-a345e99b3c3e",
+          "last": "2026-12-24T17:44:00Z",
+          "missing_minutes": 2,
+          "net_pnl": -1.588509999999999,
+          "partial_entry_minute_excluded": true,
+          "qty": 14.0,
+          "reason": "late_session_exit_data_gap",
+          "reference": 13.504999999999999,
+          "side": "buy",
+          "source_cid": "FAST31E_NU_12241655000000",
+          "source_entry": 13.51,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "NU"
         }
       ]
     }
@@ -11014,7 +11024,7 @@
       "unresolved_at_close": 0
     },
     "2026-12-24": {
-      "at": "2026-12-24T17:47:41.572887+00:00",
+      "at": "2026-12-24T17:48:15.008283+00:00",
       "cutoff": "2026-12-24T17:45:00+00:00",
       "session_close": "2026-12-24T18:00:00+00:00",
       "symbols_with_bars": 1,
@@ -17683,6 +17693,6 @@
     }
   },
   "started_at": "2026-12-11T13:32:30.499860+00:00",
-  "updated_at": "2026-12-24T17:47:41.572887+00:00",
+  "updated_at": "2026-12-24T17:48:15.008283+00:00",
   "version": 1
 }
