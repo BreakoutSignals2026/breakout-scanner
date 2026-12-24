@@ -42,7 +42,8 @@
     "2026-12-17": "2026-12-17T20:45:33+00:00",
     "2026-12-21": "2026-12-21T20:45:01+00:00",
     "2026-12-22": "2026-12-22T20:45:00+00:00",
-    "2026-12-23": "2026-12-23T20:45:01+00:00"
+    "2026-12-23": "2026-12-23T20:45:01+00:00",
+    "2026-12-24": "2026-12-24T17:45:03+00:00"
   },
   "guard_notice": {
     "2026-10-26": "2026-10-26:dosiahnuté 2 súčasné pozície",
@@ -159,6 +160,7 @@
     },
     "CELH": {
       "bar_key": "2026-12-24T16:00:00+00:00",
+      "close_cid": "FAST31C_CELH_12241600000000",
       "entry_cid": "FAST31E_CELH_12241600000000",
       "entry_fill_price": 34.58,
       "entry_filled_at": "2026-12-24T16:07:56.14511638Z",
@@ -170,7 +172,7 @@
       "requested_qty": 6,
       "side": "sell",
       "spread_at_entry": 0.03,
-      "status": "protected",
+      "status": "eod_canceling_stop",
       "submitted_at": "2026-12-24T16:07:54+00:00",
       "symbol": "CELH"
     },
@@ -274,6 +276,7 @@
     },
     "FSLY": {
       "bar_key": "2026-12-24T17:05:00+00:00",
+      "close_cid": "FAST31C_FSLY_12241705000000",
       "entry_cid": "FAST31E_FSLY_12241705000000",
       "entry_fill_price": 20.53,
       "entry_filled_at": "2026-12-24T17:14:02.309466676Z",
@@ -285,7 +288,7 @@
       "requested_qty": 11,
       "side": "sell",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "eod_canceling_stop",
       "submitted_at": "2026-12-24T17:14:00+00:00",
       "symbol": "FSLY"
     },
@@ -405,6 +408,7 @@
     },
     "NU": {
       "bar_key": "2026-12-24T16:55:00+00:00",
+      "close_cid": "FAST31C_NU_12241655000000",
       "entry_cid": "FAST31E_NU_12241655000000",
       "entry_fill_price": 13.51,
       "entry_filled_at": "2026-12-24T17:04:40.282230753Z",
@@ -416,7 +420,7 @@
       "requested_qty": 17,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "eod_canceling_stop",
       "submitted_at": "2026-12-24T17:04:39+00:00",
       "symbol": "NU"
     },
@@ -442,6 +446,7 @@
     },
     "PTON": {
       "bar_key": "2026-12-24T15:45:00+00:00",
+      "close_cid": "FAST31C_PTON_12241545000000",
       "entry_cid": "FAST31E_PTON_12241545000000",
       "entry_fill_price": 5.8,
       "entry_filled_at": "2026-12-24T15:53:51.692228653Z",
@@ -453,7 +458,7 @@
       "requested_qty": 37,
       "side": "sell",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "eod_canceling_stop",
       "submitted_at": "2026-12-24T15:53:50+00:00",
       "symbol": "PTON"
     },
