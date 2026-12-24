@@ -1882,3 +1882,11 @@
 {"timestamp": "2026-12-24T17:45:10+00:00", "action": "eod_stop_cancel_requested", "symbol": "FSLY", "id": "d6b0a756-35e0-44e7-9a1a-c023cc6cd47c"}
 {"timestamp": "2026-12-24T17:45:12+00:00", "action": "eod_stop_cancel_requested", "symbol": "NU", "id": "bdf70c1f-24b9-42fe-ae62-5d706f40104a"}
 {"timestamp": "2026-12-24T17:45:14+00:00", "action": "eod_stop_cancel_requested", "symbol": "PTON", "id": "a33211d3-271a-4695-97e9-5f8e1cdcb2f3"}
+{"timestamp": "2026-12-24T17:45:51+00:00", "action": "eod_close_submitted", "symbol": "CELH", "qty": 6, "order_id": "72e1c44f-4c45-46b1-8e10-7fbca99ec37c"}
+{"timestamp": "2026-12-24T17:45:52+00:00", "action": "eod_close_submitted", "symbol": "FSLY", "qty": 11, "order_id": "84b18875-14ff-49dc-be62-3a93d86c423a"}
+{"timestamp": "2026-12-24T17:45:53+00:00", "action": "eod_close_submitted", "symbol": "NU", "qty": 14, "order_id": "b17ae3c9-69c2-4bb0-aea4-344f4582d9d8"}
+{"timestamp": "2026-12-24T17:45:55+00:00", "action": "eod_close_submitted", "symbol": "PTON", "qty": 37, "order_id": "cf3c8112-fa3d-4218-aaef-c6c769840fda"}
+{"timestamp": "2026-12-24T17:46:30+00:00", "action": "closed", "symbol": "CELH", "entry": 34.58, "exit": 34.51, "qty": 6.0, "side": "sell", "pnl": 0.42, "pnl_pct": 0.202, "reason": "koniec seansy", "holding_seconds": 5876}
+{"timestamp": "2026-12-24T17:46:31+00:00", "action": "closed", "symbol": "FSLY", "entry": 20.53, "exit": 20.42, "qty": 11.0, "side": "sell", "pnl": 1.21, "pnl_pct": 0.536, "reason": "koniec seansy", "holding_seconds": 1911}
+{"timestamp": "2026-12-24T17:46:32+00:00", "action": "closed", "symbol": "NU", "entry": 13.51, "exit": 13.429999999999998, "qty": 14.0, "side": "buy", "pnl": -1.12, "pnl_pct": -0.592, "reason": "koniec seansy", "holding_seconds": 2477}
+{"timestamp": "2026-12-24T17:46:33+00:00", "action": "closed", "symbol": "PTON", "entry": 5.8, "exit": 5.77, "qty": 37.0, "side": "sell", "pnl": 1.11, "pnl_pct": 0.517, "reason": "koniec seansy", "holding_seconds": 6726}
