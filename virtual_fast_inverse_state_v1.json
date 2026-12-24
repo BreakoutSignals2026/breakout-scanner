@@ -1,7 +1,26 @@
 {
   "books": {
     "inverse": {
-      "positions": {},
+      "positions": {
+        "20261224105351692::7499a22b-deb2-455d-8781-81438510c77d": {
+          "day": "2026-12-24",
+          "eligible": "2026-12-24T15:54:00+00:00",
+          "entry": 5.812904999999999,
+          "entry_time": "2026-12-24T15:53:51.692229+00:00",
+          "extreme": 5.805,
+          "key": "20261224105351692::7499a22b-deb2-455d-8781-81438510c77d",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 37.0,
+          "reference": 5.805,
+          "side": "buy",
+          "source_cid": "FAST31E_PTON_12241545000000",
+          "source_entry": 5.8,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "PTON"
+        }
+      },
       "results": [
         {
           "cost_fees": 0.24,
@@ -5279,7 +5298,26 @@
       ]
     },
     "original": {
-      "positions": {},
+      "positions": {
+        "20261224105351692::7499a22b-deb2-455d-8781-81438510c77d": {
+          "day": "2026-12-24",
+          "eligible": "2026-12-24T15:54:00+00:00",
+          "entry": 5.7971,
+          "entry_time": "2026-12-24T15:53:51.692229+00:00",
+          "extreme": 5.805,
+          "key": "20261224105351692::7499a22b-deb2-455d-8781-81438510c77d",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 37.0,
+          "reference": 5.805,
+          "side": "sell",
+          "source_cid": "FAST31E_PTON_12241545000000",
+          "source_entry": 5.8,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "PTON"
+        }
+      },
       "results": [
         {
           "cost_fees": 0.24,
@@ -10624,10 +10662,10 @@
       "unresolved_at_close": 0
     },
     "2026-12-24": {
-      "at": "2026-12-24T15:49:09.912357+00:00",
+      "at": "2026-12-24T15:53:57.055351+00:00",
       "cutoff": "2026-12-24T17:45:00+00:00",
       "session_close": "2026-12-24T18:00:00+00:00",
-      "symbols_with_bars": 0,
+      "symbols_with_bars": 1,
       "unresolved_at_close": null
     }
   },
@@ -10897,6 +10935,11 @@
       "symbol": "BB"
     },
     "3d702348-fbde-4ab6-918f-ee380712d87d": null,
+    "3d85bfff-ea26-4fc1-912d-d63649545ffb": {
+      "client_order_id": "FAST31E_PTON_12241545000000",
+      "side": "sell",
+      "symbol": "PTON"
+    },
     "3d86724f-11bb-4712-936e-0380f42545e9": null,
     "3e9e3a22-9eee-4eaa-af19-e7e802910ddd": {
       "client_order_id": "FAST31E_CHWY_12152015000000",
@@ -12819,7 +12862,8 @@
     "20261223154620079::87b11f1a-dbb2-4b6a-8e99-7166fa310881",
     "20261223154622604::6cee9d87-3484-46f5-ab5b-95ba10d15ef5",
     "20261223154624403::64fa6938-fa5e-453c-8e69-f99161798feb",
-    "20261223154625708::72079c1a-ecc4-4f15-a02b-c047357041eb"
+    "20261223154625708::72079c1a-ecc4-4f15-a02b-c047357041eb",
+    "20261224105351692::7499a22b-deb2-455d-8781-81438510c77d"
   ],
   "sources": {
     "FAST31E_AAL_12151800000000": {
@@ -15708,6 +15752,20 @@
       "side": "buy",
       "symbol": "PTON"
     },
+    "FAST31E_PTON_12241545000000": {
+      "day": "2026-12-24",
+      "entries": [
+        {
+          "id": "20261224105351692::7499a22b-deb2-455d-8781-81438510c77d",
+          "price": 5.8,
+          "qty": 37.0,
+          "time": "2026-12-24T15:53:51.692229+00:00"
+        }
+      ],
+      "exits": [],
+      "side": "sell",
+      "symbol": "PTON"
+    },
     "FAST31E_QBTS_12111715000000": {
       "day": "2026-12-11",
       "entries": [
@@ -17075,6 +17133,6 @@
     }
   },
   "started_at": "2026-12-11T13:32:30.499860+00:00",
-  "updated_at": "2026-12-24T15:49:09.912357+00:00",
+  "updated_at": "2026-12-24T15:53:57.055351+00:00",
   "version": 1
 }
