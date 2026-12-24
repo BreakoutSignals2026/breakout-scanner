@@ -161,6 +161,7 @@
     "CELH": {
       "bar_key": "2026-12-24T16:00:00+00:00",
       "close_cid": "FAST31C_CELH_12241600000000",
+      "close_order_id": "72e1c44f-4c45-46b1-8e10-7fbca99ec37c",
       "entry_cid": "FAST31E_CELH_12241600000000",
       "entry_fill_price": 34.58,
       "entry_filled_at": "2026-12-24T16:07:56.14511638Z",
@@ -172,7 +173,7 @@
       "requested_qty": 6,
       "side": "sell",
       "spread_at_entry": 0.03,
-      "status": "eod_canceling_stop",
+      "status": "eod_closing",
       "submitted_at": "2026-12-24T16:07:54+00:00",
       "symbol": "CELH"
     },
@@ -277,6 +278,7 @@
     "FSLY": {
       "bar_key": "2026-12-24T17:05:00+00:00",
       "close_cid": "FAST31C_FSLY_12241705000000",
+      "close_order_id": "84b18875-14ff-49dc-be62-3a93d86c423a",
       "entry_cid": "FAST31E_FSLY_12241705000000",
       "entry_fill_price": 20.53,
       "entry_filled_at": "2026-12-24T17:14:02.309466676Z",
@@ -288,7 +290,7 @@
       "requested_qty": 11,
       "side": "sell",
       "spread_at_entry": 0.01,
-      "status": "eod_canceling_stop",
+      "status": "eod_closing",
       "submitted_at": "2026-12-24T17:14:00+00:00",
       "symbol": "FSLY"
     },
@@ -409,6 +411,7 @@
     "NU": {
       "bar_key": "2026-12-24T16:55:00+00:00",
       "close_cid": "FAST31C_NU_12241655000000",
+      "close_order_id": "b17ae3c9-69c2-4bb0-aea4-344f4582d9d8",
       "entry_cid": "FAST31E_NU_12241655000000",
       "entry_fill_price": 13.51,
       "entry_filled_at": "2026-12-24T17:04:40.282230753Z",
@@ -420,7 +423,7 @@
       "requested_qty": 17,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "eod_canceling_stop",
+      "status": "eod_closing",
       "submitted_at": "2026-12-24T17:04:39+00:00",
       "symbol": "NU"
     },
@@ -447,6 +450,7 @@
     "PTON": {
       "bar_key": "2026-12-24T15:45:00+00:00",
       "close_cid": "FAST31C_PTON_12241545000000",
+      "close_order_id": "cf3c8112-fa3d-4218-aaef-c6c769840fda",
       "entry_cid": "FAST31E_PTON_12241545000000",
       "entry_fill_price": 5.8,
       "entry_filled_at": "2026-12-24T15:53:51.692228653Z",
@@ -458,7 +462,7 @@
       "requested_qty": 37,
       "side": "sell",
       "spread_at_entry": 0.01,
-      "status": "eod_canceling_stop",
+      "status": "eod_closing",
       "submitted_at": "2026-12-24T15:53:50+00:00",
       "symbol": "PTON"
     },
