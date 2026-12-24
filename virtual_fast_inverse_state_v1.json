@@ -9,8 +9,8 @@
           "entry_time": "2026-12-24T15:53:51.692229+00:00",
           "extreme": 5.83,
           "key": "20261224105351692::7499a22b-deb2-455d-8781-81438510c77d",
-          "last": "2026-12-24T16:00:00Z",
-          "missing_minutes": 1,
+          "last": "2026-12-24T16:06:00Z",
+          "missing_minutes": 3,
           "partial_entry_minute_excluded": true,
           "qty": 37.0,
           "reference": 5.805,
@@ -20,6 +20,42 @@
           "spread": 0.01,
           "spread_source": "FAST observed entry spread",
           "symbol": "PTON"
+        },
+        "20261224110755754::5fa660bc-9e75-4ed6-a094-aafd1dc91c91": {
+          "day": "2026-12-24",
+          "eligible": "2026-12-24T16:08:00+00:00",
+          "entry": 34.627305,
+          "entry_time": "2026-12-24T16:07:55.754929+00:00",
+          "extreme": 34.595,
+          "key": "20261224110755754::5fa660bc-9e75-4ed6-a094-aafd1dc91c91",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 2.0,
+          "reference": 34.595,
+          "side": "buy",
+          "source_cid": "FAST31E_CELH_12241600000000",
+          "source_entry": 34.58,
+          "spread": 0.03,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "CELH"
+        },
+        "20261224110756145::79f3de8e-ee14-4bbc-85f3-23e79d623338": {
+          "day": "2026-12-24",
+          "eligible": "2026-12-24T16:08:00+00:00",
+          "entry": 34.627305,
+          "entry_time": "2026-12-24T16:07:56.145116+00:00",
+          "extreme": 34.595,
+          "key": "20261224110756145::79f3de8e-ee14-4bbc-85f3-23e79d623338",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 4.0,
+          "reference": 34.595,
+          "side": "buy",
+          "source_cid": "FAST31E_CELH_12241600000000",
+          "source_entry": 34.58,
+          "spread": 0.03,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "CELH"
         }
       },
       "results": [
@@ -5305,10 +5341,10 @@
           "eligible": "2026-12-24T15:54:00+00:00",
           "entry": 5.7971,
           "entry_time": "2026-12-24T15:53:51.692229+00:00",
-          "extreme": 5.805,
+          "extreme": 5.8,
           "key": "20261224105351692::7499a22b-deb2-455d-8781-81438510c77d",
-          "last": "2026-12-24T16:00:00Z",
-          "missing_minutes": 1,
+          "last": "2026-12-24T16:06:00Z",
+          "missing_minutes": 3,
           "partial_entry_minute_excluded": true,
           "qty": 37.0,
           "reference": 5.805,
@@ -5318,6 +5354,42 @@
           "spread": 0.01,
           "spread_source": "FAST observed entry spread",
           "symbol": "PTON"
+        },
+        "20261224110755754::5fa660bc-9e75-4ed6-a094-aafd1dc91c91": {
+          "day": "2026-12-24",
+          "eligible": "2026-12-24T16:08:00+00:00",
+          "entry": 34.56271,
+          "entry_time": "2026-12-24T16:07:55.754929+00:00",
+          "extreme": 34.595,
+          "key": "20261224110755754::5fa660bc-9e75-4ed6-a094-aafd1dc91c91",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 2.0,
+          "reference": 34.595,
+          "side": "sell",
+          "source_cid": "FAST31E_CELH_12241600000000",
+          "source_entry": 34.58,
+          "spread": 0.03,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "CELH"
+        },
+        "20261224110756145::79f3de8e-ee14-4bbc-85f3-23e79d623338": {
+          "day": "2026-12-24",
+          "eligible": "2026-12-24T16:08:00+00:00",
+          "entry": 34.56271,
+          "entry_time": "2026-12-24T16:07:56.145116+00:00",
+          "extreme": 34.595,
+          "key": "20261224110756145::79f3de8e-ee14-4bbc-85f3-23e79d623338",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 4.0,
+          "reference": 34.595,
+          "side": "sell",
+          "source_cid": "FAST31E_CELH_12241600000000",
+          "source_entry": 34.58,
+          "spread": 0.03,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "CELH"
         }
       },
       "results": [
@@ -10664,10 +10736,10 @@
       "unresolved_at_close": 0
     },
     "2026-12-24": {
-      "at": "2026-12-24T16:03:13.300225+00:00",
+      "at": "2026-12-24T16:08:01.134520+00:00",
       "cutoff": "2026-12-24T17:45:00+00:00",
       "session_close": "2026-12-24T18:00:00+00:00",
-      "symbols_with_bars": 1,
+      "symbols_with_bars": 2,
       "unresolved_at_close": null
     }
   },
@@ -11278,6 +11350,11 @@
       "client_order_id": "FAST31E_PATH_12181755000000",
       "side": "sell",
       "symbol": "PATH"
+    },
+    "745f0c49-2b21-4659-a5b8-16891c0f5350": {
+      "client_order_id": "FAST31E_CELH_12241600000000",
+      "side": "sell",
+      "symbol": "CELH"
     },
     "748b69f4-2340-4a3a-a111-f32bf9ce3887": {
       "client_order_id": "FAST31C_FSLY_12231900000000",
@@ -12865,7 +12942,9 @@
     "20261223154622604::6cee9d87-3484-46f5-ab5b-95ba10d15ef5",
     "20261223154624403::64fa6938-fa5e-453c-8e69-f99161798feb",
     "20261223154625708::72079c1a-ecc4-4f15-a02b-c047357041eb",
-    "20261224105351692::7499a22b-deb2-455d-8781-81438510c77d"
+    "20261224105351692::7499a22b-deb2-455d-8781-81438510c77d",
+    "20261224110755754::5fa660bc-9e75-4ed6-a094-aafd1dc91c91",
+    "20261224110756145::79f3de8e-ee14-4bbc-85f3-23e79d623338"
   ],
   "sources": {
     "FAST31E_AAL_12151800000000": {
@@ -13609,6 +13688,26 @@
           "time": "2026-12-21T20:05:40.100983+00:00"
         }
       ],
+      "side": "sell",
+      "symbol": "CELH"
+    },
+    "FAST31E_CELH_12241600000000": {
+      "day": "2026-12-24",
+      "entries": [
+        {
+          "id": "20261224110755754::5fa660bc-9e75-4ed6-a094-aafd1dc91c91",
+          "price": 34.58,
+          "qty": 2.0,
+          "time": "2026-12-24T16:07:55.754929+00:00"
+        },
+        {
+          "id": "20261224110756145::79f3de8e-ee14-4bbc-85f3-23e79d623338",
+          "price": 34.58,
+          "qty": 4.0,
+          "time": "2026-12-24T16:07:56.145116+00:00"
+        }
+      ],
+      "exits": [],
       "side": "sell",
       "symbol": "CELH"
     },
@@ -17135,6 +17234,6 @@
     }
   },
   "started_at": "2026-12-11T13:32:30.499860+00:00",
-  "updated_at": "2026-12-24T16:03:13.300225+00:00",
+  "updated_at": "2026-12-24T16:08:01.134520+00:00",
   "version": 1
 }
