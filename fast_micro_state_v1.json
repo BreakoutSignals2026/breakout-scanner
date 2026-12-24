@@ -1,21 +1,11 @@
 {
   "daily": {
-    "attempts": 4,
-    "closed": 3,
-    "pnl_usd": -0.6
+    "attempts": 0,
+    "closed": 0,
+    "pnl_usd": 0.0
   },
-  "date": "2026-12-23",
-  "seen": [
-    "CDE:2026-12-23T20:20:00+00:00:buy",
-    "HPQ:2026-12-23T18:30:00+00:00:buy",
-    "HPQ:2026-12-23T18:35:00+00:00:buy",
-    "LYFT:2026-12-23T17:35:00+00:00:buy",
-    "NCLH:2026-12-23T18:30:00+00:00:buy",
-    "T:2026-12-23T20:15:00+00:00:buy",
-    "UPST:2026-12-23T18:20:00+00:00:buy",
-    "UPST:2026-12-23T18:40:00+00:00:buy",
-    "UPST:2026-12-23T18:45:00+00:00:buy"
-  ],
+  "date": "2026-12-24",
+  "seen": [],
   "symbols": {
     "AG": {
       "phase": "watching"
@@ -27,7 +17,7 @@
       "phase": "watching"
     },
     "HPQ": {
-      "phase": "closed"
+      "phase": "watching"
     },
     "KEY": {
       "phase": "watching"
@@ -36,7 +26,7 @@
       "phase": "watching"
     },
     "LYFT": {
-      "phase": "closed"
+      "phase": "watching"
     },
     "NCLH": {
       "phase": "watching"
@@ -45,11 +35,10 @@
       "phase": "watching"
     },
     "T": {
-      "phase": "closed"
+      "phase": "watching"
     },
     "UPST": {
-      "phase": "expired",
-      "reason": "insufficient_whole_share_target"
+      "phase": "watching"
     },
     "XPEV": {
       "phase": "watching"
