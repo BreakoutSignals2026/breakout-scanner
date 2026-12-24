@@ -1877,3 +1877,4 @@
 {"timestamp": "2026-12-24T17:04:44+00:00", "action": "exit_accepted", "symbol": "NU", "order_id": "bdf70c1f-24b9-42fe-ae62-5d706f40104a", "qty": 14}
 {"timestamp": "2026-12-24T17:14:00+00:00", "action": "entry_submitted", "symbol": "FSLY", "order_id": "37ef90c8-5960-4313-8395-819dac2b2d82", "requested_qty": 11, "reference": 20.53, "side": "sell", "estimated_risk": 2.82, "spread_percent": 0.049, "rel_volume": 1.6325115704460382, "breakout_percent": 0.26673132880698214, "bar_notional_usd": 151728.57, "quote_age_seconds": 2.489207, "chase_percent": 0.17019207391198707, "signal_age_seconds": 241}
 {"timestamp": "2026-12-24T17:14:05+00:00", "action": "exit_accepted", "symbol": "FSLY", "order_id": "d6b0a756-35e0-44e7-9a1a-c023cc6cd47c", "qty": 11}
+{"timestamp": "2026-12-24T17:41:39+00:00", "action": "closed", "symbol": "RIVN", "entry": 13.24, "exit": 13.09, "qty": 16.0, "side": "buy", "pnl": -2.4, "pnl_pct": -1.133, "reason": "trailing stop", "holding_seconds": 4481}
