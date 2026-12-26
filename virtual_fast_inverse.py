@@ -152,6 +152,10 @@ def ingest(state, fills, source_state):
                     raise ValueError("Inconsistent entry side")
                 spread, source = spread_for(order, price, source_state)
                 mid = price - spread / 2 if side == "buy" else price + spread / 2
+                opposite = "sell" if side == "buy" else "buy"
+                entry_mode = "inverse" if cid.endswith("_INV") else "original"
+                directions = {entry_mode: side,
+                              ("original" if entry_mode == "inverse" else "inverse"): opposite}
                 source_order = state["sources"].setdefault(cid, {"symbol": order["symbol"], "side": side,
                     "day": t.astimezone(NY).date().isoformat(), "entries": [], "exits": []})
                 source_order["entries"].append({"id": fill["id"], "qty": qty, "price": price, "time": t.isoformat()})
@@ -161,7 +165,7 @@ def ingest(state, fills, source_state):
                 if eligible < t:
                     eligible += timedelta(minutes=1)
                 for name, book in state["books"].items():
-                    direction = side if name == "original" else ("sell" if side == "buy" else "buy")
+                    direction = directions[name]
                     book["positions"][fill["id"]] = {
                         "key": fill["id"], "source_cid": cid, "symbol": order["symbol"],
                         "day": source_order["day"], "side": direction, "qty": qty,
@@ -253,18 +257,24 @@ def summaries(state):
     if state.get("recovery_events"):
         out["recovery_events"] = state["recovery_events"]
     for day in sorted({s["day"] for s in state["sources"].values()}):
-        actual = []
+        actual = {"original": [], "inverse": []}
         source_qty = 0
-        for source in (s for s in state["sources"].values() if s["day"] == day):
+        for cid, source in state["sources"].items():
+            if source["day"] != day:
+                continue
             entries, exits = source["entries"], source["exits"]
             qty = sum(e["qty"] for e in entries)
             source_qty += qty
             xqty = sum(e["qty"] for e in exits)
             if abs(qty - xqty) < 1e-7:
                 cash = sum(e["qty"] * e["price"] for e in exits) - sum(e["qty"] * e["price"] for e in entries)
-                actual.append(cash * (1 if source["side"] == "buy" else -1))
-        out["days"][day] = {"actual_fast": {"closed_orders": len(actual),
-            "realized_gross_pnl_closed_orders": sum(actual), "fees": "not allocated; gross only", "entry_qty": source_qty},
+                mode = "inverse" if cid.endswith("_INV") else "original"
+                actual[mode].append(cash * (1 if source["side"] == "buy" else -1))
+        out["days"][day] = {"actual_fast": {"closed_orders": sum(len(pnls) for pnls in actual.values()),
+            "realized_gross_pnl_closed_orders": sum(sum(pnls) for pnls in actual.values()),
+            "fees": "not allocated; gross only", "entry_qty": source_qty,
+            "by_entry_mode": {mode: {"closed_orders": len(pnls), "realized_gross_pnl": sum(pnls)}
+                              for mode, pnls in actual.items()}},
             **{name: virtual_summary(state, day, b) for name, b in state["books"].items()}}
         completed = []
         for cid, source in state["sources"].items():

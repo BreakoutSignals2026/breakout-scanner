@@ -3,6 +3,9 @@ name: FAST Alpaca Scanner V3.3.1 (risk-limited PAPER auto)
 on:
   workflow_dispatch:
 
+env:
+  FAST_ENTRY_DIRECTION: "inverse"
+
 permissions:
   contents: write
 

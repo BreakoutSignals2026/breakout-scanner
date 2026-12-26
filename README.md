@@ -18,6 +18,12 @@ Repozitár od 28.10.2026 obsahuje iba tri vybrané skenery.
 
 PAPER workflow používajú výhradne `https://paper-api.alpaca.markets`. Rizikové rozpočty nie sú garantovaným stropom straty. Virtuálne výsledky FAST MICRO nie sú skutočné plnenia Alpaca PAPER.
 
+### Opačný vstup FAST v Alpaca Paper
+
+Workflow FAST používa `FAST_ENTRY_DIRECTION: "inverse"`. Po overení pôvodného signálu otvorí opačný smer. Signál BUY otvorí SHORT a signál SELL otvorí LONG. Veľkosť pozície sa počíta z ceny pre odoslanú stranu a kontrola shortovateľnosti používa tiež odoslanú stranu. Trailing stop a zatváranie na konci seansy sledujú smer skutočnej pozície.
+
+V Alpaca majú tieto objednávky príponu `_INV`. Denník a denný súhrn rozlišujú pôvodné a opačné Paper obchody. Pre návrat na pôvodný smer nastavte `FAST_ENTRY_DIRECTION: "original"` vo workflow FAST pred nasledujúcim spustením.
+
 ## Automatické spustenie
 
 Hlavný plánovaný štart je **09:20 America/New_York**, desať minút pred otvorením. Nové obchody sú povolené až od 09:30 NY. Keďže GitHub `schedule` opakovane nevytvoril beh načas, primárny spúšťač je pripravený cez externý HTTP časovač: [EXTERNAL_START.md](EXTERNAL_START.md). **Kým sa externé úlohy nevytvoria a neotestujú, externé spúšťanie nie je aktívne.**

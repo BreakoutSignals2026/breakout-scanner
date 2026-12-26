@@ -25,6 +25,7 @@ TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN", "").strip()
 CHAT_ID = os.getenv("CHAT_ID", "").strip()
 # Default OFF. Scheduled GitHub PAPER workflows explicitly enable new entries.
 ENABLE_NEW_TRADES = os.getenv("ENABLE_FAST_TRADING", "false").lower() == "true"
+ENTRY_DIRECTION = os.getenv("FAST_ENTRY_DIRECTION", "original").strip().lower()
 ONE_SHOT_PAPER_TEST = os.getenv("FAST_ONE_SHOT_PAPER_TEST", "false").lower() == "true"
 
 # 13 existing candidates + 15 replacement candidates. Every symbol must still
@@ -345,8 +346,8 @@ def analyze_symbol(symbol, bars=None):
         return None
 
 
-def validate_live(signal):
-    """Require a fresh trade AND fresh, narrow IEX quote before a market entry."""
+def validate_live(signal, entry_side=None):
+    """Validate the original breakout and price the side that will execute."""
     symbol = signal["symbol"]
     traded = latest_trade(symbol)
     quote = latest_quote(symbol)
@@ -363,7 +364,10 @@ def validate_live(signal):
         return None
     if signal["side"] == "sell" and (quote["ask"] >= level or traded >= level):
         return None
-    return {"price": entry_reference, "last_trade": traded, **quote, "chase_pct": delta}
+    execution_price = quote["ask"] if (entry_side or signal["side"]) == "buy" else quote["bid"]
+    if not MIN_PRICE <= execution_price <= MAX_PRICE:
+        return None
+    return {"price": execution_price, "last_trade": traded, **quote, "chase_pct": delta}
 
 
 def quantity_for_risk(price, spread=0.0):
@@ -569,6 +573,8 @@ def report_closed(trade, entry, exit_order, state, reason="trailing stop"):
     trade["realized_pnl"] = round(pnl, 2)
     save_state(state)
     log_event(action="closed", symbol=trade["symbol"], entry=ep, exit=avg_exit,
+              entry_mode="inverse" if trade["entry_cid"].endswith("_INV") else "original",
+              entry_order_id=entry.get("id"), entry_cid=trade["entry_cid"],
               qty=qty, side=trade["side"], pnl=round(pnl, 2), pnl_pct=round(pct, 3),
               reason=reason, holding_seconds=age_seconds(entry.get("filled_at"), exit_order.get("filled_at")))
     trade_duration = duration(age_seconds(entry.get("filled_at"), exit_order.get("filled_at")))
@@ -745,8 +751,11 @@ def market_open_now():
 def submit_entry(signal, price, qty, state, live=None):
     symbol = signal["symbol"]
     timepart = re.sub("[^0-9]", "", signal["bar_key"])[-14:]
-    cid = f"{ENTRY_PREFIX}{symbol}_{timepart}"
-    exit_cid = f"{EXIT_PREFIX}{symbol}_{timepart}"
+    signal_side = signal.get("signal_side", signal["side"])
+    entry_mode = "inverse" if signal["side"] != signal_side else "original"
+    suffix = "_INV" if entry_mode == "inverse" else ""
+    cid = f"{ENTRY_PREFIX}{symbol}_{timepart}{suffix}"
+    exit_cid = f"{EXIT_PREFIX}{symbol}_{timepart}{suffix}"
     # Persist first. No automatic duplicate POST after ambiguous HTTP response.
     state["trades"][symbol] = {
         "symbol": symbol, "side": signal["side"], "entry_cid": cid,
@@ -767,6 +776,7 @@ def submit_entry(signal, price, qty, state, live=None):
     save_state(state)
     log_event(action="entry_submitted", symbol=symbol, order_id=result["id"],
               requested_qty=qty, reference=price, side=signal["side"],
+              signal_side=signal_side, entry_mode=entry_mode, entry_cid=cid,
               estimated_risk=round((price * TRAIL_PERCENT / 100 +
                                     fnum((live or {}).get("spread"))) * qty, 2),
               spread_percent=round(fnum((live or {}).get("spread_percent")), 3),
@@ -779,6 +789,7 @@ def submit_entry(signal, price, qty, state, live=None):
     submitted_at = result.get("submitted_at") or state["trades"][symbol]["submitted_at"]
     notify(f"🚀 FAST V{VERSION} VSTUPNÁ OBJEDNÁVKA ODOSLANÁ\n{symbol} "
            f"{'LONG' if signal['side'] == 'buy' else 'SHORT'} | {qty} ks\n"
+           f"Režim: {entry_mode.upper()} | pôvodný signál: {signal_side.upper()}\n"
            f"Referenčná cena ${price:.4f} | plánované riziko ~"
            f"${(price * TRAIL_PERCENT / 100 + fnum((live or {}).get('spread'))) * qty:.2f}\n"
            f"Spread IEX: {fnum((live or {}).get('spread_percent')):.3f}%\n"
@@ -958,7 +969,7 @@ def collect_signals(symbols=None):
 
 def main():
     print(f"FAST V{VERSION} PAPER | {stamp()} | entry enabled={ENABLE_NEW_TRADES} | one-shot={ONE_SHOT_PAPER_TEST} | "
-          f"risk ${RISK_PER_TRADE:.2f}, trail {TRAIL_PERCENT:.2f}%")
+          f"direction={ENTRY_DIRECTION} | risk ${RISK_PER_TRADE:.2f}, trail {TRAIL_PERCENT:.2f}%")
     state = load_state()
     session = market_session_today()  # fail closed if API unavailable
     positions = get_positions()
@@ -974,6 +985,9 @@ def main():
     save_state(state)
     if not ENABLE_NEW_TRADES:
         print("SAFE MODE: no NEW entries; monitoring/EOD enabled")
+        return
+    if ENTRY_DIRECTION not in {"original", "inverse"}:
+        print(f"Invalid FAST_ENTRY_DIRECTION: {ENTRY_DIRECTION!r}; no new entries")
         return
     if not safe:
         notify(f"⚠️ FAST V{VERSION}: nové obchody pozastavené: "
@@ -1011,7 +1025,9 @@ def main():
     signals.sort(key=lambda x: (x["rel_volume"], x["breakout_percent"]), reverse=True)
     for signal in signals:
         try:
-            live = validate_live(signal)
+            signal_side = signal["side"]
+            entry_side = inverse(signal_side) if ENTRY_DIRECTION == "inverse" else signal_side
+            live = validate_live(signal, entry_side)
             if live is None:
                 continue
             price = live["price"]
@@ -1019,7 +1035,7 @@ def main():
             if qty < 1:
                 print(f"{signal['symbol']}: risk budget too small")
                 continue
-            eligible, reason = asset_is_eligible(signal["symbol"], signal["side"])
+            eligible, reason = asset_is_eligible(signal["symbol"], entry_side)
             if not eligible:
                 print(f"{signal['symbol']}: asset filtered: {reason}")
                 continue
@@ -1048,8 +1064,8 @@ def main():
             if signal["symbol"] in fresh_guard["symbols"]:
                 print(f"{signal['symbol']}: FAST vstup dnes už existuje")
                 continue
-            notify(f"🔔 FAST V{VERSION} BREAKOUT "
-                   f"{'BUY' if signal['side'] == 'buy' else 'SELL'}\n"
+            notify(f"🔔 FAST V{VERSION} {ENTRY_DIRECTION.upper()} "
+                   f"{signal_side.upper()} signál → {entry_side.upper()} objednávka\n"
                    f"{signal['symbol']} | breakout: {signal['breakout_percent']:.3f}%\n"
                    f"Relatívny objem: {signal['rel_volume']:.2f}x\n"
                    f"Objem 5min IEX: {signal['signal_bar_shares']} akcií, "
@@ -1058,7 +1074,7 @@ def main():
                    f"Spread IEX: {live['spread_percent']:.3f}% "
                    f"(kotácia stará {duration(live['quote_age_seconds'])})\n"
                    f"Vek signálu: {duration(age)}\n"
-                   f"Referenčná {'ASK' if signal['side']=='buy' else 'BID'} cena: ${price:.4f}\n"
+                   f"Referenčná {'ASK' if entry_side == 'buy' else 'BID'} cena: ${price:.4f}\n"
                    "Signál vybraný na odoslanie; obchod ešte NIE JE otvorený.")
             if ONE_SHOT_PAPER_TEST:
                 if one_shot_already_consumed(state):
@@ -1069,7 +1085,8 @@ def main():
                 save_state(state)
                 notify(f"🧪 FAST V{VERSION}: jednorazový PAPER test – najviac 1 vstup. "
                        "Ďalšie nové vstupy zostanú zablokované.")
-            submit_entry(signal, price, qty, state, live=live)
+            execution_signal = {**signal, "signal_side": signal_side, "side": entry_side}
+            submit_entry(execution_signal, price, qty, state, live=live)
             watch_new_entry(signal["symbol"], state)
             return
         except SignalDataRejected as exc:
