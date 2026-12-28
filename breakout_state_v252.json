@@ -8,21 +8,21 @@
     "META": "2026-12-11T13:35:00-05:00",
     "MRVL": "2026-12-23T15:10:00-05:00",
     "MSFT": "2026-12-21T11:50:00-05:00",
-    "NVDA": "2026-12-23T14:50:00-05:00",
+    "NVDA": "2026-12-28T11:30:00-05:00",
     "TSLA": "2026-12-16T13:35:00-05:00"
   },
   "daily_diagnostics": {
     "date": "2026-12-28",
-    "scans": 21,
+    "scans": 22,
     "totals": {
-      "bez_potvrdeneho_breakoutu": 5,
+      "bez_potvrdeneho_breakoutu": 6,
       "blocked_positions": 0,
       "exceptions": 0,
       "malo_5min_sviecok": 175,
-      "nizky_relativny_objem": 30,
-      "submitted": 0,
-      "symbols_checked": 210,
-      "technical_signals": 0
+      "nizky_relativny_objem": 38,
+      "submitted": 1,
+      "symbols_checked": 220,
+      "technical_signals": 1
     }
   },
   "daily_diagnostics_notice": "2026-12-24",
@@ -32,12 +32,12 @@
       "bez_potvrdeneho_breakoutu": 1,
       "blocked_positions": 0,
       "exceptions": 0,
-      "nizky_relativny_objem": 9,
-      "scan_seconds": 80.4,
-      "submitted": 0,
+      "nizky_relativny_objem": 8,
+      "scan_seconds": 80.8,
+      "submitted": 1,
       "symbols_checked": 10,
-      "technical_signals": 0,
-      "time_ny": "2026-12-28T11:33:18-05:00"
+      "technical_signals": 1,
+      "time_ny": "2026-12-28T11:39:11-05:00"
     },
     "date": "2026-12-28",
     "symbols": {
@@ -49,7 +49,7 @@
       "META": "nizky_relativny_objem",
       "MRVL": "nizky_relativny_objem",
       "MSFT": "nizky_relativny_objem",
-      "NVDA": "nizky_relativny_objem",
+      "NVDA": "order_submitted",
       "TSLA": "nizky_relativny_objem"
     }
   },
@@ -2236,6 +2236,21 @@
       "submitted": "2026-12-23T19:59:48+00:00",
       "symbol": "NVDA",
       "tp": 140.44
+    },
+    "B252_NVDA_202612281130": {
+      "client_id": "B252_NVDA_202612281130",
+      "entry_id": "990ec506-fa3d-4ba1-9e1a-0e0bdf1427e6",
+      "planned_risk": 4.722,
+      "qty": 8,
+      "reference_entry": 140.62,
+      "result_logged": false,
+      "side": "BUY",
+      "signal_candle": "2026-12-28T11:30:00-05:00",
+      "status": "pending",
+      "stop": 140.13,
+      "submitted": "2026-12-28T16:38:14+00:00",
+      "symbol": "NVDA",
+      "tp": 141.6
     },
     "B252_TSLA_202610261310": {
       "client_id": "B252_TSLA_202610261310",
