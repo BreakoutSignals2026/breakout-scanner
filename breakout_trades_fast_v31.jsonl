@@ -1922,3 +1922,13 @@
 {"timestamp": "2026-12-28T20:27:14+00:00", "action": "entry_submitted", "symbol": "CLSK", "order_id": "d58e1515-b7ca-4218-82c5-14c38a0ef81f", "requested_qty": 40, "reference": 5.38, "side": "sell", "signal_side": "buy", "entry_mode": "inverse", "entry_cid": "FAST31E_CLSK_12282020000000_INV", "estimated_risk": 2.98, "spread_percent": 0.186, "rel_volume": 1.7916075628894117, "breakout_percent": 0.6529850746268517, "bar_notional_usd": 44859.42, "quote_age_seconds": 4.815477, "chase_percent": 0.092678405931416, "signal_age_seconds": 135}
 {"timestamp": "2026-12-28T20:27:21+00:00", "action": "exit_accepted", "symbol": "CLSK", "order_id": "125623e5-d450-467c-aa00-a22b84e7c398", "qty": 40}
 {"timestamp": "2026-12-28T20:42:11+00:00", "action": "closed", "symbol": "RIOT", "entry": 17.44, "exit": 17.73, "entry_mode": "inverse", "entry_order_id": "d65664bc-fee9-4141-b4a1-042ec734b4ad", "entry_cid": "FAST31E_RIOT_12281610000000_INV", "qty": 13.0, "side": "buy", "pnl": 3.77, "pnl_pct": 1.663, "reason": "trailing stop", "holding_seconds": 15852}
+{"timestamp": "2026-12-28T20:45:44+00:00", "action": "eod_stop_cancel_requested", "symbol": "AA", "id": "dd65e4bd-fb96-4f1e-98f8-0781eaea34bd"}
+{"timestamp": "2026-12-28T20:45:45+00:00", "action": "eod_stop_cancel_requested", "symbol": "AAL", "id": "a393987b-44e0-486c-af1f-ffa078b29913"}
+{"timestamp": "2026-12-28T20:45:46+00:00", "action": "eod_stop_cancel_requested", "symbol": "BB", "id": "6cb34e4b-fba9-4f29-818e-f8dd51064c1a"}
+{"timestamp": "2026-12-28T20:45:47+00:00", "action": "eod_stop_cancel_requested", "symbol": "CLSK", "id": "125623e5-d450-467c-aa00-a22b84e7c398"}
+{"timestamp": "2026-12-28T20:45:47+00:00", "action": "eod_stop_cancel_requested", "symbol": "DKNG", "id": "54045bcd-7f4c-47ff-a0a6-f970708acca0"}
+{"timestamp": "2026-12-28T20:45:48+00:00", "action": "eod_stop_cancel_requested", "symbol": "F", "id": "3e4319ad-f4d9-4836-8caf-7c05b1b2fa1b"}
+{"timestamp": "2026-12-28T20:45:49+00:00", "action": "eod_stop_cancel_requested", "symbol": "FSLY", "id": "13f39cc0-c4d2-49bf-8786-4d9875ea8ead"}
+{"timestamp": "2026-12-28T20:45:49+00:00", "action": "eod_stop_cancel_requested", "symbol": "HIMS", "id": "e668cd4c-d0bc-41e1-9d23-959aae2a858a"}
+{"timestamp": "2026-12-28T20:45:50+00:00", "action": "eod_stop_cancel_requested", "symbol": "RGTI", "id": "7550e4a9-b451-43ea-bb18-d205bbce6020"}
+{"timestamp": "2026-12-28T20:45:51+00:00", "action": "eod_stop_cancel_requested", "symbol": "RIVN", "id": "f64fba4b-1393-4908-a156-87860ddcf3f4"}
