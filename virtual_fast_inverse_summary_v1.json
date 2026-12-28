@@ -2,6 +2,16 @@
   "days": {
     "2026-12-11": {
       "actual_fast": {
+        "by_entry_mode": {
+          "inverse": {
+            "closed_orders": 0,
+            "realized_gross_pnl": 0
+          },
+          "original": {
+            "closed_orders": 17,
+            "realized_gross_pnl": -12.409999999999897
+          }
+        },
         "closed_orders": 17,
         "entry_qty": 276,
         "fees": "not allocated; gross only",
@@ -41,6 +51,16 @@
     },
     "2026-12-14": {
       "actual_fast": {
+        "by_entry_mode": {
+          "inverse": {
+            "closed_orders": 0,
+            "realized_gross_pnl": 0
+          },
+          "original": {
+            "closed_orders": 13,
+            "realized_gross_pnl": 1.7700000000001523
+          }
+        },
         "closed_orders": 13,
         "entry_qty": 240.0,
         "fees": "not allocated; gross only",
@@ -80,6 +100,16 @@
     },
     "2026-12-15": {
       "actual_fast": {
+        "by_entry_mode": {
+          "inverse": {
+            "closed_orders": 0,
+            "realized_gross_pnl": 0
+          },
+          "original": {
+            "closed_orders": 9,
+            "realized_gross_pnl": -3.189999999999941
+          }
+        },
         "closed_orders": 9,
         "entry_qty": 160.0,
         "fees": "not allocated; gross only",
@@ -119,6 +149,16 @@
     },
     "2026-12-16": {
       "actual_fast": {
+        "by_entry_mode": {
+          "inverse": {
+            "closed_orders": 0,
+            "realized_gross_pnl": 0
+          },
+          "original": {
+            "closed_orders": 13,
+            "realized_gross_pnl": -17.950000000000017
+          }
+        },
         "closed_orders": 13,
         "entry_qty": 208.0,
         "fees": "not allocated; gross only",
@@ -158,6 +198,16 @@
     },
     "2026-12-17": {
       "actual_fast": {
+        "by_entry_mode": {
+          "inverse": {
+            "closed_orders": 0,
+            "realized_gross_pnl": 0
+          },
+          "original": {
+            "closed_orders": 16,
+            "realized_gross_pnl": -11.449999999999928
+          }
+        },
         "closed_orders": 16,
         "entry_qty": 225.0,
         "fees": "not allocated; gross only",
@@ -197,6 +247,16 @@
     },
     "2026-12-18": {
       "actual_fast": {
+        "by_entry_mode": {
+          "inverse": {
+            "closed_orders": 0,
+            "realized_gross_pnl": 0
+          },
+          "original": {
+            "closed_orders": 13,
+            "realized_gross_pnl": 2.1600000000001245
+          }
+        },
         "closed_orders": 13,
         "entry_qty": 215.0,
         "fees": "not allocated; gross only",
@@ -236,6 +296,16 @@
     },
     "2026-12-21": {
       "actual_fast": {
+        "by_entry_mode": {
+          "inverse": {
+            "closed_orders": 0,
+            "realized_gross_pnl": 0
+          },
+          "original": {
+            "closed_orders": 17,
+            "realized_gross_pnl": -0.48000000000002885
+          }
+        },
         "closed_orders": 17,
         "entry_qty": 278.0,
         "fees": "not allocated; gross only",
@@ -275,6 +345,16 @@
     },
     "2026-12-22": {
       "actual_fast": {
+        "by_entry_mode": {
+          "inverse": {
+            "closed_orders": 0,
+            "realized_gross_pnl": 0
+          },
+          "original": {
+            "closed_orders": 16,
+            "realized_gross_pnl": -7.820000000000071
+          }
+        },
         "closed_orders": 16,
         "entry_qty": 228.0,
         "fees": "not allocated; gross only",
@@ -314,6 +394,16 @@
     },
     "2026-12-23": {
       "actual_fast": {
+        "by_entry_mode": {
+          "inverse": {
+            "closed_orders": 0,
+            "realized_gross_pnl": 0
+          },
+          "original": {
+            "closed_orders": 13,
+            "realized_gross_pnl": 1.1500000000000892
+          }
+        },
         "closed_orders": 13,
         "entry_qty": 151.0,
         "fees": "not allocated; gross only",
@@ -353,6 +443,16 @@
     },
     "2026-12-24": {
       "actual_fast": {
+        "by_entry_mode": {
+          "inverse": {
+            "closed_orders": 0,
+            "realized_gross_pnl": 0
+          },
+          "original": {
+            "closed_orders": 5,
+            "realized_gross_pnl": -0.7799999999999727
+          }
+        },
         "closed_orders": 5,
         "entry_qty": 84.0,
         "fees": "not allocated; gross only",
@@ -401,5 +501,5 @@
     }
   ],
   "started_at": "2026-12-11T13:32:30.499860+00:00",
-  "updated_at": "2026-12-25T17:00:22.022453+00:00"
+  "updated_at": "2026-12-28T14:34:58.709961+00:00"
 }
