@@ -13,15 +13,15 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-28",
-    "scans": 60,
+    "scans": 61,
     "totals": {
-      "bez_potvrdeneho_breakoutu": 73,
-      "blocked_positions": 34,
+      "bez_potvrdeneho_breakoutu": 77,
+      "blocked_positions": 35,
       "exceptions": 8,
       "malo_5min_sviecok": 175,
-      "nizky_relativny_objem": 305,
+      "nizky_relativny_objem": 310,
       "submitted": 5,
-      "symbols_checked": 566,
+      "symbols_checked": 575,
       "technical_signals": 13
     }
   },
@@ -29,28 +29,28 @@
   "daily_start_notice": "2026-12-28",
   "last_scan_diagnostics": {
     "counts": {
-      "bez_potvrdeneho_breakoutu": 2,
-      "blocked_positions": 2,
-      "exceptions": 1,
+      "bez_potvrdeneho_breakoutu": 4,
+      "blocked_positions": 1,
+      "exceptions": 0,
       "nizky_relativny_objem": 5,
-      "scan_seconds": 65.2,
+      "scan_seconds": 73.1,
       "submitted": 0,
-      "symbols_checked": 8,
-      "technical_signals": 1,
-      "time_ny": "2026-12-28T15:20:36-05:00"
+      "symbols_checked": 9,
+      "technical_signals": 0,
+      "time_ny": "2026-12-28T15:26:26-05:00"
     },
     "date": "2026-12-28",
     "symbols": {
-      "AAPL": "bez_potvrdeneho_breakoutu",
+      "AAPL": "nizky_relativny_objem",
       "AMD": "nizky_relativny_objem",
-      "AMZN": "nizky_relativny_objem",
+      "AMZN": "bez_potvrdeneho_breakoutu",
       "GOOGL": "bez_potvrdeneho_breakoutu",
       "INTC": "position_or_order_blocked",
-      "META": "nizky_relativny_objem",
-      "MRVL": "MRVL: IEX spread 6.276% nad 0.3%",
+      "META": "bez_potvrdeneho_breakoutu",
+      "MRVL": "nizky_relativny_objem",
       "MSFT": "nizky_relativny_objem",
-      "NVDA": "position_or_order_blocked",
-      "TSLA": "nizky_relativny_objem"
+      "NVDA": "nizky_relativny_objem",
+      "TSLA": "bez_potvrdeneho_breakoutu"
     }
   },
   "trades": {
@@ -2303,10 +2303,10 @@
       "planned_risk": 4.929,
       "qty": 12,
       "reference_entry": 141.58,
-      "result_logged": false,
+      "result_logged": true,
       "side": "BUY",
       "signal_candle": "2026-12-28T14:45:00-05:00",
-      "status": "open",
+      "status": "closed",
       "stop": 141.26,
       "submitted": "2026-12-28T19:51:23+00:00",
       "symbol": "NVDA",
