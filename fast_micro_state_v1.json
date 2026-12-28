@@ -1,13 +1,11 @@
 {
   "daily": {
-    "attempts": 1,
-    "closed": 1,
-    "pnl_usd": -0.14
+    "attempts": 0,
+    "closed": 0,
+    "pnl_usd": 0.0
   },
-  "date": "2026-12-24",
-  "seen": [
-    "HBAN:2026-12-24T16:15:00+00:00:buy"
-  ],
+  "date": "2026-12-28",
+  "seen": [],
   "symbols": {
     "AG": {
       "phase": "watching"
@@ -16,7 +14,7 @@
       "phase": "watching"
     },
     "HBAN": {
-      "phase": "closed"
+      "phase": "watching"
     },
     "HPQ": {
       "phase": "watching"
