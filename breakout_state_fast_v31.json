@@ -51,7 +51,7 @@
     "2026-10-29": "2026-10-29:dosiahnuté 2 súčasné pozície"
   },
   "last_signal_bar": {
-    "AA": "2026-12-22T18:45:00+00:00",
+    "AA": "2026-12-28T18:45:00+00:00",
     "AAL": "2026-12-28T17:20:00+00:00",
     "BB": "2026-12-28T17:45:00+00:00",
     "CCL": "2026-12-21T19:40:00+00:00",
@@ -83,23 +83,20 @@
   "one_shot_paper_entry_attempted": "2026-10-21T18:02:15+00:00",
   "trades": {
     "AA": {
-      "bar_key": "2026-12-22T18:45:00+00:00",
-      "close_cid": "FAST31C_AA_12221845000000",
-      "close_order_id": "78d64fab-aa43-4467-aefb-fdc3b6548648",
-      "entry_cid": "FAST31E_AA_12221845000000",
-      "entry_fill_price": 36.3,
-      "entry_filled_at": "2026-12-22T18:52:28.772741481Z",
-      "entry_order_id": "60229297-ef5a-4f87-9f1f-48cd6d2ab27c",
-      "exit_cid": "FAST31X_AA_12221845000000",
-      "exit_order_id": "e98bab7c-5ade-4923-bd49-c1df54eefab1",
+      "bar_key": "2026-12-28T18:45:00+00:00",
+      "entry_cid": "FAST31E_AA_12281845000000_INV",
+      "entry_fill_price": 36.5,
+      "entry_filled_at": "2026-12-28T18:50:23.251445807Z",
+      "entry_order_id": "1fc282b5-d585-4450-b54a-4c81c5fb56d9",
+      "exit_cid": "FAST31X_AA_12281845000000_INV",
+      "exit_order_id": "dd65e4bd-fb96-4f1e-98f8-0781eaea34bd",
       "filled_qty": 6,
-      "realized_pnl": -0.72,
-      "reference_price": 36.3,
+      "reference_price": 36.5,
       "requested_qty": 6,
-      "side": "buy",
+      "side": "sell",
       "spread_at_entry": 0.01,
-      "status": "closed",
-      "submitted_at": "2026-12-22T18:52:27+00:00",
+      "status": "protected",
+      "submitted_at": "2026-12-28T18:50:21+00:00",
       "symbol": "AA"
     },
     "AAL": {
