@@ -86,6 +86,7 @@
     "AA": {
       "bar_key": "2026-12-28T18:45:00+00:00",
       "close_cid": "FAST31C_AA_12281845000000_INV",
+      "close_order_id": "4d52e5f1-7565-4a14-b6db-06b2498ed199",
       "entry_cid": "FAST31E_AA_12281845000000_INV",
       "entry_fill_price": 36.5,
       "entry_filled_at": "2026-12-28T18:50:23.251445807Z",
@@ -97,13 +98,14 @@
       "requested_qty": 6,
       "side": "sell",
       "spread_at_entry": 0.01,
-      "status": "eod_canceling_stop",
+      "status": "eod_closing",
       "submitted_at": "2026-12-28T18:50:21+00:00",
       "symbol": "AA"
     },
     "AAL": {
       "bar_key": "2026-12-28T17:20:00+00:00",
       "close_cid": "FAST31C_AAL_12281720000000_INV",
+      "close_order_id": "2b60d29a-d8fb-4205-bde0-bbf2e128d7a8",
       "entry_cid": "FAST31E_AAL_12281720000000_INV",
       "entry_fill_price": 12.14,
       "entry_filled_at": "2026-12-28T17:27:33.136549176Z",
@@ -115,13 +117,14 @@
       "requested_qty": 19,
       "side": "sell",
       "spread_at_entry": 0.01,
-      "status": "eod_canceling_stop",
+      "status": "eod_closing",
       "submitted_at": "2026-12-28T17:27:31+00:00",
       "symbol": "AAL"
     },
     "BB": {
       "bar_key": "2026-12-28T17:45:00+00:00",
       "close_cid": "FAST31C_BB_12281745000000_INV",
+      "close_order_id": "c341d61f-7c1c-40ae-af20-a2c22c2f02e1",
       "entry_cid": "FAST31E_BB_12281745000000_INV",
       "entry_fill_price": 12.88,
       "entry_filled_at": "2026-12-28T17:50:28.901122742Z",
@@ -133,7 +136,7 @@
       "requested_qty": 18,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "eod_canceling_stop",
+      "status": "eod_closing",
       "submitted_at": "2026-12-28T17:50:28+00:00",
       "symbol": "BB"
     },
@@ -218,6 +221,7 @@
     "CLSK": {
       "bar_key": "2026-12-28T20:20:00+00:00",
       "close_cid": "FAST31C_CLSK_12282020000000_INV",
+      "close_order_id": "2862c542-19a6-4118-b4de-bcafda643468",
       "entry_cid": "FAST31E_CLSK_12282020000000_INV",
       "entry_fill_price": 5.38,
       "entry_filled_at": "2026-12-28T20:27:15.492692159Z",
@@ -229,13 +233,14 @@
       "requested_qty": 40,
       "side": "sell",
       "spread_at_entry": 0.01,
-      "status": "eod_canceling_stop",
+      "status": "eod_closing",
       "submitted_at": "2026-12-28T20:27:14+00:00",
       "symbol": "CLSK"
     },
     "DKNG": {
       "bar_key": "2026-12-28T18:25:00+00:00",
       "close_cid": "FAST31C_DKNG_12281825000000_INV",
+      "close_order_id": "d9a75a03-00b0-4041-87af-02851ee2bd9d",
       "entry_cid": "FAST31E_DKNG_12281825000000_INV",
       "entry_fill_price": 17.83,
       "entry_filled_at": "2026-12-28T18:31:49.878999936Z",
@@ -247,13 +252,14 @@
       "requested_qty": 13,
       "side": "sell",
       "spread_at_entry": 0.01,
-      "status": "eod_canceling_stop",
+      "status": "eod_closing",
       "submitted_at": "2026-12-28T18:31:48+00:00",
       "symbol": "DKNG"
     },
     "F": {
       "bar_key": "2026-12-28T19:35:00+00:00",
       "close_cid": "FAST31C_F_12281935000000_INV",
+      "close_order_id": "6c659d28-35be-4eb5-b271-b09ea7c412f1",
       "entry_cid": "FAST31E_F_12281935000000_INV",
       "entry_fill_price": 12.57,
       "entry_filled_at": "2026-12-28T19:40:55.811048144Z",
@@ -265,13 +271,14 @@
       "requested_qty": 18,
       "side": "sell",
       "spread_at_entry": 0.01,
-      "status": "eod_canceling_stop",
+      "status": "eod_closing",
       "submitted_at": "2026-12-28T19:40:54+00:00",
       "symbol": "F"
     },
     "FSLY": {
       "bar_key": "2026-12-28T18:35:00+00:00",
       "close_cid": "FAST31C_FSLY_12281835000000_INV",
+      "close_order_id": "af86eaee-4184-4bb9-a1ae-0f189a453132",
       "entry_cid": "FAST31E_FSLY_12281835000000_INV",
       "entry_fill_price": 20.01,
       "entry_filled_at": "2026-12-28T18:41:04.055521673Z",
@@ -283,7 +290,7 @@
       "requested_qty": 11,
       "side": "sell",
       "spread_at_entry": 0.02,
-      "status": "eod_canceling_stop",
+      "status": "eod_closing",
       "submitted_at": "2026-12-28T18:41:01+00:00",
       "symbol": "FSLY"
     },
@@ -310,6 +317,7 @@
     "HIMS": {
       "bar_key": "2026-12-28T16:05:00+00:00",
       "close_cid": "FAST31C_HIMS_12281605000000_INV",
+      "close_order_id": "51cf367c-1cb6-4adf-902d-0fe2180db957",
       "entry_cid": "FAST31E_HIMS_12281605000000_INV",
       "entry_fill_price": 12.67,
       "entry_filled_at": "2026-12-28T16:12:35.06184002Z",
@@ -321,7 +329,7 @@
       "requested_qty": 18,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "eod_canceling_stop",
+      "status": "eod_closing",
       "submitted_at": "2026-12-28T16:12:33+00:00",
       "symbol": "HIMS"
     },
@@ -480,6 +488,7 @@
     "RGTI": {
       "bar_key": "2026-12-28T20:15:00+00:00",
       "close_cid": "FAST31C_RGTI_12282015000000_INV",
+      "close_order_id": "98d4dc92-e718-4388-b698-8ac1e9828620",
       "entry_cid": "FAST31E_RGTI_12282015000000_INV",
       "entry_fill_price": 10.17,
       "entry_filled_at": "2026-12-28T20:22:35.130050225Z",
@@ -491,7 +500,7 @@
       "requested_qty": 22,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "eod_canceling_stop",
+      "status": "eod_closing",
       "submitted_at": "2026-12-28T20:22:33+00:00",
       "symbol": "RGTI"
     },
@@ -516,6 +525,7 @@
     "RIVN": {
       "bar_key": "2026-12-28T20:00:00+00:00",
       "close_cid": "FAST31C_RIVN_12282000000000_INV",
+      "close_order_id": "d3ca0f51-ae90-44b2-a4d1-8f83091991eb",
       "entry_cid": "FAST31E_RIVN_12282000000000_INV",
       "entry_fill_price": 12.65,
       "entry_filled_at": "2026-12-28T20:08:43.756024506Z",
@@ -527,7 +537,7 @@
       "requested_qty": 18,
       "side": "sell",
       "spread_at_entry": 0.01,
-      "status": "eod_canceling_stop",
+      "status": "eod_closing",
       "submitted_at": "2026-12-28T20:08:42+00:00",
       "symbol": "RIVN"
     },
