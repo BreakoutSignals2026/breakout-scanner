@@ -13,16 +13,16 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-28",
-    "scans": 42,
+    "scans": 43,
     "totals": {
-      "bez_potvrdeneho_breakoutu": 46,
-      "blocked_positions": 8,
-      "exceptions": 3,
+      "bez_potvrdeneho_breakoutu": 50,
+      "blocked_positions": 9,
+      "exceptions": 4,
       "malo_5min_sviecok": 175,
-      "nizky_relativny_objem": 186,
+      "nizky_relativny_objem": 190,
       "submitted": 2,
-      "symbols_checked": 412,
-      "technical_signals": 5
+      "symbols_checked": 421,
+      "technical_signals": 6
     }
   },
   "daily_diagnostics_notice": "2026-12-24",
@@ -30,27 +30,27 @@
   "last_scan_diagnostics": {
     "counts": {
       "bez_potvrdeneho_breakoutu": 4,
-      "blocked_positions": 0,
-      "exceptions": 3,
-      "nizky_relativny_objem": 2,
-      "scan_seconds": 82.9,
-      "submitted": 1,
-      "symbols_checked": 10,
-      "technical_signals": 4,
-      "time_ny": "2026-12-28T13:37:21-05:00"
+      "blocked_positions": 1,
+      "exceptions": 1,
+      "nizky_relativny_objem": 4,
+      "scan_seconds": 73.3,
+      "submitted": 0,
+      "symbols_checked": 9,
+      "technical_signals": 1,
+      "time_ny": "2026-12-28T13:43:09-05:00"
     },
     "date": "2026-12-28",
     "symbols": {
-      "AAPL": "bez_potvrdeneho_breakoutu",
-      "AMD": "AMD: IEX spread 0.771% nad 0.3%",
+      "AAPL": "nizky_relativny_objem",
+      "AMD": "bez_potvrdeneho_breakoutu",
       "AMZN": "nizky_relativny_objem",
-      "GOOGL": "GOOGL: IEX spread 0.549% nad 0.3%",
-      "INTC": "order_submitted",
+      "GOOGL": "bez_potvrdeneho_breakoutu",
+      "INTC": "position_or_order_blocked",
       "META": "bez_potvrdeneho_breakoutu",
-      "MRVL": "bez_potvrdeneho_breakoutu",
-      "MSFT": "bez_potvrdeneho_breakoutu",
-      "NVDA": "nizky_relativny_objem",
-      "TSLA": "TSLA: IEX spread 2.052% nad 0.3%"
+      "MRVL": "MRVL: IEX spread 6.276% nad 0.3%",
+      "MSFT": "nizky_relativny_objem",
+      "NVDA": "bez_potvrdeneho_breakoutu",
+      "TSLA": "nizky_relativny_objem"
     }
   },
   "trades": {
@@ -1350,7 +1350,7 @@
       "result_logged": false,
       "side": "BUY",
       "signal_candle": "2026-12-28T13:30:00-05:00",
-      "status": "pending",
+      "status": "open",
       "stop": 57.2,
       "submitted": "2026-12-28T18:36:07+00:00",
       "symbol": "INTC",
