@@ -2,25 +2,6 @@
   "books": {
     "inverse": {
       "positions": {
-        "20261228105343978::76eb5d6c-7770-48ca-9b08-3f85598fd4e3": {
-          "day": "2026-12-28",
-          "eligible": "2026-12-28T15:54:00+00:00",
-          "entry": 8.654325,
-          "entry_time": "2026-12-28T15:53:43.978232+00:00",
-          "extreme": 8.675,
-          "key": "20261228105343978::76eb5d6c-7770-48ca-9b08-3f85598fd4e3",
-          "last": "2026-12-28T16:10:00Z",
-          "missing_minutes": 0,
-          "partial_entry_minute_excluded": true,
-          "qty": 6.0,
-          "reference": 8.645,
-          "side": "buy",
-          "source_cid": "FAST31E_QBTS_12281545000000_INV",
-          "source_entry": 8.65,
-          "spread": 0.01,
-          "spread_source": "FAST observed entry spread",
-          "symbol": "QBTS"
-        },
         "20261228110308780::e3d534fe-ad7c-40d9-a7aa-097a32f337fe": {
           "day": "2026-12-28",
           "eligible": "2026-12-28T16:04:00+00:00",
@@ -28,8 +9,8 @@
           "entry_time": "2026-12-28T16:03:08.780134+00:00",
           "extreme": 9.05,
           "key": "20261228110308780::e3d534fe-ad7c-40d9-a7aa-097a32f337fe",
-          "last": "2026-12-28T16:08:00Z",
-          "missing_minutes": 0,
+          "last": "2026-12-28T16:15:00Z",
+          "missing_minutes": 4,
           "partial_entry_minute_excluded": true,
           "qty": 11.0,
           "reference": 9.045,
@@ -45,8 +26,9 @@
           "eligible": "2026-12-28T16:13:00+00:00",
           "entry": 12.676335,
           "entry_time": "2026-12-28T16:12:35.061840+00:00",
-          "extreme": 12.665,
+          "extreme": 12.695,
           "key": "20261228111235061::1ca5f519-1ea9-48ba-a0c3-e60069f59468",
+          "last": "2026-12-28T16:15:00Z",
           "missing_minutes": 0,
           "partial_entry_minute_excluded": true,
           "qty": 18.0,
@@ -57,6 +39,24 @@
           "spread": 0.01,
           "spread_source": "FAST observed entry spread",
           "symbol": "HIMS"
+        },
+        "20261228111721972::7b80e5e8-7767-49f2-b3da-1aa48c9bc944": {
+          "day": "2026-12-28",
+          "eligible": "2026-12-28T16:18:00+00:00",
+          "entry": 17.44872,
+          "entry_time": "2026-12-28T16:17:21.972048+00:00",
+          "extreme": 17.435000000000002,
+          "key": "20261228111721972::7b80e5e8-7767-49f2-b3da-1aa48c9bc944",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 13.0,
+          "reference": 17.435000000000002,
+          "side": "buy",
+          "source_cid": "FAST31E_RIOT_12281610000000_INV",
+          "source_entry": 17.44,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "RIOT"
         }
       },
       "results": [
@@ -5532,6 +5532,31 @@
           "spread": 0.01,
           "spread_source": "FAST observed entry spread",
           "symbol": "NU"
+        },
+        {
+          "cost_fees": 0.06,
+          "day": "2026-12-28",
+          "eligible": "2026-12-28T15:54:00+00:00",
+          "entry": 8.654325,
+          "entry_time": "2026-12-28T15:53:43.978232+00:00",
+          "exit": 8.560717499999999,
+          "exit_time": "2026-12-28T16:11:00Z",
+          "extreme": 8.675,
+          "gross_pnl": -0.5616450000000057,
+          "key": "20261228105343978::76eb5d6c-7770-48ca-9b08-3f85598fd4e3",
+          "last": "2026-12-28T16:10:00Z",
+          "missing_minutes": 0,
+          "net_pnl": -0.6216450000000058,
+          "partial_entry_minute_excluded": true,
+          "qty": 6.0,
+          "reason": "trailing_stop_1.2pct",
+          "reference": 8.645,
+          "side": "buy",
+          "source_cid": "FAST31E_QBTS_12281545000000_INV",
+          "source_entry": 8.65,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "QBTS"
         }
       ]
     },
@@ -5542,10 +5567,10 @@
           "eligible": "2026-12-28T15:54:00+00:00",
           "entry": 8.635679999999999,
           "entry_time": "2026-12-28T15:53:43.978232+00:00",
-          "extreme": 8.59,
+          "extreme": 8.54,
           "key": "20261228105343978::76eb5d6c-7770-48ca-9b08-3f85598fd4e3",
-          "last": "2026-12-28T16:10:00Z",
-          "missing_minutes": 0,
+          "last": "2026-12-28T16:15:00Z",
+          "missing_minutes": 1,
           "partial_entry_minute_excluded": true,
           "qty": 6.0,
           "reference": 8.645,
@@ -5563,8 +5588,8 @@
           "entry_time": "2026-12-28T16:03:08.780134+00:00",
           "extreme": 9.025,
           "key": "20261228110308780::e3d534fe-ad7c-40d9-a7aa-097a32f337fe",
-          "last": "2026-12-28T16:08:00Z",
-          "missing_minutes": 0,
+          "last": "2026-12-28T16:15:00Z",
+          "missing_minutes": 4,
           "partial_entry_minute_excluded": true,
           "qty": 11.0,
           "reference": 9.045,
@@ -5582,6 +5607,7 @@
           "entry_time": "2026-12-28T16:12:35.061840+00:00",
           "extreme": 12.665,
           "key": "20261228111235061::1ca5f519-1ea9-48ba-a0c3-e60069f59468",
+          "last": "2026-12-28T16:15:00Z",
           "missing_minutes": 0,
           "partial_entry_minute_excluded": true,
           "qty": 18.0,
@@ -5592,6 +5618,24 @@
           "spread": 0.01,
           "spread_source": "FAST observed entry spread",
           "symbol": "HIMS"
+        },
+        "20261228111721972::7b80e5e8-7767-49f2-b3da-1aa48c9bc944": {
+          "day": "2026-12-28",
+          "eligible": "2026-12-28T16:18:00+00:00",
+          "entry": 17.421285000000005,
+          "entry_time": "2026-12-28T16:17:21.972048+00:00",
+          "extreme": 17.435000000000002,
+          "key": "20261228111721972::7b80e5e8-7767-49f2-b3da-1aa48c9bc944",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 13.0,
+          "reference": 17.435000000000002,
+          "side": "sell",
+          "source_cid": "FAST31E_RIOT_12281610000000_INV",
+          "source_entry": 17.44,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "RIOT"
         }
       },
       "results": [
@@ -11145,10 +11189,10 @@
       "unresolved_at_close": null
     },
     "2026-12-28": {
-      "at": "2026-12-28T16:12:39.614190+00:00",
+      "at": "2026-12-28T16:17:26.776422+00:00",
       "cutoff": "2026-12-28T20:45:00+00:00",
       "session_close": "2026-12-28T21:00:00+00:00",
-      "symbols_with_bars": 3,
+      "symbols_with_bars": 4,
       "unresolved_at_close": null
     }
   },
@@ -12341,6 +12385,11 @@
       "side": "buy",
       "symbol": "HIMS"
     },
+    "d65664bc-fee9-4141-b4a1-042ec734b4ad": {
+      "client_order_id": "FAST31E_RIOT_12281610000000_INV",
+      "side": "buy",
+      "symbol": "RIOT"
+    },
     "d6d22275-b16a-430e-88b0-7295727a3b0e": {
       "client_order_id": "FAST31E_SOFI_12181600000000",
       "side": "buy",
@@ -13437,7 +13486,8 @@
     "20261228110308780::e3d534fe-ad7c-40d9-a7aa-097a32f337fe",
     "20261228110550076::bbe3d568-1cfb-458c-b28b-a1fe531a76b1",
     "20261228111048201::d9952b76-a5b3-41a2-a2ce-2281aa31bc88",
-    "20261228111235061::1ca5f519-1ea9-48ba-a0c3-e60069f59468"
+    "20261228111235061::1ca5f519-1ea9-48ba-a0c3-e60069f59468",
+    "20261228111721972::7b80e5e8-7767-49f2-b3da-1aa48c9bc944"
   ],
   "sources": {
     "FAST31E_AAL_12151800000000": {
@@ -17116,6 +17166,20 @@
       "side": "buy",
       "symbol": "RIOT"
     },
+    "FAST31E_RIOT_12281610000000_INV": {
+      "day": "2026-12-28",
+      "entries": [
+        {
+          "id": "20261228111721972::7b80e5e8-7767-49f2-b3da-1aa48c9bc944",
+          "price": 17.44,
+          "qty": 13.0,
+          "time": "2026-12-28T16:17:21.972048+00:00"
+        }
+      ],
+      "exits": [],
+      "side": "buy",
+      "symbol": "RIOT"
+    },
     "FAST31E_RIVN_12111840000000": {
       "day": "2026-12-11",
       "entries": [
@@ -17889,6 +17953,6 @@
     }
   },
   "started_at": "2026-12-11T13:32:30.499860+00:00",
-  "updated_at": "2026-12-28T16:12:39.614190+00:00",
+  "updated_at": "2026-12-28T16:17:26.776422+00:00",
   "version": 1
 }
