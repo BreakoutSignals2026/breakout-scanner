@@ -13,15 +13,15 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-29",
-    "scans": 27,
+    "scans": 28,
     "totals": {
       "bez_potvrdeneho_breakoutu": 5,
-      "blocked_positions": 0,
+      "blocked_positions": 2,
       "exceptions": 0,
       "malo_5min_sviecok": 173,
-      "nizky_relativny_objem": 90,
+      "nizky_relativny_objem": 98,
       "submitted": 2,
-      "symbols_checked": 270,
+      "symbols_checked": 278,
       "technical_signals": 2
     }
   },
@@ -29,26 +29,26 @@
   "daily_start_notice": "2026-12-29",
   "last_scan_diagnostics": {
     "counts": {
-      "blocked_positions": 0,
+      "blocked_positions": 2,
       "exceptions": 0,
       "nizky_relativny_objem": 8,
-      "scan_seconds": 83.1,
-      "submitted": 2,
-      "symbols_checked": 10,
-      "technical_signals": 2,
-      "time_ny": "2026-12-29T12:10:17-05:00"
+      "scan_seconds": 64.9,
+      "submitted": 0,
+      "symbols_checked": 8,
+      "technical_signals": 0,
+      "time_ny": "2026-12-29T12:15:56-05:00"
     },
     "date": "2026-12-29",
     "symbols": {
       "AAPL": "nizky_relativny_objem",
-      "AMD": "order_submitted",
+      "AMD": "position_or_order_blocked",
       "AMZN": "nizky_relativny_objem",
       "GOOGL": "nizky_relativny_objem",
       "INTC": "nizky_relativny_objem",
       "META": "nizky_relativny_objem",
       "MRVL": "nizky_relativny_objem",
       "MSFT": "nizky_relativny_objem",
-      "NVDA": "order_submitted",
+      "NVDA": "position_or_order_blocked",
       "TSLA": "nizky_relativny_objem"
     }
   },
@@ -456,7 +456,7 @@
       "result_logged": false,
       "side": "SELL",
       "signal_candle": "2026-12-29T12:00:00-05:00",
-      "status": "pending",
+      "status": "open",
       "stop": 479.18,
       "submitted": "2026-12-29T17:09:11+00:00",
       "symbol": "AMD",
@@ -2335,7 +2335,7 @@
       "result_logged": false,
       "side": "SELL",
       "signal_candle": "2026-12-29T12:00:00-05:00",
-      "status": "pending",
+      "status": "open",
       "stop": 140.57,
       "submitted": "2026-12-29T17:09:20+00:00",
       "symbol": "NVDA",
