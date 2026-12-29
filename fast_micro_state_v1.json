@@ -23,7 +23,7 @@
     "CDE": {
       "entry": 11.699145000000001,
       "entry_bar": "2026-12-29T16:25:00+00:00",
-      "last_bar": "2026-12-29T18:40:00+00:00",
+      "last_bar": "2026-12-29T18:45:00+00:00",
       "phase": "open",
       "qty": 12,
       "signal": {
@@ -70,7 +70,11 @@
       "phase": "closed"
     },
     "XPEV": {
-      "phase": "pending",
+      "entry": 9.260365,
+      "entry_bar": "2026-12-29T18:45:00+00:00",
+      "last_bar": "2026-12-29T18:45:00+00:00",
+      "phase": "open",
+      "qty": 15,
       "signal": {
         "bar_key": "2026-12-29T18:40:00+00:00",
         "breakout_level": 9.285,
