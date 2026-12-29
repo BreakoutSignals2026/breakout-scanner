@@ -1,18 +1,14 @@
 {
   "daily": {
-    "attempts": 2,
-    "closed": 2,
-    "pnl_usd": -1.35
+    "attempts": 0,
+    "closed": 0,
+    "pnl_usd": 0.0
   },
-  "date": "2026-12-28",
-  "seen": [
-    "AG:2026-12-28T19:15:00+00:00:buy",
-    "HPQ:2026-12-28T16:05:00+00:00:sell",
-    "HPQ:2026-12-28T20:15:00+00:00:buy"
-  ],
+  "date": "2026-12-29",
+  "seen": [],
   "symbols": {
     "AG": {
-      "phase": "closed"
+      "phase": "watching"
     },
     "CDE": {
       "phase": "watching"
@@ -21,7 +17,7 @@
       "phase": "watching"
     },
     "HPQ": {
-      "phase": "closed"
+      "phase": "watching"
     },
     "KEY": {
       "phase": "watching"
