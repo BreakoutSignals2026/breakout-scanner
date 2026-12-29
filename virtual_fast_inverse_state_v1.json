@@ -1,7 +1,62 @@
 {
   "books": {
     "inverse": {
-      "positions": {},
+      "positions": {
+        "20261229105245642::a5f5ed6c-30da-4ac3-9a9c-651c21408fee": {
+          "day": "2026-12-29",
+          "eligible": "2026-12-29T15:53:00+00:00",
+          "entry": 5.292644999999999,
+          "entry_time": "2026-12-29T15:52:45.642525+00:00",
+          "extreme": 5.285,
+          "key": "20261229105245642::a5f5ed6c-30da-4ac3-9a9c-651c21408fee",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 13.0,
+          "reference": 5.285,
+          "side": "buy",
+          "source_cid": "FAST31E_CLSK_12291545000000_INV",
+          "source_entry": 5.29,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "CLSK"
+        },
+        "20261229105246179::9e72b48f-4050-4313-90f6-7a22832cb8be": {
+          "day": "2026-12-29",
+          "eligible": "2026-12-29T15:53:00+00:00",
+          "entry": 5.292644999999999,
+          "entry_time": "2026-12-29T15:52:46.179552+00:00",
+          "extreme": 5.285,
+          "key": "20261229105246179::9e72b48f-4050-4313-90f6-7a22832cb8be",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 7.0,
+          "reference": 5.285,
+          "side": "buy",
+          "source_cid": "FAST31E_CLSK_12291545000000_INV",
+          "source_entry": 5.29,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "CLSK"
+        },
+        "20261229105247120::e4d969ec-075d-42e6-accd-09bc11fea05b": {
+          "day": "2026-12-29",
+          "eligible": "2026-12-29T15:53:00+00:00",
+          "entry": 5.292644999999999,
+          "entry_time": "2026-12-29T15:52:47.120258+00:00",
+          "extreme": 5.285,
+          "key": "20261229105247120::e4d969ec-075d-42e6-accd-09bc11fea05b",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 20.0,
+          "reference": 5.285,
+          "side": "buy",
+          "source_cid": "FAST31E_CLSK_12291545000000_INV",
+          "source_entry": 5.29,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "CLSK"
+        }
+      },
       "results": [
         {
           "cost_fees": 0.24,
@@ -5929,7 +5984,62 @@
       ]
     },
     "original": {
-      "positions": {},
+      "positions": {
+        "20261229105245642::a5f5ed6c-30da-4ac3-9a9c-651c21408fee": {
+          "day": "2026-12-29",
+          "eligible": "2026-12-29T15:53:00+00:00",
+          "entry": 5.277360000000001,
+          "entry_time": "2026-12-29T15:52:45.642525+00:00",
+          "extreme": 5.285,
+          "key": "20261229105245642::a5f5ed6c-30da-4ac3-9a9c-651c21408fee",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 13.0,
+          "reference": 5.285,
+          "side": "sell",
+          "source_cid": "FAST31E_CLSK_12291545000000_INV",
+          "source_entry": 5.29,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "CLSK"
+        },
+        "20261229105246179::9e72b48f-4050-4313-90f6-7a22832cb8be": {
+          "day": "2026-12-29",
+          "eligible": "2026-12-29T15:53:00+00:00",
+          "entry": 5.277360000000001,
+          "entry_time": "2026-12-29T15:52:46.179552+00:00",
+          "extreme": 5.285,
+          "key": "20261229105246179::9e72b48f-4050-4313-90f6-7a22832cb8be",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 7.0,
+          "reference": 5.285,
+          "side": "sell",
+          "source_cid": "FAST31E_CLSK_12291545000000_INV",
+          "source_entry": 5.29,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "CLSK"
+        },
+        "20261229105247120::e4d969ec-075d-42e6-accd-09bc11fea05b": {
+          "day": "2026-12-29",
+          "eligible": "2026-12-29T15:53:00+00:00",
+          "entry": 5.277360000000001,
+          "entry_time": "2026-12-29T15:52:47.120258+00:00",
+          "extreme": 5.285,
+          "key": "20261229105247120::e4d969ec-075d-42e6-accd-09bc11fea05b",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 20.0,
+          "reference": 5.285,
+          "side": "sell",
+          "source_cid": "FAST31E_CLSK_12291545000000_INV",
+          "source_entry": 5.29,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "CLSK"
+        }
+      },
       "results": [
         {
           "cost_fees": 0.24,
@@ -11938,10 +12048,10 @@
       "unresolved_at_close": null
     },
     "2026-12-29": {
-      "at": "2026-12-29T15:48:08.866642+00:00",
+      "at": "2026-12-29T15:52:48.833809+00:00",
       "cutoff": "2026-12-29T20:45:00+00:00",
       "session_close": "2026-12-29T21:00:00+00:00",
-      "symbols_with_bars": 0,
+      "symbols_with_bars": 1,
       "unresolved_at_close": null
     }
   },
@@ -12606,6 +12716,11 @@
       "client_order_id": "FAST31C_AAL_12151800000000",
       "side": "sell",
       "symbol": "AAL"
+    },
+    "6f7abbbb-a8bc-4a5b-abf7-d7604a67f6b7": {
+      "client_order_id": "FAST31E_CLSK_12291545000000_INV",
+      "side": "buy",
+      "symbol": "CLSK"
     },
     "6fa312ba-4b1a-4ae5-bec8-479242679272": null,
     "6ff4df87-4def-4138-8ad1-2b22f68c217d": null,
@@ -14433,7 +14548,10 @@
     "20261228154632986::92d30910-a0cd-4c58-82c8-ee943f84dd2c",
     "20261228154633532::c90ac171-2a13-468b-aa77-a13ef5c0f004",
     "20261228154633933::9fcf0e8a-f2cf-41d3-97c4-2c114b810704",
-    "20261228154634133::86a6d7af-f661-4a04-8c57-5f65fbf7f863"
+    "20261228154634133::86a6d7af-f661-4a04-8c57-5f65fbf7f863",
+    "20261229105245642::a5f5ed6c-30da-4ac3-9a9c-651c21408fee",
+    "20261229105246179::9e72b48f-4050-4313-90f6-7a22832cb8be",
+    "20261229105247120::e4d969ec-075d-42e6-accd-09bc11fea05b"
   ],
   "sources": {
     "FAST31E_AAL_12151800000000": {
@@ -15772,6 +15890,32 @@
         }
       ],
       "side": "sell",
+      "symbol": "CLSK"
+    },
+    "FAST31E_CLSK_12291545000000_INV": {
+      "day": "2026-12-29",
+      "entries": [
+        {
+          "id": "20261229105245642::a5f5ed6c-30da-4ac3-9a9c-651c21408fee",
+          "price": 5.29,
+          "qty": 13.0,
+          "time": "2026-12-29T15:52:45.642525+00:00"
+        },
+        {
+          "id": "20261229105246179::9e72b48f-4050-4313-90f6-7a22832cb8be",
+          "price": 5.29,
+          "qty": 7.0,
+          "time": "2026-12-29T15:52:46.179552+00:00"
+        },
+        {
+          "id": "20261229105247120::e4d969ec-075d-42e6-accd-09bc11fea05b",
+          "price": 5.29,
+          "qty": 20.0,
+          "time": "2026-12-29T15:52:47.120258+00:00"
+        }
+      ],
+      "exits": [],
+      "side": "buy",
       "symbol": "CLSK"
     },
     "FAST31E_DKNG_12161815000000": {
@@ -19214,6 +19358,6 @@
     }
   },
   "started_at": "2026-12-11T13:32:30.499860+00:00",
-  "updated_at": "2026-12-29T15:48:08.866642+00:00",
+  "updated_at": "2026-12-29T15:52:48.833809+00:00",
   "version": 1
 }
