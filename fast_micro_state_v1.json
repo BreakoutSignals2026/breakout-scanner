@@ -1,14 +1,31 @@
 {
   "daily": {
-    "attempts": 0,
+    "attempts": 1,
     "closed": 0,
     "pnl_usd": 0.0
   },
   "date": "2026-12-29",
-  "seen": [],
+  "seen": [
+    "AG:2026-12-29T16:10:00+00:00:sell"
+  ],
   "symbols": {
     "AG": {
-      "phase": "watching"
+      "phase": "pending",
+      "signal": {
+        "bar_key": "2026-12-29T16:10:00+00:00",
+        "breakout_level": 11.09,
+        "breakout_percent": 0.4057709648331824,
+        "entry_close": 11.045,
+        "prior_avg_bar_notional_usd": 58192.11,
+        "quote_spread": 0.009999999999999787,
+        "quote_spread_pct": 0.0904568068747154,
+        "rel_volume": 2.930549338108333,
+        "side": "sell",
+        "signal_bar_notional_usd": 168712.38,
+        "signal_bar_shares": 15275,
+        "signal_bar_trades": 32,
+        "symbol": "AG"
+      }
     },
     "CDE": {
       "phase": "watching"
