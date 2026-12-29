@@ -13,15 +13,15 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-29",
-    "scans": 28,
+    "scans": 29,
     "totals": {
-      "bez_potvrdeneho_breakoutu": 5,
-      "blocked_positions": 2,
+      "bez_potvrdeneho_breakoutu": 8,
+      "blocked_positions": 3,
       "exceptions": 0,
       "malo_5min_sviecok": 173,
-      "nizky_relativny_objem": 98,
+      "nizky_relativny_objem": 104,
       "submitted": 2,
-      "symbols_checked": 278,
+      "symbols_checked": 287,
       "technical_signals": 2
     }
   },
@@ -29,25 +29,26 @@
   "daily_start_notice": "2026-12-29",
   "last_scan_diagnostics": {
     "counts": {
-      "blocked_positions": 2,
+      "bez_potvrdeneho_breakoutu": 3,
+      "blocked_positions": 1,
       "exceptions": 0,
-      "nizky_relativny_objem": 8,
-      "scan_seconds": 64.9,
+      "nizky_relativny_objem": 6,
+      "scan_seconds": 73.0,
       "submitted": 0,
-      "symbols_checked": 8,
+      "symbols_checked": 9,
       "technical_signals": 0,
-      "time_ny": "2026-12-29T12:15:56-05:00"
+      "time_ny": "2026-12-29T12:21:43-05:00"
     },
     "date": "2026-12-29",
     "symbols": {
-      "AAPL": "nizky_relativny_objem",
-      "AMD": "position_or_order_blocked",
+      "AAPL": "bez_potvrdeneho_breakoutu",
+      "AMD": "nizky_relativny_objem",
       "AMZN": "nizky_relativny_objem",
       "GOOGL": "nizky_relativny_objem",
-      "INTC": "nizky_relativny_objem",
+      "INTC": "bez_potvrdeneho_breakoutu",
       "META": "nizky_relativny_objem",
       "MRVL": "nizky_relativny_objem",
-      "MSFT": "nizky_relativny_objem",
+      "MSFT": "bez_potvrdeneho_breakoutu",
       "NVDA": "position_or_order_blocked",
       "TSLA": "nizky_relativny_objem"
     }
@@ -453,10 +454,10 @@
       "planned_risk": 3.958,
       "qty": 2,
       "reference_entry": 477.77,
-      "result_logged": false,
+      "result_logged": true,
       "side": "SELL",
       "signal_candle": "2026-12-29T12:00:00-05:00",
-      "status": "open",
+      "status": "closed",
       "stop": 479.18,
       "submitted": "2026-12-29T17:09:11+00:00",
       "symbol": "AMD",
