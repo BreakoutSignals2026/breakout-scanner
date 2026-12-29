@@ -1980,3 +1980,13 @@
 {"timestamp": "2026-12-29T20:24:35+00:00", "action": "entry_submitted", "symbol": "PTON", "order_id": "37bc265d-5db6-49ad-a522-e7f5e9c9ef14", "requested_qty": 38, "reference": 5.64, "side": "buy", "signal_side": "sell", "entry_mode": "inverse", "entry_cid": "FAST31E_PTON_12292015000000_INV", "estimated_risk": 2.95, "spread_percent": 0.177, "rel_volume": 3.147644668935983, "breakout_percent": 0.44247787610620093, "bar_notional_usd": 67185.0, "quote_age_seconds": 5.96376, "chase_percent": 0.08888888888888699, "signal_age_seconds": 276}
 {"timestamp": "2026-12-29T20:24:39+00:00", "action": "exit_accepted", "symbol": "PTON", "order_id": "ac4f8ed2-ac4c-482a-83b2-dc6830de166b", "qty": 11}
 {"timestamp": "2026-12-29T20:38:21+00:00", "action": "closed", "symbol": "CHWY", "entry": 26.09, "exit": 26.01, "entry_mode": "inverse", "entry_order_id": "d2599be2-b6da-426e-bc11-011230611a38", "entry_cid": "FAST31E_CHWY_12291605000000_INV", "qty": 9.0, "side": "sell", "pnl": 0.72, "pnl_pct": 0.307, "reason": "trailing stop", "holding_seconds": 15774}
+{"timestamp": "2026-12-29T20:45:01+00:00", "action": "eod_stop_cancel_requested", "symbol": "DKNG", "id": "7d79d483-9825-420c-89dd-a839d5418381"}
+{"timestamp": "2026-12-29T20:45:01+00:00", "action": "eod_stop_cancel_requested", "symbol": "GME", "id": "6f8845b6-2afb-42ce-bdcc-e06ce2da1df4"}
+{"timestamp": "2026-12-29T20:45:01+00:00", "action": "eod_stop_cancel_requested", "symbol": "LUNR", "id": "47974a08-a023-456a-9b15-876c017d3480"}
+{"timestamp": "2026-12-29T20:45:02+00:00", "action": "eod_stop_cancel_requested", "symbol": "PTON", "id": "ac4f8ed2-ac4c-482a-83b2-dc6830de166b"}
+{"timestamp": "2026-12-29T20:45:02+00:00", "action": "eod_stop_cancel_requested", "symbol": "SOFI", "id": "d1995235-05e9-43b7-b2ce-6d56ec2c1fe5"}
+{"timestamp": "2026-12-29T20:45:36+00:00", "action": "eod_close_submitted", "symbol": "DKNG", "qty": 3, "order_id": "c69d9cf6-b9ab-49ec-a38e-20a3c0b08006"}
+{"timestamp": "2026-12-29T20:45:37+00:00", "action": "eod_close_submitted", "symbol": "GME", "qty": 11, "order_id": "3ad32f88-3456-4368-b030-e64c05b8d86c"}
+{"timestamp": "2026-12-29T20:45:38+00:00", "action": "eod_close_submitted", "symbol": "LUNR", "qty": 19, "order_id": "ccac4689-f1a3-4797-b07a-0a5a21ade527"}
+{"timestamp": "2026-12-29T20:45:39+00:00", "action": "eod_close_submitted", "symbol": "PTON", "qty": 11, "order_id": "92825ab9-b16e-4f69-84ed-1f372b6d6fc5"}
+{"timestamp": "2026-12-29T20:45:39+00:00", "action": "eod_close_submitted", "symbol": "SOFI", "qty": 18, "order_id": "d207764a-2dd9-4595-b33b-fbabc2d98553"}
