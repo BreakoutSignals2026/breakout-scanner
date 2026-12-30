@@ -25,7 +25,7 @@
       "technical_signals": 7
     }
   },
-  "daily_diagnostics_notice": "2026-12-29",
+  "daily_diagnostics_notice": "2026-12-30",
   "daily_start_notice": "2026-12-30",
   "last_scan_diagnostics": {
     "counts": {
@@ -254,13 +254,15 @@
     "B252_AAPL_202612301250": {
       "client_id": "B252_AAPL_202612301250",
       "entry_id": "14e9c546-a6c1-4f92-80a2-aed16d1b4436",
+      "eod_client_id": "B252_EOD_AAPL_202612301250",
+      "eod_order_id": "431ddcdc-9109-425e-9d6e-9caf9bc16cb5",
       "planned_risk": 4.687,
       "qty": 7,
       "reference_entry": 339.04,
-      "result_logged": false,
+      "result_logged": true,
       "side": "SELL",
       "signal_candle": "2026-12-30T12:50:00-05:00",
-      "status": "open",
+      "status": "closed",
       "stop": 339.51,
       "submitted": "2026-12-30T17:55:22+00:00",
       "symbol": "AAPL",
