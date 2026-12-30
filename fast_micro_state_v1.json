@@ -8,6 +8,7 @@
   "seen": [
     "CDE:2026-12-30T17:45:00+00:00:buy",
     "HPQ:2026-12-30T16:20:00+00:00:sell",
+    "HPQ:2026-12-30T19:25:00+00:00:sell",
     "UPST:2026-12-30T19:20:00+00:00:sell"
   ],
   "symbols": {
@@ -42,7 +43,11 @@
       "phase": "watching"
     },
     "UPST": {
-      "phase": "pending",
+      "entry": 16.84657,
+      "entry_bar": "2026-12-30T19:25:00+00:00",
+      "last_bar": "2026-12-30T19:25:00+00:00",
+      "phase": "open",
+      "qty": 9,
       "signal": {
         "bar_key": "2026-12-30T19:20:00+00:00",
         "breakout_level": 16.9,
