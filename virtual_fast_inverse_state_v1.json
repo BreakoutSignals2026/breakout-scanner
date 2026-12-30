@@ -7,9 +7,9 @@
           "eligible": "2026-12-30T15:58:00+00:00",
           "entry": 14.582705,
           "entry_time": "2026-12-30T15:57:30.281360+00:00",
-          "extreme": 14.59,
+          "extreme": 14.485,
           "key": "20261230105730281::f48ca6a0-29c5-4654-9263-c1a494069a1d",
-          "last": "2026-12-30T16:04:00Z",
+          "last": "2026-12-30T16:09:00Z",
           "missing_minutes": 1,
           "partial_entry_minute_excluded": true,
           "qty": 3.0,
@@ -28,6 +28,7 @@
           "entry_time": "2026-12-30T16:06:48.522999+00:00",
           "extreme": 12.315,
           "key": "20261230110648522::d673da33-1bd1-4933-b4a4-161fbcfd27a9",
+          "last": "2026-12-30T16:09:00Z",
           "missing_minutes": 0,
           "partial_entry_minute_excluded": true,
           "qty": 15.0,
@@ -46,6 +47,7 @@
           "entry_time": "2026-12-30T16:06:49.106483+00:00",
           "extreme": 12.315,
           "key": "20261230110649106::ec30959d-c03d-48e5-a458-443b914efd48",
+          "last": "2026-12-30T16:09:00Z",
           "missing_minutes": 0,
           "partial_entry_minute_excluded": true,
           "qty": 4.0,
@@ -56,6 +58,24 @@
           "spread": 0.01,
           "spread_source": "FAST observed entry spread",
           "symbol": "HIMS"
+        },
+        "20261230111130598::07aa7de5-4c12-4d74-8fde-d0167a897270": {
+          "day": "2026-12-30",
+          "eligible": "2026-12-30T16:12:00+00:00",
+          "entry": 13.82691,
+          "entry_time": "2026-12-30T16:11:30.598616+00:00",
+          "extreme": 13.815,
+          "key": "20261230111130598::07aa7de5-4c12-4d74-8fde-d0167a897270",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 17.0,
+          "reference": 13.815,
+          "side": "buy",
+          "source_cid": "FAST31E_CLF_12301605000000_INV",
+          "source_entry": 13.82,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "CLF"
         }
       },
       "results": [
@@ -6518,7 +6538,7 @@
           "entry_time": "2026-12-30T15:57:30.281360+00:00",
           "extreme": 14.66,
           "key": "20261230105730281::f48ca6a0-29c5-4654-9263-c1a494069a1d",
-          "last": "2026-12-30T16:04:00Z",
+          "last": "2026-12-30T16:09:00Z",
           "missing_minutes": 1,
           "partial_entry_minute_excluded": true,
           "qty": 3.0,
@@ -6535,8 +6555,9 @@
           "eligible": "2026-12-30T16:07:00+00:00",
           "entry": 12.303844999999999,
           "entry_time": "2026-12-30T16:06:48.522999+00:00",
-          "extreme": 12.315,
+          "extreme": 12.29,
           "key": "20261230110648522::d673da33-1bd1-4933-b4a4-161fbcfd27a9",
+          "last": "2026-12-30T16:09:00Z",
           "missing_minutes": 0,
           "partial_entry_minute_excluded": true,
           "qty": 15.0,
@@ -6553,8 +6574,9 @@
           "eligible": "2026-12-30T16:07:00+00:00",
           "entry": 12.303844999999999,
           "entry_time": "2026-12-30T16:06:49.106483+00:00",
-          "extreme": 12.315,
+          "extreme": 12.29,
           "key": "20261230110649106::ec30959d-c03d-48e5-a458-443b914efd48",
+          "last": "2026-12-30T16:09:00Z",
           "missing_minutes": 0,
           "partial_entry_minute_excluded": true,
           "qty": 4.0,
@@ -6565,6 +6587,24 @@
           "spread": 0.01,
           "spread_source": "FAST observed entry spread",
           "symbol": "HIMS"
+        },
+        "20261230111130598::07aa7de5-4c12-4d74-8fde-d0167a897270": {
+          "day": "2026-12-30",
+          "eligible": "2026-12-30T16:12:00+00:00",
+          "entry": 13.803094999999999,
+          "entry_time": "2026-12-30T16:11:30.598616+00:00",
+          "extreme": 13.815,
+          "key": "20261230111130598::07aa7de5-4c12-4d74-8fde-d0167a897270",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 17.0,
+          "reference": 13.815,
+          "side": "sell",
+          "source_cid": "FAST31E_CLF_12301605000000_INV",
+          "source_entry": 13.82,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "CLF"
         }
       },
       "results": [
@@ -13107,10 +13147,10 @@
       "unresolved_at_close": 0
     },
     "2026-12-30": {
-      "at": "2026-12-30T16:06:51.909772+00:00",
+      "at": "2026-12-30T16:11:33.117807+00:00",
       "cutoff": "2026-12-30T20:45:00+00:00",
       "session_close": "2026-12-30T21:00:00+00:00",
-      "symbols_with_bars": 2,
+      "symbols_with_bars": 3,
       "unresolved_at_close": null
     }
   },
@@ -14245,6 +14285,11 @@
       "client_order_id": "FAST31E_HIMS_12212010000000",
       "side": "buy",
       "symbol": "HIMS"
+    },
+    "b4bdc405-7ee5-4311-ba55-b6936b5c6163": {
+      "client_order_id": "FAST31E_CLF_12301605000000_INV",
+      "side": "buy",
+      "symbol": "CLF"
     },
     "b5918858-b33e-4394-8439-876d8fbf6017": {
       "client_order_id": "FAST31X_RIVN_12151605000000",
@@ -15794,7 +15839,8 @@
     "20261229154551681::1e283b48-9268-4c88-86d2-d7b2b1318b7d",
     "20261230105730281::f48ca6a0-29c5-4654-9263-c1a494069a1d",
     "20261230110648522::d673da33-1bd1-4933-b4a4-161fbcfd27a9",
-    "20261230110649106::ec30959d-c03d-48e5-a458-443b914efd48"
+    "20261230110649106::ec30959d-c03d-48e5-a458-443b914efd48",
+    "20261230111130598::07aa7de5-4c12-4d74-8fde-d0167a897270"
   ],
   "sources": {
     "FAST31E_AAL_12151800000000": {
@@ -17209,6 +17255,20 @@
           "time": "2026-12-29T18:44:04.476158+00:00"
         }
       ],
+      "side": "buy",
+      "symbol": "CLF"
+    },
+    "FAST31E_CLF_12301605000000_INV": {
+      "day": "2026-12-30",
+      "entries": [
+        {
+          "id": "20261230111130598::07aa7de5-4c12-4d74-8fde-d0167a897270",
+          "price": 13.82,
+          "qty": 17.0,
+          "time": "2026-12-30T16:11:30.598616+00:00"
+        }
+      ],
+      "exits": [],
       "side": "buy",
       "symbol": "CLF"
     },
@@ -20960,6 +21020,6 @@
     }
   },
   "started_at": "2026-12-11T13:32:30.499860+00:00",
-  "updated_at": "2026-12-30T16:06:51.909772+00:00",
+  "updated_at": "2026-12-30T16:11:33.117807+00:00",
   "version": 1
 }
