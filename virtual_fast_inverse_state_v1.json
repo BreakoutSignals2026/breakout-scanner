@@ -9,8 +9,8 @@
           "entry_time": "2026-12-30T16:06:48.522999+00:00",
           "extreme": 12.355,
           "key": "20261230110648522::d673da33-1bd1-4933-b4a4-161fbcfd27a9",
-          "last": "2026-12-30T17:08:00Z",
-          "missing_minutes": 16,
+          "last": "2026-12-30T17:14:00Z",
+          "missing_minutes": 19,
           "partial_entry_minute_excluded": true,
           "qty": 15.0,
           "reference": 12.315,
@@ -28,8 +28,8 @@
           "entry_time": "2026-12-30T16:06:49.106483+00:00",
           "extreme": 12.355,
           "key": "20261230110649106::ec30959d-c03d-48e5-a458-443b914efd48",
-          "last": "2026-12-30T17:08:00Z",
-          "missing_minutes": 16,
+          "last": "2026-12-30T17:14:00Z",
+          "missing_minutes": 19,
           "partial_entry_minute_excluded": true,
           "qty": 4.0,
           "reference": 12.315,
@@ -47,8 +47,8 @@
           "entry_time": "2026-12-30T16:11:30.598616+00:00",
           "extreme": 13.825,
           "key": "20261230111130598::07aa7de5-4c12-4d74-8fde-d0167a897270",
-          "last": "2026-12-30T17:09:00Z",
-          "missing_minutes": 3,
+          "last": "2026-12-30T17:13:00Z",
+          "missing_minutes": 5,
           "partial_entry_minute_excluded": true,
           "qty": 17.0,
           "reference": 13.815,
@@ -6545,8 +6545,8 @@
           "entry_time": "2026-12-30T16:06:48.522999+00:00",
           "extreme": 12.255,
           "key": "20261230110648522::d673da33-1bd1-4933-b4a4-161fbcfd27a9",
-          "last": "2026-12-30T17:08:00Z",
-          "missing_minutes": 16,
+          "last": "2026-12-30T17:14:00Z",
+          "missing_minutes": 19,
           "partial_entry_minute_excluded": true,
           "qty": 15.0,
           "reference": 12.315,
@@ -6564,8 +6564,8 @@
           "entry_time": "2026-12-30T16:06:49.106483+00:00",
           "extreme": 12.255,
           "key": "20261230110649106::ec30959d-c03d-48e5-a458-443b914efd48",
-          "last": "2026-12-30T17:08:00Z",
-          "missing_minutes": 16,
+          "last": "2026-12-30T17:14:00Z",
+          "missing_minutes": 19,
           "partial_entry_minute_excluded": true,
           "qty": 4.0,
           "reference": 12.315,
@@ -6581,10 +6581,10 @@
           "eligible": "2026-12-30T16:12:00+00:00",
           "entry": 13.803094999999999,
           "entry_time": "2026-12-30T16:11:30.598616+00:00",
-          "extreme": 13.685,
+          "extreme": 13.665,
           "key": "20261230111130598::07aa7de5-4c12-4d74-8fde-d0167a897270",
-          "last": "2026-12-30T17:09:00Z",
-          "missing_minutes": 3,
+          "last": "2026-12-30T17:13:00Z",
+          "missing_minutes": 5,
           "partial_entry_minute_excluded": true,
           "qty": 17.0,
           "reference": 13.815,
@@ -13161,10 +13161,10 @@
       "unresolved_at_close": 0
     },
     "2026-12-30": {
-      "at": "2026-12-30T17:12:03.343653+00:00",
+      "at": "2026-12-30T17:16:41.196462+00:00",
       "cutoff": "2026-12-30T20:45:00+00:00",
       "session_close": "2026-12-30T21:00:00+00:00",
-      "symbols_with_bars": 3,
+      "symbols_with_bars": 2,
       "unresolved_at_close": null
     }
   },
@@ -14053,6 +14053,11 @@
       "symbol": "DKNG"
     },
     "88be78f2-f243-4f75-8338-45e0c09e4cc6": null,
+    "88cfee0d-ef1d-476e-8d3f-d602722c3ed1": {
+      "client_order_id": "FAST31X_CLF_12301605000000_INV",
+      "side": "sell",
+      "symbol": "CLF"
+    },
     "89c37fbd-378c-4449-96c4-f5e8a4935bb4": null,
     "8a470d95-1104-4a1c-a385-3b0ae49e8585": {
       "client_order_id": "FAST31E_CCL_12161835000000",
@@ -15866,7 +15871,10 @@
     "20261230112549105::dc569b9c-233d-4638-8a8f-732ea66b589f",
     "20261230112549735::5fc67848-67a5-4e89-9038-c9a4ef94e34d",
     "20261230120952193::9fea2caf-355d-471c-8949-6b0fb117f326",
-    "20261230120952517::7171b3da-59b9-499d-a3c8-eec35c7184b6"
+    "20261230120952517::7171b3da-59b9-499d-a3c8-eec35c7184b6",
+    "20261230121509947::ecb269fa-131f-4a89-afbd-7b8285d8f0af",
+    "20261230121510539::7724506d-268e-4a10-8c90-90635abcb805",
+    "20261230121511114::b9fbb977-e1c0-49f1-bbb8-87cedead6ccb"
   ],
   "sources": {
     "FAST31E_AAL_12151800000000": {
@@ -17307,7 +17315,26 @@
           "time": "2026-12-30T16:11:30.598616+00:00"
         }
       ],
-      "exits": [],
+      "exits": [
+        {
+          "id": "20261230121509947::ecb269fa-131f-4a89-afbd-7b8285d8f0af",
+          "price": 13.65,
+          "qty": 13.0,
+          "time": "2026-12-30T17:15:09.947095+00:00"
+        },
+        {
+          "id": "20261230121510539::7724506d-268e-4a10-8c90-90635abcb805",
+          "price": 13.65,
+          "qty": 1.0,
+          "time": "2026-12-30T17:15:10.539069+00:00"
+        },
+        {
+          "id": "20261230121511114::b9fbb977-e1c0-49f1-bbb8-87cedead6ccb",
+          "price": 13.65,
+          "qty": 3.0,
+          "time": "2026-12-30T17:15:11.114112+00:00"
+        }
+      ],
       "side": "buy",
       "symbol": "CLF"
     },
@@ -21059,6 +21086,6 @@
     }
   },
   "started_at": "2026-12-11T13:32:30.499860+00:00",
-  "updated_at": "2026-12-30T17:12:03.343653+00:00",
+  "updated_at": "2026-12-30T17:16:41.196462+00:00",
   "version": 1
 }
