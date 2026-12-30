@@ -133,11 +133,12 @@
       "exit_cid": "FAST31X_BB_12301550000000_INV",
       "exit_order_id": "6c53f833-ef8f-41da-b2df-ffb8514ba10e",
       "filled_qty": 3,
+      "realized_pnl": 0.27,
       "reference_price": 14.59,
       "requested_qty": 16,
       "side": "sell",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "closed",
       "submitted_at": "2026-12-30T15:57:29+00:00",
       "symbol": "BB"
     },
