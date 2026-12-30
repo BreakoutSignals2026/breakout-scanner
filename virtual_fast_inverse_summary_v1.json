@@ -592,18 +592,18 @@
       "actual_fast": {
         "by_entry_mode": {
           "inverse": {
-            "closed_orders": 12,
-            "realized_gross_pnl": -4.17000000000003
+            "closed_orders": 13,
+            "realized_gross_pnl": -2.3699999999999903
           },
           "original": {
             "closed_orders": 0,
             "realized_gross_pnl": 0
           }
         },
-        "closed_orders": 12,
+        "closed_orders": 13,
         "entry_qty": 178.0,
         "fees": "not allocated; gross only",
-        "realized_gross_pnl_closed_orders": -4.17000000000003
+        "realized_gross_pnl_closed_orders": -2.3699999999999903
       },
       "inverse": {
         "closed_fill_lots": 10,
@@ -648,5 +648,5 @@
     }
   ],
   "started_at": "2026-12-11T13:32:30.499860+00:00",
-  "updated_at": "2026-12-30T20:45:49.696492+00:00"
+  "updated_at": "2026-12-30T20:46:31.685907+00:00"
 }
