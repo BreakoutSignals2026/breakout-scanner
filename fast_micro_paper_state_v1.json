@@ -536,7 +536,7 @@
       "result_logged": false,
       "side": "BUY",
       "signal_candle": "2026-12-30T17:45:00+00:00",
-      "status": "pending",
+      "status": "open",
       "stop": 11.25,
       "submitted": "2026-12-30T17:50:46+00:00",
       "symbol": "CDE",
