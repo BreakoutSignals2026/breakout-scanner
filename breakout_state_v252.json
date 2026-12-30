@@ -13,31 +13,30 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-30",
-    "scans": 44,
+    "scans": 45,
     "totals": {
       "bez_potvrdeneho_breakoutu": 36,
-      "blocked_positions": 17,
-      "exceptions": 1,
+      "blocked_positions": 19,
+      "exceptions": 2,
       "malo_5min_sviecok": 176,
-      "nizky_relativny_objem": 208,
+      "nizky_relativny_objem": 215,
       "submitted": 2,
-      "symbols_checked": 423,
-      "technical_signals": 3
+      "symbols_checked": 431,
+      "technical_signals": 4
     }
   },
   "daily_diagnostics_notice": "2026-12-29",
   "daily_start_notice": "2026-12-30",
   "last_scan_diagnostics": {
     "counts": {
-      "bez_potvrdeneho_breakoutu": 1,
       "blocked_positions": 2,
-      "exceptions": 0,
+      "exceptions": 1,
       "nizky_relativny_objem": 7,
       "scan_seconds": 64.3,
       "submitted": 0,
       "symbols_checked": 8,
-      "technical_signals": 0,
-      "time_ny": "2026-12-30T13:46:44-05:00"
+      "technical_signals": 1,
+      "time_ny": "2026-12-30T13:52:21-05:00"
     },
     "date": "2026-12-30",
     "symbols": {
@@ -46,7 +45,7 @@
       "AMZN": "nizky_relativny_objem",
       "GOOGL": "nizky_relativny_objem",
       "INTC": "nizky_relativny_objem",
-      "META": "bez_potvrdeneho_breakoutu",
+      "META": "META: cena mimo signálu (0.276%)",
       "MRVL": "nizky_relativny_objem",
       "MSFT": "position_or_order_blocked",
       "NVDA": "nizky_relativny_objem",
