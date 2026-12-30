@@ -1,13 +1,14 @@
 {
   "daily": {
-    "attempts": 2,
-    "closed": 1,
-    "pnl_usd": -0.81
+    "attempts": 3,
+    "closed": 2,
+    "pnl_usd": 0.73
   },
   "date": "2026-12-30",
   "seen": [
     "CDE:2026-12-30T17:45:00+00:00:buy",
-    "HPQ:2026-12-30T16:20:00+00:00:sell"
+    "HPQ:2026-12-30T16:20:00+00:00:sell",
+    "UPST:2026-12-30T19:20:00+00:00:sell"
   ],
   "symbols": {
     "AG": {
@@ -20,26 +21,7 @@
       "phase": "watching"
     },
     "HPQ": {
-      "entry": 32.4337725,
-      "entry_bar": "2026-12-30T16:25:00+00:00",
-      "last_bar": "2026-12-30T19:15:00+00:00",
-      "phase": "open",
-      "qty": 4,
-      "signal": {
-        "bar_key": "2026-12-30T16:20:00+00:00",
-        "breakout_level": 32.51,
-        "breakout_percent": 0.15379883112887469,
-        "entry_close": 32.46,
-        "prior_avg_bar_notional_usd": 160769.04,
-        "quote_spread": 0.00999999999999801,
-        "quote_spread_pct": 0.030802402587395684,
-        "rel_volume": 2.2417181026464865,
-        "side": "sell",
-        "signal_bar_notional_usd": 358585.62,
-        "signal_bar_shares": 11047,
-        "signal_bar_trades": 106,
-        "symbol": "HPQ"
-      }
+      "phase": "closed"
     },
     "KEY": {
       "phase": "watching"
@@ -60,7 +42,22 @@
       "phase": "watching"
     },
     "UPST": {
-      "phase": "watching"
+      "phase": "pending",
+      "signal": {
+        "bar_key": "2026-12-30T19:20:00+00:00",
+        "breakout_level": 16.9,
+        "breakout_percent": 0.23668639053253934,
+        "entry_close": 16.86,
+        "prior_avg_bar_notional_usd": 20353.34,
+        "quote_spread": 0.00999999999999801,
+        "quote_spread_pct": 0.05932957579352127,
+        "rel_volume": 1.6643006263048017,
+        "side": "sell",
+        "signal_bar_notional_usd": 33601.98,
+        "signal_bar_shares": 1993,
+        "signal_bar_trades": 30,
+        "symbol": "UPST"
+      }
     },
     "XPEV": {
       "phase": "watching"
