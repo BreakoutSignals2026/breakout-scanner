@@ -13,44 +13,44 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-30",
-    "scans": 51,
+    "scans": 52,
     "totals": {
-      "bez_potvrdeneho_breakoutu": 43,
-      "blocked_positions": 30,
-      "exceptions": 2,
+      "bez_potvrdeneho_breakoutu": 45,
+      "blocked_positions": 32,
+      "exceptions": 3,
       "malo_5min_sviecok": 176,
-      "nizky_relativny_objem": 256,
+      "nizky_relativny_objem": 261,
       "submitted": 3,
-      "symbols_checked": 480,
-      "technical_signals": 5
+      "symbols_checked": 488,
+      "technical_signals": 6
     }
   },
   "daily_diagnostics_notice": "2026-12-29",
   "daily_start_notice": "2026-12-30",
   "last_scan_diagnostics": {
     "counts": {
-      "bez_potvrdeneho_breakoutu": 3,
-      "blocked_positions": 1,
-      "exceptions": 0,
+      "bez_potvrdeneho_breakoutu": 2,
+      "blocked_positions": 2,
+      "exceptions": 1,
       "nizky_relativny_objem": 5,
-      "scan_seconds": 72.8,
-      "submitted": 1,
-      "symbols_checked": 9,
+      "scan_seconds": 64.4,
+      "submitted": 0,
+      "symbols_checked": 8,
       "technical_signals": 1,
-      "time_ny": "2026-12-30T14:26:10-05:00"
+      "time_ny": "2026-12-30T14:31:47-05:00"
     },
     "date": "2026-12-30",
     "symbols": {
       "AAPL": "position_or_order_blocked",
-      "AMD": "order_submitted",
+      "AMD": "position_or_order_blocked",
       "AMZN": "bez_potvrdeneho_breakoutu",
       "GOOGL": "nizky_relativny_objem",
-      "INTC": "nizky_relativny_objem",
+      "INTC": "bez_potvrdeneho_breakoutu",
       "META": "nizky_relativny_objem",
-      "MRVL": "bez_potvrdeneho_breakoutu",
+      "MRVL": "MRVL: IEX spread 3.255% nad 0.3%",
       "MSFT": "nizky_relativny_objem",
       "NVDA": "nizky_relativny_objem",
-      "TSLA": "bez_potvrdeneho_breakoutu"
+      "TSLA": "nizky_relativny_objem"
     }
   },
   "trades": {
@@ -487,7 +487,7 @@
       "result_logged": false,
       "side": "SELL",
       "signal_candle": "2026-12-30T14:20:00-05:00",
-      "status": "pending",
+      "status": "open",
       "stop": 471.59,
       "submitted": "2026-12-30T19:25:14+00:00",
       "symbol": "AMD",
