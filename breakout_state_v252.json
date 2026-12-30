@@ -1,6 +1,6 @@
 {
   "cooldown": {
-    "AAPL": "2026-12-10T13:00:00-05:00",
+    "AAPL": "2026-12-30T12:50:00-05:00",
     "AMD": "2026-12-29T12:00:00-05:00",
     "AMZN": "2026-12-17T12:45:00-05:00",
     "GOOGL": "2026-12-10T14:55:00-05:00",
@@ -13,43 +13,43 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-30",
-    "scans": 34,
+    "scans": 35,
     "totals": {
-      "bez_potvrdeneho_breakoutu": 15,
+      "bez_potvrdeneho_breakoutu": 17,
       "blocked_positions": 0,
-      "exceptions": 0,
+      "exceptions": 1,
       "malo_5min_sviecok": 176,
-      "nizky_relativny_objem": 149,
-      "submitted": 0,
-      "symbols_checked": 340,
-      "technical_signals": 0
+      "nizky_relativny_objem": 155,
+      "submitted": 1,
+      "symbols_checked": 350,
+      "technical_signals": 2
     }
   },
   "daily_diagnostics_notice": "2026-12-29",
   "daily_start_notice": "2026-12-30",
   "last_scan_diagnostics": {
     "counts": {
-      "bez_potvrdeneho_breakoutu": 1,
+      "bez_potvrdeneho_breakoutu": 2,
       "blocked_positions": 0,
-      "exceptions": 0,
-      "nizky_relativny_objem": 9,
-      "scan_seconds": 80.4,
-      "submitted": 0,
+      "exceptions": 1,
+      "nizky_relativny_objem": 6,
+      "scan_seconds": 81.1,
+      "submitted": 1,
       "symbols_checked": 10,
-      "technical_signals": 0,
-      "time_ny": "2026-12-30T12:50:08-05:00"
+      "technical_signals": 2,
+      "time_ny": "2026-12-30T12:56:02-05:00"
     },
     "date": "2026-12-30",
     "symbols": {
-      "AAPL": "nizky_relativny_objem",
-      "AMD": "nizky_relativny_objem",
+      "AAPL": "order_submitted",
+      "AMD": "AMD: IEX spread 0.477% nad 0.3%",
       "AMZN": "bez_potvrdeneho_breakoutu",
       "GOOGL": "nizky_relativny_objem",
       "INTC": "nizky_relativny_objem",
       "META": "nizky_relativny_objem",
       "MRVL": "nizky_relativny_objem",
       "MSFT": "nizky_relativny_objem",
-      "NVDA": "nizky_relativny_objem",
+      "NVDA": "bez_potvrdeneho_breakoutu",
       "TSLA": "nizky_relativny_objem"
     }
   },
@@ -250,6 +250,21 @@
       "submitted": "2026-12-10T18:07:10+00:00",
       "symbol": "AAPL",
       "tp": 341.08
+    },
+    "B252_AAPL_202612301250": {
+      "client_id": "B252_AAPL_202612301250",
+      "entry_id": "14e9c546-a6c1-4f92-80a2-aed16d1b4436",
+      "planned_risk": 4.687,
+      "qty": 7,
+      "reference_entry": 339.04,
+      "result_logged": false,
+      "side": "SELL",
+      "signal_candle": "2026-12-30T12:50:00-05:00",
+      "status": "pending",
+      "stop": 339.51,
+      "submitted": "2026-12-30T17:55:22+00:00",
+      "symbol": "AAPL",
+      "tp": 338.1
     },
     "B252_AMD_202611021405": {
       "client_id": "B252_AMD_202611021405",
