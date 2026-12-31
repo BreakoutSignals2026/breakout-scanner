@@ -5,7 +5,7 @@
     "AMZN": "2026-12-31T11:20:00-05:00",
     "GOOGL": "2026-12-10T14:55:00-05:00",
     "INTC": "2026-12-31T14:10:00-05:00",
-    "META": "2026-12-11T13:35:00-05:00",
+    "META": "2026-12-31T14:50:00-05:00",
     "MRVL": "2026-12-23T15:10:00-05:00",
     "MSFT": "2026-12-30T12:55:00-05:00",
     "NVDA": "2026-12-29T12:00:00-05:00",
@@ -13,16 +13,16 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-31",
-    "scans": 55,
+    "scans": 56,
     "totals": {
-      "bez_potvrdeneho_breakoutu": 59,
+      "bez_potvrdeneho_breakoutu": 60,
       "blocked_positions": 27,
       "exceptions": 4,
       "malo_5min_sviecok": 170,
-      "nizky_relativny_objem": 288,
-      "submitted": 2,
-      "symbols_checked": 523,
-      "technical_signals": 6
+      "nizky_relativny_objem": 296,
+      "submitted": 3,
+      "symbols_checked": 533,
+      "technical_signals": 7
     }
   },
   "daily_diagnostics_notice": "2026-12-30",
@@ -30,14 +30,14 @@
   "last_scan_diagnostics": {
     "counts": {
       "bez_potvrdeneho_breakoutu": 1,
-      "blocked_positions": 1,
+      "blocked_positions": 0,
       "exceptions": 0,
       "nizky_relativny_objem": 8,
-      "scan_seconds": 72.3,
-      "submitted": 0,
-      "symbols_checked": 9,
-      "technical_signals": 0,
-      "time_ny": "2026-12-31T14:51:06-05:00"
+      "scan_seconds": 80.8,
+      "submitted": 1,
+      "symbols_checked": 10,
+      "technical_signals": 1,
+      "time_ny": "2026-12-31T14:57:00-05:00"
     },
     "date": "2026-12-31",
     "symbols": {
@@ -45,9 +45,9 @@
       "AMD": "nizky_relativny_objem",
       "AMZN": "nizky_relativny_objem",
       "GOOGL": "nizky_relativny_objem",
-      "INTC": "position_or_order_blocked",
-      "META": "nizky_relativny_objem",
-      "MRVL": "bez_potvrdeneho_breakoutu",
+      "INTC": "bez_potvrdeneho_breakoutu",
+      "META": "order_submitted",
+      "MRVL": "nizky_relativny_objem",
       "MSFT": "nizky_relativny_objem",
       "NVDA": "nizky_relativny_objem",
       "TSLA": "nizky_relativny_objem"
@@ -1439,10 +1439,10 @@
       "planned_risk": 4.891,
       "qty": 19,
       "reference_entry": 54.86,
-      "result_logged": false,
+      "result_logged": true,
       "side": "SELL",
       "signal_candle": "2026-12-31T14:10:00-05:00",
-      "status": "open",
+      "status": "closed",
       "stop": 55.08,
       "submitted": "2026-12-31T19:15:26+00:00",
       "symbol": "INTC",
@@ -1629,6 +1629,21 @@
       "submitted": "2026-12-11T18:42:54+00:00",
       "symbol": "META",
       "tp": 691.9
+    },
+    "B252_META_202612311450": {
+      "client_id": "B252_META_202612311450",
+      "entry_id": "d60498e2-0db9-4e02-9eeb-f7f12a85ea83",
+      "planned_risk": 2.54,
+      "qty": 1,
+      "reference_entry": 700.0,
+      "result_logged": false,
+      "side": "BUY",
+      "signal_candle": "2026-12-31T14:50:00-05:00",
+      "status": "pending",
+      "stop": 698.88,
+      "submitted": "2026-12-31T19:56:36+00:00",
+      "symbol": "META",
+      "tp": 702.24
     },
     "B252_MRVL_202610291435": {
       "client_id": "B252_MRVL_202610291435",
