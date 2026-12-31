@@ -9,7 +9,7 @@
           "entry_time": "2026-12-31T15:49:28.204281+00:00",
           "extreme": 12.505,
           "key": "20261231104928204::7ade40e6-d26e-48ba-afe6-4947c17581a0",
-          "last": "2026-12-31T16:10:00Z",
+          "last": "2026-12-31T16:15:00Z",
           "missing_minutes": 0,
           "partial_entry_minute_excluded": true,
           "qty": 18.0,
@@ -20,6 +20,24 @@
           "spread": 0.01,
           "spread_source": "FAST observed entry spread",
           "symbol": "RIVN"
+        },
+        "20261231111728421::48ae13f6-06fd-4170-954f-76f4b547de65": {
+          "day": "2026-12-31",
+          "eligible": "2026-12-31T16:18:00+00:00",
+          "entry": 13.286639999999998,
+          "entry_time": "2026-12-31T16:17:28.421188+00:00",
+          "extreme": 13.274999999999999,
+          "key": "20261231111728421::48ae13f6-06fd-4170-954f-76f4b547de65",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 2.0,
+          "reference": 13.274999999999999,
+          "side": "buy",
+          "source_cid": "FAST31E_CLF_12311610000000_INV",
+          "source_entry": 13.28,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "CLF"
         }
       },
       "results": [
@@ -6949,7 +6967,26 @@
       ]
     },
     "original": {
-      "positions": {},
+      "positions": {
+        "20261231111728421::48ae13f6-06fd-4170-954f-76f4b547de65": {
+          "day": "2026-12-31",
+          "eligible": "2026-12-31T16:18:00+00:00",
+          "entry": 13.263364999999999,
+          "entry_time": "2026-12-31T16:17:28.421188+00:00",
+          "extreme": 13.274999999999999,
+          "key": "20261231111728421::48ae13f6-06fd-4170-954f-76f4b547de65",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 2.0,
+          "reference": 13.274999999999999,
+          "side": "sell",
+          "source_cid": "FAST31E_CLF_12311610000000_INV",
+          "source_entry": 13.28,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "CLF"
+        }
+      },
       "results": [
         {
           "cost_fees": 0.24,
@@ -13997,10 +14034,10 @@
       "unresolved_at_close": null
     },
     "2026-12-31": {
-      "at": "2026-12-31T16:12:46.237080+00:00",
+      "at": "2026-12-31T16:17:34.034936+00:00",
       "cutoff": "2026-12-31T20:45:00+00:00",
       "session_close": "2026-12-31T21:00:00+00:00",
-      "symbols_with_bars": 1,
+      "symbols_with_bars": 2,
       "unresolved_at_close": null
     }
   },
@@ -15748,6 +15785,11 @@
       "side": "buy",
       "symbol": "CHWY"
     },
+    "eff19813-fd3b-4201-8b81-2d294ac68985": {
+      "client_order_id": "FAST31E_CLF_12311610000000_INV",
+      "side": "buy",
+      "symbol": "CLF"
+    },
     "f00a95a7-2a47-48fa-bcf0-0919fc3b40c9": {
       "client_order_id": "FAST31X_CCL_12211940000000",
       "side": "sell",
@@ -16901,7 +16943,8 @@
     "20261231104928204::7ade40e6-d26e-48ba-afe6-4947c17581a0",
     "20261231111049722::cd86e7e4-c82c-4ba0-bfc7-37925d6e9e88",
     "20261231111050385::ab905920-3410-4fd2-8513-65847b9924db",
-    "20261231111051181::77d36964-93a3-4df2-b69d-f0a812fe8e4a"
+    "20261231111051181::77d36964-93a3-4df2-b69d-f0a812fe8e4a",
+    "20261231111728421::48ae13f6-06fd-4170-954f-76f4b547de65"
   ],
   "sources": {
     "FAST31E_AAL_12151800000000": {
@@ -18389,6 +18432,20 @@
           "time": "2026-12-30T17:15:11.114112+00:00"
         }
       ],
+      "side": "buy",
+      "symbol": "CLF"
+    },
+    "FAST31E_CLF_12311610000000_INV": {
+      "day": "2026-12-31",
+      "entries": [
+        {
+          "id": "20261231111728421::48ae13f6-06fd-4170-954f-76f4b547de65",
+          "price": 13.28,
+          "qty": 2.0,
+          "time": "2026-12-31T16:17:28.421188+00:00"
+        }
+      ],
+      "exits": [],
       "side": "buy",
       "symbol": "CLF"
     },
@@ -22464,6 +22521,6 @@
     }
   },
   "started_at": "2026-12-11T13:32:30.499860+00:00",
-  "updated_at": "2026-12-31T16:12:46.237080+00:00",
+  "updated_at": "2026-12-31T16:17:34.034936+00:00",
   "version": 1
 }
