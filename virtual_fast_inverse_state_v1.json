@@ -1,7 +1,26 @@
 {
   "books": {
     "inverse": {
-      "positions": {},
+      "positions": {
+        "20261231104928204::7ade40e6-d26e-48ba-afe6-4947c17581a0": {
+          "day": "2026-12-31",
+          "eligible": "2026-12-31T15:50:00+00:00",
+          "entry": 12.683655,
+          "entry_time": "2026-12-31T15:49:28.204281+00:00",
+          "extreme": 12.695,
+          "key": "20261231104928204::7ade40e6-d26e-48ba-afe6-4947c17581a0",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 18.0,
+          "reference": 12.695,
+          "side": "sell",
+          "source_cid": "FAST31E_RIVN_12311540000000_INV",
+          "source_entry": 12.69,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "RIVN"
+        }
+      },
       "results": [
         {
           "cost_fees": 0.24,
@@ -6929,7 +6948,26 @@
       ]
     },
     "original": {
-      "positions": {},
+      "positions": {
+        "20261231104928204::7ade40e6-d26e-48ba-afe6-4947c17581a0": {
+          "day": "2026-12-31",
+          "eligible": "2026-12-31T15:50:00+00:00",
+          "entry": 12.70635,
+          "entry_time": "2026-12-31T15:49:28.204281+00:00",
+          "extreme": 12.695,
+          "key": "20261231104928204::7ade40e6-d26e-48ba-afe6-4947c17581a0",
+          "missing_minutes": 0,
+          "partial_entry_minute_excluded": true,
+          "qty": 18.0,
+          "reference": 12.695,
+          "side": "buy",
+          "source_cid": "FAST31E_RIVN_12311540000000_INV",
+          "source_entry": 12.69,
+          "spread": 0.01,
+          "spread_source": "FAST observed entry spread",
+          "symbol": "RIVN"
+        }
+      },
       "results": [
         {
           "cost_fees": 0.24,
@@ -13952,10 +13990,10 @@
       "unresolved_at_close": null
     },
     "2026-12-31": {
-      "at": "2026-12-31T15:44:45.725961+00:00",
+      "at": "2026-12-31T15:49:32.114379+00:00",
       "cutoff": "2026-12-31T20:45:00+00:00",
       "session_close": "2026-12-31T21:00:00+00:00",
-      "symbols_with_bars": 0,
+      "symbols_with_bars": 1,
       "unresolved_at_close": null
     }
   },
@@ -15517,6 +15555,11 @@
       "side": "buy",
       "symbol": "RIVN"
     },
+    "d93a93d2-7d73-41d1-baf1-1b957f23ecd5": {
+      "client_order_id": "FAST31E_RIVN_12311540000000_INV",
+      "side": "sell",
+      "symbol": "RIVN"
+    },
     "d965cfa0-e90a-4fb0-b925-b9922c6deedc": {
       "client_order_id": "FAST31E_QBTS_12281545000000_INV",
       "side": "buy",
@@ -16846,7 +16889,8 @@
     "20261230154544322::a5c41361-37d7-4c5b-8d24-cd4b3fccaaa6",
     "20261230154546611::812ac0fe-2f27-4d49-a762-aeca72919395",
     "20261230154548626::697c4490-a30e-40e5-9644-6bb3ed9dc5a1",
-    "20261230154550399::ae89c73e-6f36-4896-9575-090ffe6f7270"
+    "20261230154550399::ae89c73e-6f36-4896-9575-090ffe6f7270",
+    "20261231104928204::7ade40e6-d26e-48ba-afe6-4947c17581a0"
   ],
   "sources": {
     "FAST31E_AAL_12151800000000": {
@@ -21790,6 +21834,20 @@
       "side": "sell",
       "symbol": "RIVN"
     },
+    "FAST31E_RIVN_12311540000000_INV": {
+      "day": "2026-12-31",
+      "entries": [
+        {
+          "id": "20261231104928204::7ade40e6-d26e-48ba-afe6-4947c17581a0",
+          "price": 12.69,
+          "qty": 18.0,
+          "time": "2026-12-31T15:49:28.204281+00:00"
+        }
+      ],
+      "exits": [],
+      "side": "sell",
+      "symbol": "RIVN"
+    },
     "FAST31E_SNAP_12112010000000": {
       "day": "2026-12-11",
       "entries": [
@@ -22395,6 +22453,6 @@
     }
   },
   "started_at": "2026-12-11T13:32:30.499860+00:00",
-  "updated_at": "2026-12-31T15:44:45.725961+00:00",
+  "updated_at": "2026-12-31T15:49:32.114379+00:00",
   "version": 1
 }
