@@ -308,7 +308,7 @@
       "result_logged": false,
       "side": "SELL",
       "signal_candle": "2026-12-31T17:35:00+00:00",
-      "status": "pending",
+      "status": "open",
       "stop": 10.96,
       "submitted": "2026-12-31T17:40:49+00:00",
       "symbol": "AG",
