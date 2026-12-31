@@ -13,44 +13,44 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-31",
-    "scans": 33,
+    "scans": 34,
     "totals": {
-      "bez_potvrdeneho_breakoutu": 29,
-      "blocked_positions": 13,
-      "exceptions": 1,
+      "bez_potvrdeneho_breakoutu": 32,
+      "blocked_positions": 14,
+      "exceptions": 3,
       "malo_5min_sviecok": 170,
-      "nizky_relativny_objem": 116,
+      "nizky_relativny_objem": 120,
       "submitted": 1,
-      "symbols_checked": 317,
-      "technical_signals": 2
+      "symbols_checked": 326,
+      "technical_signals": 4
     }
   },
   "daily_diagnostics_notice": "2026-12-30",
   "daily_start_notice": "2026-12-31",
   "last_scan_diagnostics": {
     "counts": {
-      "bez_potvrdeneho_breakoutu": 2,
+      "bez_potvrdeneho_breakoutu": 3,
       "blocked_positions": 1,
-      "exceptions": 0,
-      "nizky_relativny_objem": 7,
-      "scan_seconds": 72.3,
+      "exceptions": 2,
+      "nizky_relativny_objem": 4,
+      "scan_seconds": 72.4,
       "submitted": 0,
       "symbols_checked": 9,
-      "technical_signals": 0,
-      "time_ny": "2026-12-31T12:43:33-05:00"
+      "technical_signals": 2,
+      "time_ny": "2026-12-31T12:49:18-05:00"
     },
     "date": "2026-12-31",
     "symbols": {
-      "AAPL": "nizky_relativny_objem",
-      "AMD": "bez_potvrdeneho_breakoutu",
+      "AAPL": "bez_potvrdeneho_breakoutu",
+      "AMD": "AMD: IEX spread 0.499% nad 0.3%",
       "AMZN": "position_or_order_blocked",
       "GOOGL": "nizky_relativny_objem",
-      "INTC": "nizky_relativny_objem",
+      "INTC": "INTC: cena mimo signálu (0.291%)",
       "META": "nizky_relativny_objem",
       "MRVL": "nizky_relativny_objem",
-      "MSFT": "nizky_relativny_objem",
-      "NVDA": "nizky_relativny_objem",
-      "TSLA": "bez_potvrdeneho_breakoutu"
+      "MSFT": "bez_potvrdeneho_breakoutu",
+      "NVDA": "bez_potvrdeneho_breakoutu",
+      "TSLA": "nizky_relativny_objem"
     }
   },
   "trades": {
