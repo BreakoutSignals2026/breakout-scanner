@@ -25,7 +25,7 @@
       "technical_signals": 10
     }
   },
-  "daily_diagnostics_notice": "2026-12-30",
+  "daily_diagnostics_notice": "2026-12-31",
   "daily_start_notice": "2026-12-31",
   "last_scan_diagnostics": {
     "counts": {
@@ -498,13 +498,15 @@
     "B252_AMD_202612311455": {
       "client_id": "B252_AMD_202612311455",
       "entry_id": "1709251a-fb1b-42e1-92ac-2845d9170e80",
+      "eod_client_id": "B252_EOD_AMD_202612311455",
+      "eod_order_id": "823a74d7-6fc2-4448-95bd-69d7daa48b39",
       "planned_risk": 4.104,
       "qty": 2,
       "reference_entry": 464.13,
       "result_logged": false,
       "side": "BUY",
       "signal_candle": "2026-12-31T14:55:00-05:00",
-      "status": "open",
+      "status": "eod_sent",
       "stop": 462.72,
       "submitted": "2026-12-31T20:01:49+00:00",
       "symbol": "AMD",
