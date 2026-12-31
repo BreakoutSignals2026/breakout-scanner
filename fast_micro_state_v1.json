@@ -1,17 +1,33 @@
 {
   "daily": {
-    "attempts": 2,
+    "attempts": 3,
     "closed": 1,
     "pnl_usd": -0.8
   },
   "date": "2026-12-31",
   "seen": [
+    "AG:2026-12-31T17:35:00+00:00:sell",
     "LYFT:2026-12-31T16:55:00+00:00:buy",
     "UPST:2026-12-31T16:05:00+00:00:sell"
   ],
   "symbols": {
     "AG": {
-      "phase": "watching"
+      "phase": "pending",
+      "signal": {
+        "bar_key": "2026-12-31T17:35:00+00:00",
+        "breakout_level": 10.94,
+        "breakout_percent": 0.2742230347349119,
+        "entry_close": 10.91,
+        "prior_avg_bar_notional_usd": 118287.91,
+        "quote_spread": 0.009999999999999787,
+        "quote_spread_pct": 0.0917010545621255,
+        "rel_volume": 1.7335592748206783,
+        "side": "sell",
+        "signal_bar_notional_usd": 203689.7,
+        "signal_bar_shares": 18670,
+        "signal_bar_trades": 29,
+        "symbol": "AG"
+      }
     },
     "CDE": {
       "phase": "watching"
@@ -43,7 +59,7 @@
     "UPST": {
       "entry": 16.501739999999998,
       "entry_bar": "2026-12-31T16:10:00+00:00",
-      "last_bar": "2026-12-31T17:30:00+00:00",
+      "last_bar": "2026-12-31T17:35:00+00:00",
       "phase": "open",
       "qty": 8,
       "signal": {
