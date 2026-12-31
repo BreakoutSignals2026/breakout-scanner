@@ -547,11 +547,12 @@
       "exit_cid": "FAST31X_SNAP_12311620000000_INV",
       "exit_order_id": "fe0813c8-e0da-4066-b1ff-38a9ac84f580",
       "filled_qty": 32,
+      "realized_pnl": -2.24,
       "reference_price": 5.63,
       "requested_qty": 38,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "closed",
       "submitted_at": "2026-12-31T16:26:55+00:00",
       "symbol": "SNAP"
     },
