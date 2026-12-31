@@ -641,49 +641,49 @@
       "actual_fast": {
         "by_entry_mode": {
           "inverse": {
-            "closed_orders": 11,
-            "realized_gross_pnl": 5.890000000000038
+            "closed_orders": 13,
+            "realized_gross_pnl": 9.070000000000045
           },
           "original": {
             "closed_orders": 0,
             "realized_gross_pnl": 0
           }
         },
-        "closed_orders": 11,
+        "closed_orders": 13,
         "entry_qty": 208.0,
         "fees": "not allocated; gross only",
-        "realized_gross_pnl_closed_orders": 5.890000000000038
+        "realized_gross_pnl_closed_orders": 9.070000000000045
       },
       "inverse": {
-        "closed_fill_lots": 6,
-        "closed_orders": 4,
+        "closed_fill_lots": 18,
+        "closed_orders": 12,
         "flat": 0,
-        "losses": 2,
-        "open_fill_lots": 16,
-        "open_orders": 9,
-        "realized_net_pnl": -1.9256345999998807,
+        "losses": 5,
+        "open_fill_lots": 4,
+        "open_orders": 1,
+        "realized_net_pnl": 3.2549704000002664,
         "results_with_assumed_spread": 0,
-        "results_with_data_gaps": 5,
+        "results_with_data_gaps": 16,
         "source_orders": 13,
-        "wins": 2
+        "wins": 7
       },
       "matched_closed_comparison": {
-        "inverse_net_pnl": -1.9256345999998805,
-        "orders": 4,
-        "original_net_pnl": -5.799499699999906
+        "inverse_net_pnl": 3.2549704000002664,
+        "orders": 12,
+        "original_net_pnl": -18.19845470000003
       },
       "original": {
-        "closed_fill_lots": 12,
-        "closed_orders": 7,
+        "closed_fill_lots": 18,
+        "closed_orders": 12,
         "flat": 0,
-        "losses": 6,
-        "open_fill_lots": 10,
-        "open_orders": 6,
-        "realized_net_pnl": -14.620079699999954,
+        "losses": 10,
+        "open_fill_lots": 4,
+        "open_orders": 1,
+        "realized_net_pnl": -18.19845470000003,
         "results_with_assumed_spread": 0,
-        "results_with_data_gaps": 11,
+        "results_with_data_gaps": 16,
         "source_orders": 13,
-        "wins": 1
+        "wins": 2
       }
     }
   },
@@ -697,5 +697,5 @@
     }
   ],
   "started_at": "2026-12-11T13:32:30.499860+00:00",
-  "updated_at": "2026-12-31T20:46:36.011992+00:00"
+  "updated_at": "2026-12-31T20:47:24.606559+00:00"
 }
