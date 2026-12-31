@@ -1570,7 +1570,7 @@
       "result_logged": false,
       "side": "BUY",
       "signal_candle": "2026-12-31T16:55:00+00:00",
-      "status": "pending",
+      "status": "open",
       "stop": 15.23,
       "submitted": "2026-12-31T17:01:41+00:00",
       "symbol": "LYFT",
