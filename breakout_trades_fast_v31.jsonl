@@ -2074,3 +2074,12 @@
 {"timestamp": "2026-12-31T20:20:28+00:00", "action": "exit_accepted", "symbol": "F", "order_id": "a3b126ae-953f-4a6e-9c3e-3313bd74ff3e", "qty": 18}
 {"timestamp": "2026-12-31T20:29:50+00:00", "action": "entry_submitted", "symbol": "LUNR", "order_id": "24813109-1735-4086-9788-9c42bc4dd431", "requested_qty": 25, "reference": 8.91, "side": "sell", "signal_side": "buy", "entry_mode": "inverse", "entry_cid": "FAST31E_LUNR_12312020000000_INV", "estimated_risk": 2.92, "spread_percent": 0.112, "rel_volume": 2.909200285746513, "breakout_percent": 0.2252252252252204, "bar_notional_usd": 57387.2, "quote_age_seconds": 0.470081, "chase_percent": 0.22471910112359073, "signal_age_seconds": 291}
 {"timestamp": "2026-12-31T20:29:57+00:00", "action": "exit_accepted", "symbol": "LUNR", "order_id": "9bba011c-b938-4de5-be36-5918b6666c15", "qty": 25}
+{"timestamp": "2026-12-31T20:45:37+00:00", "action": "eod_stop_cancel_requested", "symbol": "AAL", "id": "efa8bf45-fde8-4dcc-a3ec-8c4f3a37f003"}
+{"timestamp": "2026-12-31T20:45:38+00:00", "action": "eod_stop_cancel_requested", "symbol": "BB", "id": "4b17aeff-90a9-4512-b7f3-acacf2fbc4b2"}
+{"timestamp": "2026-12-31T20:45:39+00:00", "action": "eod_stop_cancel_requested", "symbol": "DKNG", "id": "648bd33f-2376-4971-b7ef-7680b8a5e0d2"}
+{"timestamp": "2026-12-31T20:45:40+00:00", "action": "eod_stop_cancel_requested", "symbol": "F", "id": "a3b126ae-953f-4a6e-9c3e-3313bd74ff3e"}
+{"timestamp": "2026-12-31T20:45:41+00:00", "action": "eod_stop_cancel_requested", "symbol": "GME", "id": "bf417b66-69a1-46df-831b-7b65703c7ede"}
+{"timestamp": "2026-12-31T20:45:42+00:00", "action": "eod_stop_cancel_requested", "symbol": "HIMS", "id": "d6502e13-2d94-49d9-bd3b-482424e2299a"}
+{"timestamp": "2026-12-31T20:45:42+00:00", "action": "eod_stop_cancel_requested", "symbol": "IREN", "id": "893ce6fd-b816-488c-a242-fed1ea30ec70"}
+{"timestamp": "2026-12-31T20:45:43+00:00", "action": "eod_stop_cancel_requested", "symbol": "LUNR", "id": "9bba011c-b938-4de5-be36-5918b6666c15"}
+{"timestamp": "2026-12-31T20:45:44+00:00", "action": "eod_stop_cancel_requested", "symbol": "NOK", "id": "33a46709-0736-4b43-946d-abdb20170e2a"}

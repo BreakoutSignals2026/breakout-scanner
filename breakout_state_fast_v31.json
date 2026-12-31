@@ -46,7 +46,8 @@
     "2026-12-24": "2026-12-24T17:45:03+00:00",
     "2026-12-28": "2026-12-28T20:45:43+00:00",
     "2026-12-29": "2026-12-29T20:45:00+00:00",
-    "2026-12-30": "2026-12-30T20:45:00+00:00"
+    "2026-12-30": "2026-12-30T20:45:00+00:00",
+    "2026-12-31": "2026-12-31T20:45:36+00:00"
   },
   "guard_notice": {
     "2026-10-26": "2026-10-26:dosiahnuté 2 súčasné pozície",
@@ -107,6 +108,7 @@
     },
     "AAL": {
       "bar_key": "2026-12-31T19:00:00+00:00",
+      "close_cid": "FAST31C_AAL_12311900000000_INV",
       "entry_cid": "FAST31E_AAL_12311900000000_INV",
       "entry_fill_price": 11.9,
       "entry_filled_at": "2026-12-31T19:05:40.18274351Z",
@@ -118,12 +120,13 @@
       "requested_qty": 19,
       "side": "sell",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "eod_canceling_stop",
       "submitted_at": "2026-12-31T19:05:39+00:00",
       "symbol": "AAL"
     },
     "BB": {
       "bar_key": "2026-12-31T19:55:00+00:00",
+      "close_cid": "FAST31C_BB_12311955000000_INV",
       "entry_cid": "FAST31E_BB_12311955000000_INV",
       "entry_fill_price": 14.18,
       "entry_filled_at": "2026-12-31T20:01:21.129557749Z",
@@ -135,7 +138,7 @@
       "requested_qty": 16,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "eod_canceling_stop",
       "submitted_at": "2026-12-31T20:01:19+00:00",
       "symbol": "BB"
     },
@@ -233,6 +236,7 @@
     },
     "DKNG": {
       "bar_key": "2026-12-31T16:40:00+00:00",
+      "close_cid": "FAST31C_DKNG_12311640000000_INV",
       "entry_cid": "FAST31E_DKNG_12311640000000_INV",
       "entry_fill_price": 17.041667,
       "entry_filled_at": "2026-12-31T16:45:51.380040369Z",
@@ -244,12 +248,13 @@
       "requested_qty": 13,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "eod_canceling_stop",
       "submitted_at": "2026-12-31T16:45:48+00:00",
       "symbol": "DKNG"
     },
     "F": {
       "bar_key": "2026-12-31T20:15:00+00:00",
+      "close_cid": "FAST31C_F_12312015000000_INV",
       "entry_cid": "FAST31E_F_12312015000000_INV",
       "entry_fill_price": 12.410556,
       "entry_filled_at": "2026-12-31T20:20:25.734406912Z",
@@ -261,7 +266,7 @@
       "requested_qty": 18,
       "side": "sell",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "eod_canceling_stop",
       "submitted_at": "2026-12-31T20:20:23+00:00",
       "symbol": "F"
     },
@@ -287,6 +292,7 @@
     },
     "GME": {
       "bar_key": "2026-12-31T20:00:00+00:00",
+      "close_cid": "FAST31C_GME_12312000000000_INV",
       "entry_cid": "FAST31E_GME_12312000000000_INV",
       "entry_fill_price": 20.98,
       "entry_filled_at": "2026-12-31T20:06:06.506288188Z",
@@ -298,12 +304,13 @@
       "requested_qty": 11,
       "side": "sell",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "eod_canceling_stop",
       "submitted_at": "2026-12-31T20:06:04+00:00",
       "symbol": "GME"
     },
     "HIMS": {
       "bar_key": "2026-12-31T20:05:00+00:00",
+      "close_cid": "FAST31C_HIMS_12312005000000_INV",
       "entry_cid": "FAST31E_HIMS_12312005000000_INV",
       "entry_fill_price": 11.91,
       "entry_filled_at": "2026-12-31T20:10:51.347216338Z",
@@ -315,12 +322,13 @@
       "requested_qty": 19,
       "side": "sell",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "eod_canceling_stop",
       "submitted_at": "2026-12-31T20:10:50+00:00",
       "symbol": "HIMS"
     },
     "IREN": {
       "bar_key": "2026-12-31T20:10:00+00:00",
+      "close_cid": "FAST31C_IREN_12312010000000_INV",
       "entry_cid": "FAST31E_IREN_12312010000000_INV",
       "entry_fill_price": 12.64,
       "entry_filled_at": "2026-12-31T20:15:36.468134922Z",
@@ -332,12 +340,13 @@
       "requested_qty": 18,
       "side": "sell",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "eod_canceling_stop",
       "submitted_at": "2026-12-31T20:15:35+00:00",
       "symbol": "IREN"
     },
     "LUNR": {
       "bar_key": "2026-12-31T20:20:00+00:00",
+      "close_cid": "FAST31C_LUNR_12312020000000_INV",
       "entry_cid": "FAST31E_LUNR_12312020000000_INV",
       "entry_fill_price": 8.91,
       "entry_filled_at": "2026-12-31T20:29:51.664541639Z",
@@ -349,7 +358,7 @@
       "requested_qty": 25,
       "side": "sell",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "eod_canceling_stop",
       "submitted_at": "2026-12-31T20:29:50+00:00",
       "symbol": "LUNR"
     },
@@ -375,6 +384,7 @@
     },
     "NOK": {
       "bar_key": "2026-12-31T17:30:00+00:00",
+      "close_cid": "FAST31C_NOK_12311730000000_INV",
       "entry_cid": "FAST31E_NOK_12311730000000_INV",
       "entry_fill_price": 8.07,
       "entry_filled_at": "2026-12-31T17:37:30.948122005Z",
@@ -386,7 +396,7 @@
       "requested_qty": 28,
       "side": "buy",
       "spread_at_entry": 0.01,
-      "status": "protected",
+      "status": "eod_canceling_stop",
       "submitted_at": "2026-12-31T17:37:29+00:00",
       "symbol": "NOK"
     },
