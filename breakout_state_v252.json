@@ -2,7 +2,7 @@
   "cooldown": {
     "AAPL": "2026-12-30T12:50:00-05:00",
     "AMD": "2026-12-30T14:20:00-05:00",
-    "AMZN": "2026-12-17T12:45:00-05:00",
+    "AMZN": "2026-12-31T11:20:00-05:00",
     "GOOGL": "2026-12-10T14:55:00-05:00",
     "INTC": "2026-12-28T14:15:00-05:00",
     "META": "2026-12-11T13:35:00-05:00",
@@ -13,40 +13,40 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-31",
-    "scans": 19,
+    "scans": 20,
     "totals": {
-      "bez_potvrdeneho_breakoutu": 5,
+      "bez_potvrdeneho_breakoutu": 6,
       "blocked_positions": 0,
       "exceptions": 0,
       "malo_5min_sviecok": 170,
-      "nizky_relativny_objem": 15,
-      "submitted": 0,
-      "symbols_checked": 190,
-      "technical_signals": 0
+      "nizky_relativny_objem": 23,
+      "submitted": 1,
+      "symbols_checked": 200,
+      "technical_signals": 1
     }
   },
   "daily_diagnostics_notice": "2026-12-30",
   "daily_start_notice": "2026-12-31",
   "last_scan_diagnostics": {
     "counts": {
-      "bez_potvrdeneho_breakoutu": 4,
+      "bez_potvrdeneho_breakoutu": 1,
       "blocked_positions": 0,
       "exceptions": 0,
-      "nizky_relativny_objem": 6,
-      "scan_seconds": 81.2,
-      "submitted": 0,
+      "nizky_relativny_objem": 8,
+      "scan_seconds": 82.3,
+      "submitted": 1,
       "symbols_checked": 10,
-      "technical_signals": 0,
-      "time_ny": "2026-12-31T11:22:08-05:00"
+      "technical_signals": 1,
+      "time_ny": "2026-12-31T11:28:04-05:00"
     },
     "date": "2026-12-31",
     "symbols": {
       "AAPL": "nizky_relativny_objem",
       "AMD": "nizky_relativny_objem",
-      "AMZN": "bez_potvrdeneho_breakoutu",
-      "GOOGL": "bez_potvrdeneho_breakoutu",
+      "AMZN": "order_submitted",
+      "GOOGL": "nizky_relativny_objem",
       "INTC": "nizky_relativny_objem",
-      "META": "bez_potvrdeneho_breakoutu",
+      "META": "nizky_relativny_objem",
       "MRVL": "nizky_relativny_objem",
       "MSFT": "nizky_relativny_objem",
       "NVDA": "nizky_relativny_objem",
@@ -738,6 +738,21 @@
       "submitted": "2026-12-17T17:54:28+00:00",
       "symbol": "AMZN",
       "tp": 261.2
+    },
+    "B252_AMZN_202612311120": {
+      "client_id": "B252_AMZN_202612311120",
+      "entry_id": "a7feac99-9d88-48f8-9a7b-e2faf1cc063f",
+      "planned_risk": 4.945,
+      "qty": 6,
+      "reference_entry": 268.33,
+      "result_logged": false,
+      "side": "SELL",
+      "signal_candle": "2026-12-31T11:20:00-05:00",
+      "status": "pending",
+      "stop": 268.98,
+      "submitted": "2026-12-31T16:27:47+00:00",
+      "symbol": "AMZN",
+      "tp": 267.03
     },
     "B252_GOOGL_202610301245": {
       "client_id": "B252_GOOGL_202610301245",
