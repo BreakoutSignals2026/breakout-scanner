@@ -13,15 +13,15 @@
   },
   "daily_diagnostics": {
     "date": "2026-12-31",
-    "scans": 42,
+    "scans": 43,
     "totals": {
       "bez_potvrdeneho_breakoutu": 38,
       "blocked_positions": 21,
       "exceptions": 4,
       "malo_5min_sviecok": 170,
-      "nizky_relativny_objem": 186,
+      "nizky_relativny_objem": 196,
       "submitted": 1,
-      "symbols_checked": 399,
+      "symbols_checked": 409,
       "technical_signals": 5
     }
   },
@@ -30,13 +30,13 @@
   "last_scan_diagnostics": {
     "counts": {
       "blocked_positions": 0,
-      "exceptions": 1,
-      "nizky_relativny_objem": 9,
-      "scan_seconds": 80.4,
+      "exceptions": 0,
+      "nizky_relativny_objem": 10,
+      "scan_seconds": 80.3,
       "submitted": 0,
       "symbols_checked": 10,
-      "technical_signals": 1,
-      "time_ny": "2026-12-31T13:35:24-05:00"
+      "technical_signals": 0,
+      "time_ny": "2026-12-31T13:41:17-05:00"
     },
     "date": "2026-12-31",
     "symbols": {
@@ -45,7 +45,7 @@
       "AMZN": "nizky_relativny_objem",
       "GOOGL": "nizky_relativny_objem",
       "INTC": "nizky_relativny_objem",
-      "META": "META: IEX spread 4.974% nad 0.3%",
+      "META": "nizky_relativny_objem",
       "MRVL": "nizky_relativny_objem",
       "MSFT": "nizky_relativny_objem",
       "NVDA": "nizky_relativny_objem",
