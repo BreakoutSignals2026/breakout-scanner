@@ -2083,3 +2083,12 @@
 {"timestamp": "2026-12-31T20:45:42+00:00", "action": "eod_stop_cancel_requested", "symbol": "IREN", "id": "893ce6fd-b816-488c-a242-fed1ea30ec70"}
 {"timestamp": "2026-12-31T20:45:43+00:00", "action": "eod_stop_cancel_requested", "symbol": "LUNR", "id": "9bba011c-b938-4de5-be36-5918b6666c15"}
 {"timestamp": "2026-12-31T20:45:44+00:00", "action": "eod_stop_cancel_requested", "symbol": "NOK", "id": "33a46709-0736-4b43-946d-abdb20170e2a"}
+{"timestamp": "2026-12-31T20:46:21+00:00", "action": "eod_close_submitted", "symbol": "AAL", "qty": 1, "order_id": "4936b256-ba3e-4faa-b552-b6e788d0e1a6"}
+{"timestamp": "2026-12-31T20:46:23+00:00", "action": "eod_close_submitted", "symbol": "BB", "qty": 16, "order_id": "868ee216-394b-4637-91f8-5336e51a87a1"}
+{"timestamp": "2026-12-31T20:46:24+00:00", "action": "eod_close_submitted", "symbol": "DKNG", "qty": 12, "order_id": "f701a2b0-1a6c-4540-a490-8b97fc1f8d2b"}
+{"timestamp": "2026-12-31T20:46:26+00:00", "action": "eod_close_submitted", "symbol": "F", "qty": 18, "order_id": "c043b2ff-ffaa-4b47-86ff-91980fa6ff61"}
+{"timestamp": "2026-12-31T20:46:28+00:00", "action": "eod_close_submitted", "symbol": "GME", "qty": 11, "order_id": "501dea86-fa70-44f6-8bf8-87028a21bc09"}
+{"timestamp": "2026-12-31T20:46:30+00:00", "action": "eod_close_submitted", "symbol": "HIMS", "qty": 19, "order_id": "e10c2997-2c84-4178-9761-3c1eb9375458"}
+{"timestamp": "2026-12-31T20:46:31+00:00", "action": "eod_close_submitted", "symbol": "IREN", "qty": 14, "order_id": "2ae91a76-6c86-4870-aca5-fefe99ddcf5b"}
+{"timestamp": "2026-12-31T20:46:33+00:00", "action": "eod_close_submitted", "symbol": "LUNR", "qty": 25, "order_id": "b0a702be-035f-4ea0-ba1d-80581d1df0fe"}
+{"timestamp": "2026-12-31T20:46:35+00:00", "action": "eod_close_submitted", "symbol": "NOK", "qty": 28, "order_id": "65d25935-bdb9-421a-b57e-8fc4c6e91838"}
